@@ -1,8 +1,18 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-11-29T05:01:05+00:00",
+ "updated": "2026-11-29T07:00:41+00:00",
  "notices": [
+  {
+   "title": "Practical Schedule Management Accounting",
+   "description": "",
+   "posted": "2026-11-29T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/announcements/general",
+   "id": "9795042be98c",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Seating plan Financial Accounting practicl(11:30-1:30PM)",
    "description": "",
@@ -192,16 +202,6 @@
    "id": "abe3479ad022",
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Re-registration for IA, Tutorials",
-   "description": "",
-   "posted": "2026-11-05T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Re-registration%20for%20IA,%20Tutorials.pdf",
-   "id": "bba0920a0e31",
-   "tags": [
-    "Admissions"
    ]
   }
  ]
