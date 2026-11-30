@@ -1,8 +1,18 @@
 {
  "college": "mirandahouse",
  "source": "https://www.mirandahouse.ac.in/notice.php?type=GENERAL",
- "updated": "2026-11-30T05:13:56+00:00",
+ "updated": "2026-11-30T07:25:59+00:00",
  "notices": [
+  {
+   "title": "Scheduling of Semester — I Essential Repeat for Semester — Vll students — req",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://www.mirandahouse.ac.in/uploads/focus/Notice 16_9926_20261130113318.pdf",
+   "id": "af3164e73b6d",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Financial Assistance 3rdYear Notice-November 16,2026",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "8af2caa7299b",
    "tags": [
     "Fees"
-   ]
-  },
-  {
-   "title": "PoSH and POCSO on 29th September 2026",
-   "description": "",
-   "posted": "2026-09-28T00:00:00",
-   "url": "https://www.mirandahouse.ac.in/files/focus/MH-2596-2026-09-28-10-19-48-AM.pdf",
-   "id": "b9e572ba74f0",
-   "tags": [
-    "General"
    ]
   }
  ]
