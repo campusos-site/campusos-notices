@@ -1,8 +1,18 @@
 {
  "college": "sggscc",
  "source": "https://www.sggscc.ac.in/notices",
- "updated": "2026-11-30T13:07:44+00:00",
+ "updated": "2026-11-30T15:00:44+00:00",
  "notices": [
+  {
+   "title": "MCom I sem Assessments",
+   "description": "",
+   "posted": "2026-11-30T18:54:00",
+   "url": "https://www.sggscc.ac.in/uploads/notice/MCom I Sem 26-27 Assessment_9442_20261130185655.pdf",
+   "id": "33aeb3f57aac",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Viva Voce to be held for Economics ( Hons) VII Sem",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-09-11T20:28:00",
    "url": "https://www.sggscc.ac.in/uploads/notice/faf57999a858d27a413a3b0e31176a70.pdf",
    "id": "5d2c2cde04b6",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "UPDATED FINAL LIST OF ELIGIBLE CANDIDATES FOR STUDENTS' UNION ELECTIONS (2026-27)",
-   "description": "UPDATED FINAL LIST OF ELIGIBLE CANDIDATES (AFTER SCRUTINY OF PAPERS) FOR STUDENTS' UNION ELECTIONS (2026-27) OF SRI GURU GOBIND SINGH COLLEGE OF COMMERCE",
-   "posted": "2026-09-11T16:54:00",
-   "url": "https://www.sggscc.ac.in/uploads/notice/370e0d86108ab1b15498369d105ef217.pdf",
-   "id": "5e21c1fe7d26",
    "tags": [
     "General"
    ]
