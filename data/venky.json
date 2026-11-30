@@ -1,8 +1,19 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-11-30T07:28:11+00:00",
+ "updated": "2026-11-30T11:10:24+00:00",
  "notices": [
+  {
+   "title": "Notification regarding the Admit Card for the Delhi University Semester Examination, December 2026/January 2027",
+   "description": "",
+   "posted": "2026-11-30T16:40",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/84243846179603026295.pdf/College%20News/pdf/All/All",
+   "id": "40af16d170d2",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Public Advisory regarding verification of the authenticity and recognition status of educational institutions before seeking admission or engaging in any dealing",
    "description": "",
@@ -152,17 +163,6 @@
    "posted": "2026-11-22T22:40",
    "url": "https://www.svc.ac.in/kmcouter/collnews/download/39751274179491054726.pdf/College%20News/pdf/All/All",
    "id": "cd12f525e029",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice regarding practical examination for BCom(H) Semester VII - Marketing Research, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/54564322179491046510.pdf/College%20News/pdf/All/All",
-   "id": "6efeaec62025",
    "dated": false,
    "tags": [
     "Exams"
