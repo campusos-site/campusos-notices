@@ -1,8 +1,18 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-01T06:09:46+00:00",
+ "updated": "2026-12-01T10:35:35+00:00",
  "notices": [
+  {
+   "title": "Notice-Collection of Admit Card of UG Students Semester I and V",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticeCollectionofAdmitCardofUGStudentsSemesterIandV-73fa699e2d31b7bf7806a792d8eed2f7.pdf",
+   "id": "fcad024eeeef",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Public Advisory - verification of the authenticity and recognition status of educational institutions",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-11-19T00:00:00",
    "url": "https://www.srcc.edu/sites/default/files/Notification Grant of Special Chance 730.pdf",
    "id": "63c74b7da053",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice-Submission of Attendance_IA_TU Record",
-   "description": "",
-   "posted": "2026-11-19T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticeSubmissionofAttendanceIATURecord-55c1bddc7f5fb388b41ccaddad04468e.pdf",
-   "id": "c10152b57aab",
    "tags": [
     "General"
    ]

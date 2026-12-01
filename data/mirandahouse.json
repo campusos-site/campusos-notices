@@ -1,8 +1,18 @@
 {
  "college": "mirandahouse",
  "source": "https://www.mirandahouse.ac.in/notice.php?type=GENERAL",
- "updated": "2026-12-01T06:09:46+00:00",
+ "updated": "2026-12-01T10:35:35+00:00",
  "notices": [
+  {
+   "title": "Professional Certificate Courses for University of Delhi Students",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://www.mirandahouse.ac.in/uploads/focus/Admission_Notice_1281_20261201125958.pdf",
+   "id": "fd836ea63c9f",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Scheduling of Semester — I Essential Repeat for Semester — Vll students — req",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "07309c202a51",
    "tags": [
     "Events"
-   ]
-  },
-  {
-   "title": "Fee notice",
-   "description": "",
-   "posted": "2026-09-29T00:00:00",
-   "url": "https://www.mirandahouse.ac.in/files/focus/MH-2597-2026-09-29-10-05-20-AM.pdf",
-   "id": "8af2caa7299b",
-   "tags": [
-    "Fees"
    ]
   }
  ]
