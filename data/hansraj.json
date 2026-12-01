@@ -1,8 +1,18 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-01T03:54:15+00:00",
+ "updated": "2026-12-01T06:09:46+00:00",
  "notices": [
+  {
+   "title": "BM Practical Attendance Copies",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/BM Practical Attendance Copies_20261201060421.pdf",
+   "id": "d456989786da",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Management Accounting Schedule Practical 1st & 2nd Dec 2026",
    "description": "",
@@ -192,16 +202,6 @@
    "tags": [
     "Exams",
     "Admissions"
-   ]
-  },
-  {
-   "title": "Schedule for conduct of Skill Test",
-   "description": "",
-   "posted": "2026-11-13T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Skill Test Schedule - 13.11.2026.pdf",
-   "id": "fe8d26e8de2a",
-   "tags": [
-    "General"
    ]
   }
  ]

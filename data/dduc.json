@@ -1,8 +1,38 @@
 {
  "college": "dduc",
  "source": "https://ddu-college.du.ac.in/information/all-notices",
- "updated": "2026-12-01T03:56:32+00:00",
+ "updated": "2026-12-01T06:11:53+00:00",
  "notices": [
+  {
+   "title": "List of students of Semester V, who have been detained due to shortage of attendance for semester examination Dec. 2026",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261201_054708.pdf",
+   "id": "cfc7cb8a650a",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "List of students of Semester III, who have been detained due to shortage of attendance for semester examination Dec. 2026",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261201_054513.pdf",
+   "id": "d9f73fa5a11b",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "List of students of Semester I, who have been detained due to shortage of attendance for semester examination Dec. 2026",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261201_054433.pdf",
+   "id": "f7801d5f2988",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Issuance of Admit Card to Semester-VII students",
    "description": "",
@@ -171,37 +201,6 @@
    "posted": "2026-11-02T00:00:00",
    "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261103_070517.pdf",
    "id": "1b0ee042775e",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "University letter dated 28.10.2026 regarding scholarships available on DU Website",
-   "description": "",
-   "posted": "2026-10-28T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261117_064621.pdf",
-   "id": "82360ffadb8a",
-   "tags": [
-    "Fees"
-   ]
-  },
-  {
-   "title": "Notice dated 23.10.2026 regarding extension of last date for depositing re-registration fee",
-   "description": "",
-   "posted": "2026-10-23T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261030_105730.pdf",
-   "id": "5e3860c3271a",
-   "tags": [
-    "Admissions",
-    "Fees"
-   ]
-  },
-  {
-   "title": "Notice dated 22.10.2026 regarding suspension of Students",
-   "description": "",
-   "posted": "2026-10-22T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261030_105628.pdf",
-   "id": "93633ebb8570",
    "tags": [
     "General"
    ]
