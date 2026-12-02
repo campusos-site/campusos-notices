@@ -1,8 +1,18 @@
 {
  "college": "sgtbk",
  "source": "https://sgtbkhalsadu.ac.in/notice/students",
- "updated": "2026-12-02T08:16:07+00:00",
+ "updated": "2026-12-02T12:09:22+00:00",
  "notices": [
+  {
+   "title": "Guidelines Regarding UG Examination Date Sheet for Semester 7 Students",
+   "description": "",
+   "posted": "2026-12-02T00:00:00",
+   "url": "https://sgtbkhalsadu.ac.in/uploads/focus/Guidelines_Regarding_UG_Examination_Date_Sheet_for_Semester_7_Students.pdf",
+   "id": "cedc2ce7ee44",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "NOTICE (No Association of College with any event JALSA on 17th Oct 2026)",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-05-06T00:00:00",
    "url": "https://sgtbkhalsadu.ac.in/uploads/focus/Library_Fee_Clearance.pdf",
    "id": "9b11f4884d79",
-   "tags": [
-    "Fees"
-   ]
-  },
-  {
-   "title": "APPLICATION FORM for scholarship or Award",
-   "description": "",
-   "posted": "2026-02-12T00:00:00",
-   "url": "https://sgtbkhalsadu.ac.in/uploads/focus/APPLICATION_FORM_for_scholarship_or_Award.pdf",
-   "id": "50de68d1d022",
    "tags": [
     "Fees"
    ]
