@@ -1,8 +1,18 @@
 {
  "college": "mirandahouse",
  "source": "https://www.mirandahouse.ac.in/notice.php?type=GENERAL",
- "updated": "2026-12-02T16:13:41+00:00",
+ "updated": "2026-12-02T19:55:59+00:00",
  "notices": [
+  {
+   "title": "Certificate Course in TV Anchoring & Personality Development",
+   "description": "",
+   "posted": "2026-12-02T00:00:00",
+   "url": "https://www.mirandahouse.ac.in/uploads/focus/IMG-20261202-WA0001_3697_20261202231359.pdf",
+   "id": "7334c5769834",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Professional Certificate Courses for University of Delhi Students",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "f47b8ce6aa8e",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "One Day Hands-On Training Workshop on Computational Chemistry and Nanochemistry",
-   "description": "",
-   "posted": "2026-09-29T00:00:00",
-   "url": "https://www.mirandahouse.ac.in/files/focus/MH-2598-2026-09-29-10-09-22-AM.pdf",
-   "id": "07309c202a51",
-   "tags": [
-    "Events"
    ]
   }
  ]
