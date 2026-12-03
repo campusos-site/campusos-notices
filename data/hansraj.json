@@ -1,8 +1,28 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-03T06:15:06+00:00",
+ "updated": "2026-12-03T10:40:43+00:00",
  "notices": [
+  {
+   "title": "List of Shortlisted Candidates",
+   "description": "",
+   "posted": "2026-12-03T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/List of Shortlisted Candidates - 12.11.2026_repaired_compressed_20261203095141.pdf",
+   "id": "236f92c6f7ff",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice Regarding Examination",
+   "description": "",
+   "posted": "2026-12-03T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Notice_repaired_compressed_20261203095042.pdf",
+   "id": "4d1c4d6d9b5f",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Examination Duty Chart",
    "description": "",
@@ -179,26 +199,6 @@
    "posted": "2026-11-18T00:00:00",
    "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Notice%20optional%20papers%20selection%20for%20even%20semester%20(1).pdf",
    "id": "35bd8845ee02",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Attendance Undertaking",
-   "description": "",
-   "posted": "2026-11-18T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Attendance%20undertaking.pdf",
-   "id": "d2d1f86bf9f1",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Guidelines for students 2026-27",
-   "description": "",
-   "posted": "2026-11-18T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Guidelines%20for%20students%202026-27_repaired.pdf",
-   "id": "df8521a4e30c",
    "tags": [
     "General"
    ]

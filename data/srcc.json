@@ -1,8 +1,18 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-03T06:15:06+00:00",
+ "updated": "2026-12-03T10:40:43+00:00",
  "notices": [
+  {
+   "title": "The India Biennale 2026",
+   "description": "",
+   "posted": "2026-12-03T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/WEBSITE 1.jpg",
+   "id": "5647a307d491",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Notice-Collection of Admit Card of UG Students Semester I and V",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "86e8e9e13b4b",
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Grant of Special Chance to complete Degree Course",
-   "description": "",
-   "posted": "2026-11-19T00:00:00",
-   "url": "https://www.srcc.edu/sites/default/files/Notification Grant of Special Chance 730.pdf",
-   "id": "63c74b7da053",
-   "tags": [
-    "General"
    ]
   }
  ]
