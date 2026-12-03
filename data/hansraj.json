@@ -1,8 +1,18 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-03T02:07:19+00:00",
+ "updated": "2026-12-03T06:15:06+00:00",
  "notices": [
+  {
+   "title": "Examination Duty Chart",
+   "description": "",
+   "posted": "2026-12-03T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Examination_Inv_duty_Dec_2026_20261203031332.pdf",
+   "id": "b82f54fa9b0a",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Walk in interview research assistant and field investigator",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "df8521a4e30c",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Practical exam schedule for reappearing students zoology department",
-   "description": "",
-   "posted": "2026-11-17T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Practical exam schedule for reappearing students zoology department_20261117051655.pdf",
-   "id": "2b96bb53ccd6",
-   "tags": [
-    "Exams"
    ]
   }
  ]
