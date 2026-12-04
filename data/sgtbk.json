@@ -1,8 +1,18 @@
 {
  "college": "sgtbk",
  "source": "https://sgtbkhalsadu.ac.in/notice/students",
- "updated": "2026-12-04T05:07:42+00:00",
+ "updated": "2026-12-04T07:11:40+00:00",
  "notices": [
+  {
+   "title": "NOTICE",
+   "description": "",
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://sgtbkhalsadu.ac.in/uploads/focus/NOTICE.pdf",
+   "id": "e4867fe49764",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Guidelines Regarding UG Examination Date Sheet for Semester 7 Students",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "d3b6bfb24c62",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Library Fee Clearance",
-   "description": "",
-   "posted": "2026-05-06T00:00:00",
-   "url": "https://sgtbkhalsadu.ac.in/uploads/focus/Library_Fee_Clearance.pdf",
-   "id": "9b11f4884d79",
-   "tags": [
-    "Fees"
    ]
   }
  ]
