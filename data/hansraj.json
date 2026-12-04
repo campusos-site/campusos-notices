@@ -1,8 +1,18 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-04T07:11:40+00:00",
+ "updated": "2026-12-04T09:03:15+00:00",
  "notices": [
+  {
+   "title": "RA-FI interview result",
+   "description": "",
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/RA-FI interview result_20261204084141.pdf",
+   "id": "0afd7bdaf20e",
+   "tags": [
+    "Results"
+   ]
+  },
   {
    "title": "List of Shortlisted Candidates",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-11-18T00:00:00",
    "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Attendance%20notice.pdf",
    "id": "748e9714d26a",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice optional papers selection for even semester",
-   "description": "",
-   "posted": "2026-11-18T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Notice%20optional%20papers%20selection%20for%20even%20semester%20(1).pdf",
-   "id": "35bd8845ee02",
    "tags": [
     "General"
    ]
