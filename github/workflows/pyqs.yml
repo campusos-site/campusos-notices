@@ -1,0 +1,26 @@
+name: Refresh PYQs
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # once a day
+  workflow_dispatch:        # lets you press "Run workflow" yourself
+
+permissions:
+  contents: write
+
+jobs:
+  pyqs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build data/pyqs.json
+        run: python pyqs.py
+      - name: Save if changed
+        run: |
+          git config user.name "campusos-bot"
+          git config user.email "campusos.site@gmail.com"
+          git add data/pyqs.json
+          git diff --cached --quiet || (git commit -m "Update PYQs" && git push)
