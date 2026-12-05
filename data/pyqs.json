@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:26:45Z",
+ "updated": "2026-12-05T03:29:27Z",
  "source": "https://thecallistoofficial.com/pyqs",
  "papers": [
   {
@@ -5453,6 +5453,23 @@
   {
    "subject": "computer-science",
    "subject_name": "Computer Science",
+   "name": "Python Programming for Data Handling",
+   "sem": 3,
+   "code": "2343012001",
+   "years": "2023-24 and 2024-25",
+   "types": [
+    "B.Sc. Programme",
+    "GE",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/13gQyyyDKC2vEea3_MnE1QNP1uK8qsBG2kOmroSTaQ5c/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1BPgk_xBYdf1RcGERthZ-GynbPLPrLpvW",
+   "read_unit": "https://docs.google.com/document/d/1Y79UFKplc4EWbg_BZnTdgBho_VdlMTX4M-E8jnTUkVA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1sv5CYSU1Y5BC3i5NzTbDKd8dkuNm89hu"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
    "name": "Data Mining (DSE)",
    "sem": 3,
    "code": "2343010021",
@@ -5593,6 +5610,22 @@
   {
    "subject": "computer-science",
    "subject_name": "Computer Science",
+   "name": "Data Mining for Knowledge Discovery (DSE)",
+   "sem": 5,
+   "code": "2343010013",
+   "years": "2024-25",
+   "types": [
+    "B.Sc. Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1WjO8Vpqs1xpGZhG2kRFJtqTLWRVROyO81K96Er2aZwo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1n9j5d_90iJLOtx-B3YKaSxlyCYdcVaHW",
+   "read_unit": "https://docs.google.com/document/d/144dFJxnHrE8ojCDrEp8Tjrenxie4mQMsnHENuhhcq0U/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1dUuIwZljqLQUp3U8IRETB8coLa8QIZT8"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
    "name": "Data Privacy (DSE)",
    "sem": 5,
    "code": "2343010010",
@@ -5702,6 +5735,96 @@
    "dl_unit": "https://drive.google.com/uc?export=download&id=1IPSuGETlKVH2QXlA5DY39qPeKw8UYeow"
   },
   {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Programming using Python",
+   "sem": null,
+   "code": "2344001102 / 2344001103",
+   "years": "2022-23 and 2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1usE5O5sq0SCv0F8XdPClAA1YJZFBqAeBIpe0IG9LQHs/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Lm6X6tAmWxoSefnJxxiNeNduxXbTn4UW",
+   "read_unit": "https://docs.google.com/document/d/1J2MW69J8N4n3jnK0BI-Iopyi0VkSlIv4lBW61MZnkuo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1NlAFiuIY20nHSA9x6qYM-nthTx-k4Q6W"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Programming using C++",
+   "sem": null,
+   "code": "2344001101",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1nq9J5xSYClQk1ZCFMW6OQ98nhC8egWHYYRcA6PNxmBs/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=10uzMUhMnaheJ03irvQ-sp1102IrHid4Q",
+   "read_unit": "https://docs.google.com/document/d/1-BHntwFuYwhUHYD4rrYziAHY3rOAp636UYJn1ESM-D8/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1PVfwvl5IQhocazrJbJFywn2T3JY0hRaF"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Database Management Systems",
+   "sem": null,
+   "code": "2344002001",
+   "years": "2023-24, 2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1thuZQZ_u2jfMxoVhNGhQJUvEOE-fKCm3PZ7sGoZb5oc/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1TZJqkhnObctYzq99ENizbM0Yt_K1BIwk",
+   "read_unit": "https://docs.google.com/document/d/1Sn5U7y4PkdcpxrVEjQCtWw5nF5T5PkayqyaiXxbBlv8/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1iYL7J2c-YkQ2UqWLAC_rcfIew2gfWQWJ"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Operating Systems",
+   "sem": null,
+   "code": "2344000005",
+   "years": "2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1J4qb0kd96FMsXF4ijG8HwR1i0_iwstxGUK23X2Xb3cY/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=19oI7-XdKSn-XYt5SFyOVAtFMHkxn4eAb",
+   "read_unit": "https://docs.google.com/document/d/17sEmw6kyUiK-415oeHwR7Ce28Ctas8CQJUULyfBLmGE/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1BlboK-n50KV9zyqqpkMWSvDkyZPzciLA"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Advanced Web Programming",
+   "sem": null,
+   "code": "2344000006",
+   "years": "2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/10N4ekjSq5B1U1gnMKzP1Z2Jw7abg-G6EllmRCbGGA8A/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1LXMlY_YB054ORCYiCwzzfQIYgOsEgDtk",
+   "read_unit": "https://docs.google.com/document/d/1CUz4UQYkaiiVVEs7fkr030JL17JiwzUtc1XqSL-9kRw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1VLpJgiBORYo7ew0ofHuMnGZyrB3f0_CJ"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Design and Analysis of Algorithms",
+   "sem": null,
+   "code": "2344000030",
+   "years": "2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1tY73yHF5ayrMWzWaVEht44hnmiM4O7s4xyND5jGMutw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Bki9Cw2wE0dVGOXG6_ygmqztxryRg_Wj",
+   "read_unit": "https://docs.google.com/document/d/15IeOhzooB4OGMnHTMPoJkdlJCotUCkLdzqfNoWvFLug/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1SbYrZBF8UKyjbcZWC3rbDnWqe9x7ex67"
+  },
+  {
    "subject": "electronics",
    "subject_name": "Electronics",
    "name": "Programming Fundamentals using Python",
@@ -5722,13 +5845,13 @@
    "name": "Circuit Theory and Network Analysis",
    "sem": 1,
    "code": "2512011102",
-   "years": "2022-23 to 2023-24",
+   "years": "2022-23 to 2025-26",
    "types": [
     "Honours"
    ],
-   "read_paper": "https://docs.google.com/document/d/1AKnYMOLQtNA9Tn-TCa0A5fxKmX35SFEnTWmwFG-dusk/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1N--0raeTF7lyOKWD6CC85SumOvPgwRI_4BPGCzxV8Sc/edit?usp=sharing",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1ddeh2qCmyBAva_CIbKaNXIOHCGLZhd9n",
-   "read_unit": "https://docs.google.com/document/d/1yYb2TLKPk3GEIYQO6rTJnRB6V7RL9PDpGIpzbmc0_Ug/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1xUy80YNBGsrsKhIauDgWNIyBr-MaCU42SYGs_VYqsQ0/edit?usp=sharing",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1xhpLmDDHsh4lgEWUoVCFAc0HwTADeguA"
   },
   {
@@ -5737,13 +5860,13 @@
    "name": "Semiconductor Devices",
    "sem": 1,
    "code": "2512011103",
-   "years": "2023-24",
+   "years": "2022-23 to 2023-24",
    "types": [
     "Honours"
    ],
-   "read_paper": "https://docs.google.com/document/d/1mpvUdLMqNU0Nzbd8vowp01hfGLOeXDtY0FfWgSZ88z8/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1hER1i2NiGzJfTFoSU0g4x9xByhraKlz5I8TSOmDSxo8/edit?usp=sharing",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1zQ9Qb-5e85yA3O7hJAGD8rPATayMuqoX",
-   "read_unit": "https://docs.google.com/document/d/10P5ngFRvrprH8pPUzpqEBbEk8DRSvjKom-Es-xIvlcE/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/17AFC3lFC5c0zykojyUjnxXjFCWytwjlyy2zlrxzOrrQ/edit?usp=sharing",
    "dl_unit": "https://drive.google.com/uc?export=download&id=19VsUgdkwqv8sjRryCki7RUqLfubdsvYh"
   },
   {
@@ -5887,13 +6010,13 @@
    "name": "Physics of Devices",
    "sem": 5,
    "code": "2222513502",
-   "years": "2024-25",
+   "years": "2024-25 to 2025-26",
    "types": [
     "B.Sc. Programme"
    ],
-   "read_paper": "https://docs.google.com/document/d/1ooy5m1JpgD-3GjgkUeTGqtQd-sYLY_GpLoTLxkSex_M/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1wSlr_6URyDU_t5N9RZDW9pt7Xnuqwy_gEH8_Vdz0knM/edit?usp=sharing",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1QdbEtbvjTrE-Qu_X222puneaBgZ3RPXy",
-   "read_unit": "https://docs.google.com/document/d/1awg1aWe2yacUZlH7qxmBldARYumsNNuEFAPt3ZUCECI/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1PqvBj6gbcSnwiI1hM8nMfJS_EWEEIiNRrSZngsYPnyc/edit?usp=sharing",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1Py6tsOa2tAHDwCYmyKOkX-lOumo42x_U"
   },
   {
@@ -6097,13 +6220,13 @@
    "name": "Data Engineering and Analytics",
    "sem": null,
    "code": "2514001001",
-   "years": "2022-23 to 2023-24",
+   "years": "2022-23 to 2024-25",
    "types": [
     "GE"
    ],
-   "read_paper": "https://docs.google.com/document/d/1m18WlR2roZG85g4V0VgGyTcxII8CZQSZP6-54_JFwV8/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1tvNF6ozFmMZUrvrapMyWk-PC7SmcnAQXnL89SQiYuAM/edit?usp=sharing",
    "dl_paper": "https://drive.google.com/uc?export=download&id=17v-l2Rs62jf9-wQNWeqPniN-prVNbBFZ",
-   "read_unit": "https://docs.google.com/document/d/1RtCeclGbgGbHxr2p5opjQCBxqZpuXKORNGaw9R68gfg/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1HvlF3Wwxn0fuA3UrxFQyy7OqQNcNgCh5nkt0CiJVcFc/edit?usp=sharing",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1k5dnO7jBn2nfEGhBo5bHe_3cMMmmxH8F"
   },
   {
@@ -6116,9 +6239,9 @@
    "types": [
     "GE"
    ],
-   "read_paper": "https://docs.google.com/document/d/1Girb5xjBDy2bTlas4ROVpHlbZvNKFnGiy38BZejJyuo/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1EwsuMGV1Kda_UB5ZvlU7-nZn2W8onkUq_pYitvUDJs4/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1CtOmfOME5zP-iqYF6B28HBYzb0v4HYEt",
-   "read_unit": "https://docs.google.com/document/d/1CS_Ptku8DlY_ZDUbQwNqqYgO96Uw7RJQFi8r3KZ7Czc/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/17uYB1CrEbL4PR5BIvFEZWAMgnmeuLcp3UfynYgwJUGk/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1k3WmVuB-tWoDOG0OUR9KrxYvtTC65IG_"
   },
   {
@@ -6135,6 +6258,51 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=12AV79A1rcY1QT7Kksx8s37OQ8Vh6_0rc",
    "read_unit": "https://docs.google.com/document/d/1RjBYFud15fLOTzLSs3O_GuP9MIrxvAvesgXh8iNWf9A/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1whu0hfZK5FGkMSstC5hzO31TFECkOp7a"
+  },
+  {
+   "subject": "electronics",
+   "subject_name": "Electronics",
+   "name": "Electronic Circuits and Interfacing",
+   "sem": null,
+   "code": "2514002001",
+   "years": "2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1g3yZyIHl5ckra7p_Wkg22it_IOplzsvPqlpPAw0fmJA/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1kpYYprL7dSSL1z07vwOhb2TRMvJfO3e_",
+   "read_unit": "https://docs.google.com/document/d/1WkOzTtMPwXactzJ2ovwpAW5SVTUOY7sjqsfp6GRsvtg/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1nXzClkblR4wBTjO5nRbXw8uA8NIBYSBM"
+  },
+  {
+   "subject": "electronics",
+   "subject_name": "Electronics",
+   "name": "Fundamentals of 8085 Microprocessor",
+   "sem": null,
+   "code": "2514000011",
+   "years": "2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1CTneox01TotjsuNCJ4cjifx9NCgsMwXE-fMphm5hRqk/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1SokST3uopemzPrNSO5G508EXiZFke9TG",
+   "read_unit": "https://docs.google.com/document/d/1oftOrdOU8Q9uJeYg86DLRxDNOGEmp6gB38tsjbuJxpc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1M8h7P5yCCxdxc0o1W4R8FjsUJGFJmmfk"
+  },
+  {
+   "subject": "electronics",
+   "subject_name": "Electronics",
+   "name": "Neural Networks",
+   "sem": null,
+   "code": "2514000016",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Gr-0vC_m5Qt-jzl0zzcqDQ262p0zAgNTssGsemu4SAM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1DFQRQiJ-3hO0xEGRucQ1_Qeqi9gqpax_",
+   "read_unit": "https://docs.google.com/document/d/17i1InFkertT8BHcL7KP3xhaEGBOuEPY0Moo2fe0tnMo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1ylNjD99KsnKWxE6Ci4H_H5H13XXqNFUb"
   },
   {
    "subject": "psychology",
@@ -6465,6 +6633,306 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=1Inru8KADj9V3isIWgeFM03dgUXDLqSMW",
    "read_unit": "https://docs.google.com/document/d/11XxkAaNPl0fPUqVveZrs5PNaDIzmG6GzbiKY2crOXRM/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1xpBWpalINex-vIlrT2bXINSuYowgjl9N"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Microeconomics-I",
+   "sem": 1,
+   "code": "2922101101",
+   "years": "2022-23 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1rKtMHcu_XzBKJx3PeDU-T1QeqUamm4oY4Lb17eQAuKg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1hijMVtTMm_rlAckpMP3hAd73LhTEi5_i",
+   "read_unit": "https://docs.google.com/document/d/1Q4hoE94zrjKFmqyCrFgVVF9eBJSM-URWQmU6KabPU8U/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1V_aZgqbJFnRxA03-pW_VoilCpcDOJGWM"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Accounting for Managers",
+   "sem": 1,
+   "code": "2922101102",
+   "years": "2022-23 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1GjVSYFtKkQw9N0rsu4sftViXPhtOsVgOu24BgOa1R30/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Vq1UsI-goJNTdeEHiwazL9w0cSOYpyoF",
+   "read_unit": "https://docs.google.com/document/d/1aZW-3uMQbqU1zSdYoxRYTXmeSPYxJoN5yqwWYJE1YX0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Jjo9eXjoJAfN1MOCR6L9IyyIwNiJoqf7"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Mathematics for Business Economics-I",
+   "sem": 1,
+   "code": "2922101103",
+   "years": "2022-23 to 2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/17lofpQWR6y6W3Ic8mhlqa6enA8sLdmmzA1ytGQNB9eU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1HrN3TzNd8nAJKNpVT2J4VmQLkLGv66Oq",
+   "read_unit": "https://docs.google.com/document/d/1PqtpfChZmEHeYXalA0qDRoNaHgB_eScnhkEzzC5qMk0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Ws3_Yuyh4rT4s4YBbDN2f7D3YVNP13B-"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Microeconomics-II",
+   "sem": 3,
+   "code": "2922102301",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1D2R2oKi8FmtVLsNnIOcLKSYJb_FrY1zi7mh7P7olu64/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1qGjVCl0TxM_r0gYJunoqEbhxkustm7AU",
+   "read_unit": "https://docs.google.com/document/d/1yfa6MejMvNvRFaiH1N8Z9XniHXppPB2z14UKMRHJlKE/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1GkFmL60uwgweIZjHD1tThAsnWO1B3KCW"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Mathematics for Business Economics-II",
+   "sem": 3,
+   "code": "2922102302",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/14aqQbXu6WfB8uVF-1rIXSyDOGDY7FcRMsnccvH9k27Q/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1JFdH1dDi0hkD4soZpCHoJl9wzAjpdXiO",
+   "read_unit": "https://docs.google.com/document/d/1Y7SKeqIuCPVi8nO-5KzGFygK2kinL-3Kr7i1zk6KFxI/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=14A91DLna49IPYpUYtU3gGLMNNyVbInhC"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Corporate Finance",
+   "sem": 3,
+   "code": "2922102303",
+   "years": "2023-24 to 2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/15zV1x0Snmmz-2xUEb8bZw2ZgDaFn5EHOzPEaaIERLeY/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1xbFuxskxSEGVInj4-3V1842sETgg09dG",
+   "read_unit": "https://docs.google.com/document/d/1MMfxCo6AYZSts1A3rEJbgVhV5dheuuw314Z8iG2qo2A/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1vBA6kslXFeWtPwhpFaOvMsLwZzQAK6mk"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Basic Econometrics",
+   "sem": 5,
+   "code": "2922103501",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1GcT5oO0gqIHMy7BXBreEPKRq2Ft4WrKPrMshKFftdLM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1FdiPQKPcaKCJJc6Q1QQtJWeJ4zjok5qd",
+   "read_unit": "https://docs.google.com/document/d/1me8xKBmmQEDotIf0diXC7VsIhayCql7xj-zUBC1-_F0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1QLOJaqL9aj0JWMRPS6KumZv8X--VOpjB"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Organisational Behaviour",
+   "sem": 5,
+   "code": "2922103502",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1WziN470u19cGNR2L6NmP2u-MedejTqk2v6Sk3P7RQj8/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=17SR5YriqjAQiNqNOAvHUmW98tHb-X1wi",
+   "read_unit": "https://docs.google.com/document/d/1XS5NbsX4xrFFnHajBlS6DXA28oLglAMnugBoGGmNJ8w/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Ubpmvx5MjonKpklXEyOCWfi8BHtpib4r"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Industrial Economics",
+   "sem": 5,
+   "code": "2922103503",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Gbqvwdp_gLgcvzAt3UnzV49IFo7K_jkzz3o5ibNx5rw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1e-6NTXS5Rlg-lPFEaqRjvKSVYEX7ix7T",
+   "read_unit": "https://docs.google.com/document/d/1tgJZAWeMleRGUPIRMZWDCvIg9oPqi9MjEIf3cstTwyo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1zk9XWG3RudwRhrNZkpGllqMCUvHjEPdy"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Data Science",
+   "sem": 7,
+   "code": "2922104701",
+   "years": "2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ciWFpv2S5n6vd870pT6CVXUvk-XCeYJEwU19uijRSjU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1-vscGZvvfgdoeGyjwKvHXJTSgett_GL5",
+   "read_unit": "https://docs.google.com/document/d/1VJwvKtWJKduiFxerpGw0WI0MwAR7AfYcFhg3aM-xm5g/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1-17kHjEJ86qiwtWwOfUPPOq37sOlwiYI"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Economics of Startups",
+   "sem": null,
+   "code": "2924001011 / 2924002015",
+   "years": "2022-23, 2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1q1S2ljcx55UO549iGasXWoizD66v_jK2V1tfyqz0bPk/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=15lWKPRb4L-dD0I3pqHtyIRnRqIJkxyjV",
+   "read_unit": "https://docs.google.com/document/d/1U9GsY0vDbWGESCUVsGs8Sx4Ie7puCSejvBUHS3nf_2E/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Btgi0CL6nuj5W5aPu4im8iuHAGMQsWOs"
+  },
+  {
+   "subject": "business-economics",
+   "subject_name": "Business Economics",
+   "name": "Legal Environment of Business",
+   "sem": null,
+   "code": "2924001009",
+   "years": "2022-23",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1428l_pb__vXIuSwzQ1NoxRqKKKx1QC7WHbnUsSH3sv0/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1ROyIyV28c4ObMLZVeiyVpGhHNaSDd-81",
+   "read_unit": "https://docs.google.com/document/d/1b3Nf6H3EQzz21k_Lh1SxyRCtooUNmbjNbZwV7kPn8sA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1VFXn8BDl8aNcAb1qPPx0QkwxKli-_jnV"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Evolution of Indian Healthcare",
+   "sem": 1,
+   "code": "6322471101",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1KD05gpH6N0nAA1oeItclfUzzqCzzWy3XqdTLMc5A1I4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1zFpy7xZxkeSYHAyPkDzr2_k229ccFJX5",
+   "read_unit": "https://docs.google.com/document/d/1kV2dAQY-TtUOo1i9GwhvwfXQczBxKw9C7C1FUqUVQHI/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1dCrEaZm4ICjgAsFbG9N1hvLrl7j4d2MR"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Human Body-Basics-Anatomy and Physiology",
+   "sem": 1,
+   "code": "6322471102",
+   "years": "2022-23 and 2024-25",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1xMXLxlgdc2XGG0JOFJiKzcSUZJ3Ho6F47A9l8KFnnbo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1JbxQ6Py64QWpR84CJEOu9n7PRU_eX06N",
+   "read_unit": "https://docs.google.com/document/d/1ZBIRZdHh156fsoC36rQWNJF1DEWmmNLhL9GriWnTlJs/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1h8nqwBqgzW8Bakm1qaFxNM5Pzai0qn9Q"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Medical Terminology-1",
+   "sem": 1,
+   "code": "6322471103",
+   "years": "2024-25",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1D-LW3_7t8PH4BH0L0ga40u3ytkjtyojc3MZ-eMy4EYk/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1zUx9NrLIA_-t3HtsINktrv7tJJS3VuPx",
+   "read_unit": "https://docs.google.com/document/d/1l-BEoIs88_qTT9AoYbORP0DvroQQo2ELQvcZLY56mlI/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1HyugDPBPgbPfiNOAN4_P694CKWshUXQr"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Communication in Healthcare",
+   "sem": 3,
+   "code": "6322472301",
+   "years": "2024-25",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/19qjSXtsC1jzDkv4n3sjf-7lTvw74HLS0dpHqraYmIMQ/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1FWx9GqP5h0Kxy7Br7rvAIsGudzLxtZAX",
+   "read_unit": "https://docs.google.com/document/d/1RId4s_l_O72IfehcploxWTl0K71lgtqghFEA9bDPD8g/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1rMKGys6N2YTVBr_Zoj5KQ0OeaiQEOM3S"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Medical Terminology-3",
+   "sem": 3,
+   "code": "6322472302",
+   "years": "2025-26",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ttWP28ucSbEvjD9CaHTV0Dni8uQXTDD6WVH3kZg-5iY/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1q5aKh_e0oYGLxLwTG1MvnTDtizHoqfkR",
+   "read_unit": "https://docs.google.com/document/d/1jsZZ0U1HFGAghmMJt7oEE04vYPKLALpzzB8k4HUSTyo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Oz_VMZiBErz1XJBJxl_YyrcnruojRDDF"
+  },
+  {
+   "subject": "bvoc-healthcare-management",
+   "subject_name": "B.Voc Healthcare Management",
+   "name": "Bio Medical Waste Management and Radiation Safety",
+   "sem": 5,
+   "code": "6322473501",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "other"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1DmAA1hioFHn_LZMrOxfimpSrpCg6lPCTxqTmh_zt5dA/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1oXg7kXbf7YzI0x_7mM8cDsMUizjrH-Bf",
+   "read_unit": "https://docs.google.com/document/d/17SdULO_M1skeAv9jk50Ej0PJ8h4iDPYlU2lFYKG5VAQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1vusQ0BaHpS0cxwAkv3OKDGpME07zjkYj"
+  },
+  {
+   "subject": "environmental-science",
+   "subject_name": "Environmental Science",
+   "name": "Environmental Science: Theory into Practice (I)",
+   "sem": null,
+   "code": "2181001001",
+   "years": "2022-23 to 2025-26",
+   "types": [
+    "AEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1uRDO0ttoCVWKAXonpsXLEZ73HR70W4uEyFjlAqFKMnU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1vdlV8LxlgSU3W4OKQYu180x3916VJYgh",
+   "read_unit": "https://docs.google.com/document/d/1iDw3KGkybj5yX7VwEg0xem2OVjENuwNbbTKVcF0qqPY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=12OjEJWVBco3MVan4cA09hiTU1RHHGuME"
+  },
+  {
+   "subject": "environmental-science",
+   "subject_name": "Environmental Science",
+   "name": "Environmental Science: Theory into Practice (II)",
+   "sem": null,
+   "code": "2181002001",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "AEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1FQ2ceRwr7o5Ooaye0eUAhcHsbv_sMXOWQI7MdVj-D8s/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1PtbGjPsThjaU0PJICv-14PL2xedncXWt",
+   "read_unit": "https://docs.google.com/document/d/196SIuNUR3YaGAhrvoWa7qgG8CKXbdehMHVXkHY03SyM/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1EkUZcqRkh-_Wl0OAea2n1lr0aNMb3wG1"
   }
  ]
 }
