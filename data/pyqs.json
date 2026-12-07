@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:17:48Z",
+ "updated": "2026-12-07T03:27:07Z",
  "source": "https://thecallistoofficial.com/pyqs",
  "papers": [
   {
@@ -257,7 +257,8 @@
    "types": [
     "Honours",
     "Major (B.A. Programme)",
-    "Minor"
+    "Minor",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1-Htc7S7bcR3RHi-OEf46CzjPda2y-fjyBNpqSK6qA_M/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1BxoI2NGQfWp8u5Lh9yLYDg_jWCLgyFyA",
@@ -362,7 +363,8 @@
    "code": "UPC 232167240001",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1j6BNMsJf5tkFgZfPuJzzrw85pVUj2AjhpXHqMigQiks/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1uv1kx_34svLuB9g0DFLzSimtHm2kElSE",
@@ -563,6 +565,22 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=16x1TD7N5sdyBwnyd_sewTWmPiJ_0LsQ2",
    "read_unit": "https://docs.google.com/document/d/1uJS2q7wV0APmIuFLjTAI63lQPn6yjmj0qARJLVWY2Yw/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1mCx0AC0ax5toWzPvMXzrG-1Dp92fRfUS"
+  },
+  {
+   "subject": "political-science",
+   "subject_name": "Political Science",
+   "name": "Contemporary Political Economy",
+   "sem": null,
+   "code": "UPC 2323100025",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1e104DjFKyukPywX_xoz1rQA1ZONm9p9DCjHdzojbTdo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1IO3X5WI0qXRfMw1bJO45bzs3T3wqk8wc",
+   "read_unit": "https://docs.google.com/document/d/1mkn43hKzDhL60q0rRDAYcsD6Wko2ib4yOzXy3HMc8aw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1kGq2BD-P6AUBrrmvt7SGq3wedAP913EX"
   },
   {
    "subject": "history",
@@ -815,7 +833,8 @@
    "code": "UPC 2312104701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1l2Yvkd7-gyKsMEqF6Ok9TI_FA_rVK_K8oPli9DvPtRk/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1LYHnn7yzjQv2D9cuwuOvB6Ds2tuPxVG9",
@@ -830,7 +849,8 @@
    "code": "UPC 2312204701",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/108fb4csTp4kCpkuTsDxSGJZdI5PmDoSWySZ7u6Kri2A/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1XTIsOsyOISj4FybgZWuEgnFuTxsRRHYa",
@@ -1087,9 +1107,9 @@
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1Rnux_p7jXXfiNl8ClTRn-Zg-aRnmtpJaVa9RxZ7VVDs/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/18PJJ5HpO0gf_HUXpqmgIY_8qi1rXcXgBVB3sLkmFy2g/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1QpUDjoXfZTtZziiHLIWBP2Xu-GgjEm0w",
-   "read_unit": "https://docs.google.com/document/d/1eE47pl209gx66kiXKsm8nXR7FxgaoWatRqzPAnUAXMU/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1hJSwGqvphpqopWDS4-0TMJefo73MEo1w0ZX9v1nYAik/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1HmzULFl-hgh56SKIpwBLiuHd6xnQ2-dZ"
   },
   {
@@ -1286,7 +1306,8 @@
    "code": "UPC 2272104701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1AP0G37jNmeCXg6lpiKOLrZAsUaBrReX1VlfbX8-s3c4/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1Bij1ihNrLN35mGjYo6tsXd-LYvsFfMK2",
@@ -1301,12 +1322,30 @@
    "code": "UPC 2272204701",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1f5x65eThDdPDMmbwV9wdF-GuV7S2oXwB4MR_Fu-Z0eA/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1GVQ0GF9apjHHlTlDvjY3Mev3ccPQKbjq",
    "read_unit": "https://docs.google.com/document/d/1o9I9KP31ecKymtd4Kn-HhEsujdBKMZvL4QoLTqE5rMk/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1KaKx4Sp2bPwahT1PYJzMx-pDM5UAAf_T"
+  },
+  {
+   "subject": "economics",
+   "subject_name": "Economics",
+   "name": "Economy, State and Society",
+   "sem": null,
+   "code": "UPC 2273100018",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "Honours",
+    "Major (B.A. Programme)",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1oxa5ufLJpG0Fo9gQ7O_pbW1UvBT7A9FRRRe0GMZzTmI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=16wfEKyhsapbx92-gPe7FZeKqFU9WSUav",
+   "read_unit": "https://docs.google.com/document/d/1kZRzOzkckWXskT1lliIqHPNdoxmwrce7L9Dvy_ctEdc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Dr8mo5CEPZbPqokqIV9wD2b3H1X8vQIa"
   },
   {
    "subject": "economics",
@@ -1781,7 +1820,8 @@
    "code": "2102204701",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1J-giBfL5ENPmToKha07KBDERN29Ti5uO9ZBT4Yc2xQU/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1CHFZjPZkxxQ_7B14uQv6GKqiO5ioLUNq",
@@ -1828,9 +1868,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1rYkrKLpQpwHPzQUmk0F39TLkApvV5wiD3PBgLiKNFiU/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/11Msn1X2iJ9QaRe8SmFwG7KnJncGB6J8XjP38WbzLCcU/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1snfghYWB4kv0NplH8nz8KUyEFOEeaHxZ",
-   "read_unit": "https://docs.google.com/document/d/1CvuLoczkcMB_YS18fFJUGOjMcV1PokOHTOEkwERwgOM/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1w3eolzVymmbCJPHu7KjHsnErq4GodX_v8pRwcUZddgk/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1-OJd8qGp7z2IlDMTeMSgs6YT-jNKdUA1"
   },
   {
@@ -2126,7 +2166,8 @@
    "code": "2232014701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1NgxLqXnXVz23SVQlOvDNpVjMV4zL1w4YNriDRxPUqyM/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=147eoEaYQOYSJ2JF-prDpHXXR1WFGG_Zu",
@@ -2381,7 +2422,8 @@
    "code": "2162014701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1y0J1CDVVxvzLARAnOSHi67E4SaLCvmCj6tC1yt8RiUY/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=10EKHD3FLvq7VSrmfYa1zI-0caqIxBcUY",
@@ -2396,7 +2438,8 @@
    "code": "2162524701",
    "years": "2025-26",
    "types": [
-    "B.Sc. Programme"
+    "B.Sc. Programme",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/17UAdlvDWDXWG_OdQ6PIeUf43-nZM2VzTOd-lT6sljn8/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1woDp2x6zJwPBxdOEzxqweMF6w0VzexKY",
@@ -2488,9 +2531,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1RD8V7vfymepleISsWS9pVPU2TmMVdb5u7obaeFaRwnQ/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1_h6WlkWb0_AV4wnHGtMnwS19sdQlb2iss9VDvaAMkCk/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1r1dJuU1QQRYlkXGVYzXOmU2oVKrJXkht",
-   "read_unit": "https://docs.google.com/document/d/1J_XJdOzDz7fAXw_sDnbaPOAgpvbt6POpZthd00zbnHs/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1Ot9zawq3viaovQvmjB2LW7BQ7Q7E6YCRk3eoozqE6lQ/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1epWSaId-2XCRhk0cSs38tM73Sx-52gSH"
   },
   {
@@ -2713,9 +2756,9 @@
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1ZS2rocHpP_KSlr7uUM-9LoU05K9UblORQSe5F5cKdp4/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1Zx7Tvx3zF12F79v4IZV-bZsxN5i0pCY-TaEcjIV9kBE/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1c3d-oz_Hx8ddyRqBPNPZqbbqgILIQQza",
-   "read_unit": "https://docs.google.com/document/d/1kV6g22EvaVux2i8-7IrUXJ9zHWJCXdPIEdAo_l5oSYM/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1K_qyquaoBIjgTXCUGVGMOfX1WakWPpAcs-h3j3Tki0U/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1VWHFZZRS3SbPNYPvNrhE8K6_4nv_2XWb"
   },
   {
@@ -2955,7 +2998,8 @@
    "code": "2302204701",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1GD0vDOFVFS-YKpiU7iikyX47JOG68BTo67HJaCslftQ/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1wkrUrPTFfdsKVkdHCQqILILzvb4SKB_0",
@@ -3618,7 +3662,8 @@
    "code": "2352014701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1IQwUDnO1Swn8OIOLqHEfWY_hhvAk7qKm9_kti8EnE4o/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1lsuxf6wsfz4-NID4XC1O0uB2edLa29Bw",
@@ -3634,7 +3679,8 @@
    "years": "2025-26",
    "types": [
     "Major (B.A. Programme)",
-    "B.Sc. Programme"
+    "B.Sc. Programme",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1SNOD3XDG82o6rnNCRLpFrStcVvXYNncuzx30_WMhIwI/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=14s8Kbdg9qO0GLObF6SvMw3dihyN7TLbm",
@@ -3802,9 +3848,9 @@
     "Honours"
    ],
    "read_paper": "https://docs.google.com/document/d/1vr8jVsR512l4vFk_eGSNIteLEZp0X_KedlI-BUeWaj8/edit?usp=drive_link",
-   "dl_paper": "https://drive.google.com/uc?export=download&id=1Gw2X7y7zQBHqa7TdbbODZWDbFPDB0rMT",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1SPgk8k0HI0XpogoK8U3XTFJ9a85Y0GeI",
    "read_unit": "https://docs.google.com/document/d/1hoqIMp9MD4W3l9Olt7-azusFbOThYEc8hCgKk0FPi-c/edit?usp=drive_link",
-   "dl_unit": "https://drive.google.com/uc?export=download&id=1gpfMtFZgJV9vVWUsfL6KwFw2e03PA2Pr"
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1V9WDiRNgZJbKEdDjUCp2a2BTbuGoFsoj"
   },
   {
    "subject": "commerce",
@@ -3812,14 +3858,14 @@
    "name": "Business Laws",
    "sem": 1,
    "code": "2412081102",
-   "years": "2022-23, 2024-25 and 2025-26",
+   "years": "2022-23 to 2025-26",
    "types": [
     "Honours"
    ],
-   "read_paper": "https://docs.google.com/document/d/1aWy_5gQHuhUmqBil6C2BBxP2FxRUoqDpX7RM22GyL0s/edit?usp=drive_link",
-   "dl_paper": "https://drive.google.com/uc?export=download&id=1oLkyH66cZVB1GmT7gxOjeFThz7iQeXci",
-   "read_unit": "https://docs.google.com/document/d/1iGYuOnPyFC0eAkXXhrTH2FT_c4DwC-f45nGe87OC1uc/edit?usp=drive_link",
-   "dl_unit": "https://drive.google.com/uc?export=download&id=1IFopkqmg_DOqyLOscYQBLFxTZ_n4GSgC"
+   "read_paper": "https://docs.google.com/document/d/14Pv-4u-LTADVOFKwS_t8Gs4Aq5HrUgWywC_P7R80JFo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1YY6dOR0vaaFkSgGo6x7Jnc22xiIbnKD_",
+   "read_unit": "https://docs.google.com/document/d/1SCwUFGz86oRwnpPpp3ApUDKrtZYKazndcv-EIkjNrPM/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=12eSUTlR7l4iyJXMoXWttEmInRTYx1U1u"
   },
   {
    "subject": "commerce",
@@ -3827,14 +3873,14 @@
    "name": "Financial Accounting",
    "sem": 1,
    "code": "2412081103",
-   "years": "2022-23, 2024-25 and 2025-26",
+   "years": "2022-23 to 2025-26",
    "types": [
     "Honours"
    ],
-   "read_paper": "https://docs.google.com/document/d/1kr_Rmt6ccYMeIr3DiDcWsTM3218HC4x6NtuUTTHq_e8/edit?usp=drive_link",
-   "dl_paper": "https://drive.google.com/uc?export=download&id=1T8rBNCOaEfDQjfOI0SDPnmVkBDIAugN3",
-   "read_unit": "https://docs.google.com/document/d/1tTL5TJbHZO2yIIfppSoRootoZLyEnC28DH_l7AM6VIk/edit?usp=drive_link",
-   "dl_unit": "https://drive.google.com/uc?export=download&id=1B2x7y16iXu4jLq12BZJmgFej0eKe4gI2"
+   "read_paper": "https://docs.google.com/document/d/1iObatVK7zM3O9IroYPH8hgiBeJ7Og9RjQzbkopvCAeI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=18SPzSsuAh_OvIgodVvw-wKiDPfiMLewP",
+   "read_unit": "https://docs.google.com/document/d/1giU-rKCNQ9_rKSUwaPGQuisXtZ2gQiIRqbIcXpgqvaQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1T7SMMIcnPfa7JbT5jGgQO27rjE3DrLiB"
   },
   {
    "subject": "commerce",
@@ -4163,15 +4209,31 @@
    "name": "Consumer Affairs and Sovereignty",
    "sem": 5,
    "code": "2413080013",
-   "years": "2024-25",
+   "years": "2024-25 to 2025-26",
    "types": [
     "Honours",
     "DSE"
    ],
-   "read_paper": "https://docs.google.com/document/d/1moW0D_TJcq76UkFeU-UYKSEqtL9w_Tp2lOxOF41DNAk/edit?usp=drive_link",
-   "dl_paper": "https://drive.google.com/uc?export=download&id=1bf_xuBEa_mgwU1g82dIZZqdDlfgDUJr5",
-   "read_unit": "https://docs.google.com/document/d/15aEC5B2Jc4hc6AVmZwSu1RRzEmFQEUDl9dwd_bib5b0/edit?usp=drive_link",
-   "dl_unit": "https://drive.google.com/uc?export=download&id=1Layd_OKhuxpek9NeCh-lFhYVzrIVuDmF"
+   "read_paper": "https://docs.google.com/document/d/10eT1_GelNjII9jrGl5WYn1NIZXhDeAI5Wk3ZTidReCg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=10pug3NrZhB3QDxokeVNp3nbdVhQ7y6K7",
+   "read_unit": "https://docs.google.com/document/d/1XoZ-DIZSuPPI5dYdDU1MzYeL-n0GZ4-fJVt_HPsju7c/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1S4ajeynE0Q7dlhtML2XZyUrsOeMasePK"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Auditing",
+   "sem": 5,
+   "code": "2413080015",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1unCBadj_-ZY0e6QprlK6gCRvxBEvICoIOtriC_Ij5-0/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1u8s1WelKY_hKmhi4eFqyJHu5qkWsNimQ",
+   "read_unit": "https://docs.google.com/document/d/1e9-uBsZmO_t3WQiKISCH9EKfxaxGWPu6KMdaNpP3cQc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1wW56NYYPyKyiJCVLSfsC3c_UeqsevmvU"
   },
   {
    "subject": "commerce",
@@ -4208,12 +4270,77 @@
   {
    "subject": "commerce",
    "subject_name": "Commerce",
+   "name": "Organisational Behaviour",
+   "sem": 5,
+   "code": "2413090001",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1-zvwAfvQhYeW3EMtd9lXFrq97_GFhAbkFBLCqWsOV8Y/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1lPAEGIzuSB_NpLKIJTLPTUZ89_YjEWKU",
+   "read_unit": "https://docs.google.com/document/d/1TAe9MR4Npc5x3Fh6cIIqJpf-IZ0C1Iai1i82JKmg-T0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1rs5FWGmWVZJSUCfrx5hVwJv8JV555z_z"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Financial Markets and Institutions",
+   "sem": 5,
+   "code": "2413090002",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Qheb03SW7sHaKG4tgXA0urUSDCe0PdK0v06LxobaM0c/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1C_UkhxZi_8AMqE84Hz0YZ4QyKDQ8fDkq",
+   "read_unit": "https://docs.google.com/document/d/1xVQPKa4gfXg9zgxxjgESAViRs1SqoP6vlRqiH4mWE74/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1OY4FfkY1-SiVl6_4_bp72wrHGkCx6gaF"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Sustainability Marketing",
+   "sem": 5,
+   "code": "2413090003",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1hepg-6GSNDoFficnpmkKPT7uv1RRBFZzsR2Gu20PeXQ/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1ymjrXTG4K6stPOgUFakdq-RTUVxWAKDe",
+   "read_unit": "https://docs.google.com/document/d/1J_xbGqi-ODtja3APnjLSpYdFKMyVC375-H6fjASzOD0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1GexaZuI6odU-cELLQ4ppMhvDC7uFNaaE"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Auditing",
+   "sem": 5,
+   "code": "2413090006",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/14C_b_4Ww9OAKD671Al62qKFUFSE-G44ErFYA88RP2eo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=17f0UuGXnzSXwVSUW0bORrBNNI40XYQnS",
+   "read_unit": "https://docs.google.com/document/d/1kp74vvFA-UH2XeRR-qXGocDvTSQtBg4bkDigL1eX3bc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1EtQ6nX2LUT4vnpSio-Xops13u5M6EOFJ"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
    "name": "Advertising",
    "sem": 6,
    "code": "2413080023",
    "years": "2024-25 to 2025-26",
    "types": [
     "Honours",
+    "B.Com Programme",
     "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1JN1RmfYt_lxsE7Isj7Slv5QLRY6twDPm4c70VZUJ_fE/edit?usp=drive_link",
@@ -4224,12 +4351,29 @@
   {
    "subject": "commerce",
    "subject_name": "Commerce",
+   "name": "Investment Banking and Financial Services",
+   "sem": 6,
+   "code": "2413080022",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1y4vdGbbgvQbYg8ypHKU3rabMPkn24vr2db8oMZAnzj4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1YJhxs20weGmdUykNqKHjNhidxLpXnYJ6",
+   "read_unit": "https://docs.google.com/document/d/1KtnI1gT7XK7Za30vL1lbAW2m9zjfasFNlzEhZ9dC8KU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1vGiZw1sCJYEVAbZOtOkyoROtEpFH3r-r"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
    "name": "Business Research Methodology",
    "sem": 6,
    "code": "2413080026",
    "years": "2024-25 to 2025-26",
    "types": [
     "Honours",
+    "B.Com Programme",
     "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1qwnyDtHZxvLwpwazioC2EbZVB2qqIob2mO6bUt_CgcA/edit?usp=drive_link",
@@ -4246,6 +4390,7 @@
    "years": "2024-25 to 2025-26",
    "types": [
     "Honours",
+    "B.Com Programme",
     "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/16IIbBe6rYW71KtyjVVFt33twMVfxFBzDqhDr5OuD1_w/edit?usp=drive_link",
@@ -4256,12 +4401,61 @@
   {
    "subject": "commerce",
    "subject_name": "Commerce",
+   "name": "Fundamentals of Investment",
+   "sem": 6,
+   "code": "2413090012",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ivnIZrZjnf1Q4m0v6j43iOAF-mr0N6FsmMHz2dDRsSM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1SSSI0nvLWcPcSWBmiBvAAwujb2ayp-PZ",
+   "read_unit": "https://docs.google.com/document/d/1rvpBG9TROxuyQHPTJQMyPgwumULyoE4ay_MmcKUdv3g/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1T9jdf4EU3obPSG0N1_aVldqYmNRtJDQx"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Business Incubation",
+   "sem": 6,
+   "code": "2413090015",
+   "years": "2024-25",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1kXx_b4dY24coglv8s_grG8Mr8WdDQ33C9TtUfWjPIgQ/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1qpdOpeFAi3IqO7TKimI_ASq6tHe2SSSF",
+   "read_unit": "https://docs.google.com/document/d/1Iv-vI26mCaZPpY9tmpSPnl4JUwP7XPTrtwmfeM0jk5w/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1ea4sUImXiEKNoxvHUCEVexT3g1t7ZKFO"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Banking and Insurance",
+   "sem": 7,
+   "code": "2412084702",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1pRb6tKO2tTfVp6p5cUcJcBpgqXiMYRjEw4y_TrVcwsw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1D-eySg2rIwEv_X0ylfFrRNTf0N_m9h26",
+   "read_unit": "https://docs.google.com/document/d/1kS0kfq29aXuuYWlRpeTXBJdt7V82ra_TU2-gvw5lQSw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1jcXN5NcYmcC9bfh5VDsRIEkVj3xU1wFt"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
    "name": "Business and Macroeconomic Policy",
    "sem": 7,
    "code": "2412094701",
    "years": "2025-26",
    "types": [
-    "B.Com Programme"
+    "B.Com Programme",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1sDvnr1otN-WsNvMfMNSU1L6DNmxvjk2WVuwo7MbOdpI/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=15aMmzsqLndynNq9OM2-c4sShSZUq9WJj",
@@ -4276,7 +4470,8 @@
    "code": "2412094702",
    "years": "2025-26",
    "types": [
-    "B.Com Programme"
+    "B.Com Programme",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1IfG2XwUS4RRam89GXS4IKTWj8AXG2_zo2zSCx8uTgGU/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1uHyYUQRxVfNULnNSMwJDqJ11E9xaTP9k",
@@ -4292,6 +4487,7 @@
    "years": "2025-26",
    "types": [
     "Honours",
+    "B.Com Programme",
     "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1VJGrpKRQpzDpkIlN5iNf8kuRD0tH88dtG3p4MNBFkYI/edit?usp=drive_link",
@@ -4340,6 +4536,7 @@
    "years": "2025-26",
    "types": [
     "Honours",
+    "B.Com Programme",
     "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/137zCirwgiXOt08oOBFxlQqNySbdZuKTE76wLUdeYbtM/edit?usp=drive_link",
@@ -4362,6 +4559,184 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=1vdR-uS5M3N0b-jMNG6FnHSS63BisgJb0",
    "read_unit": "https://docs.google.com/document/d/1s-10CxoZAT-2tQw8s7WNYwOPOs-qmfP0KqHrtgI3dq4/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1jdHJ_rMaCFkdElSHBIWKg-fYOmjLOfHN"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "International Finance",
+   "sem": 7,
+   "code": "2413090017",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1kgvJJTYCR4LnoA5gChm0oYJoABHD2GNDoA2HIwET1Co/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1-WoR06PGgYfGJjFtWtGVqc345m-pcLdz",
+   "read_unit": "https://docs.google.com/document/d/19IOKgQKyiZQfaNxEcbl_m9kVUmTVZ3ppNlMG8WBv9aY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1TWMlF_yI9INfxl2PLSqRY_fKOc8jy9i2"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Retail Management",
+   "sem": 7,
+   "code": "2413090019",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1WDJpSXqUGKHV52Bs6OoYw9zViThF3K4BcXhVtm-9QKg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1SZ18RTem2NZUCpT8Umw0qBh_OIH7Wgn-",
+   "read_unit": "https://docs.google.com/document/d/1_GUrQn58wUnLKIyAcNb8XWxXDfmrpNZz_4NCsvCgFLA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Yet7nXU2S6nLW2ZSUlc5MklqKPjbumaP"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Consumer Affairs and Sovereignty",
+   "sem": 7,
+   "code": "2413090022",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1A2ZoGtHuad_asauCMDjSHb0Z_Ow8hFiSdL7YiZuSPgg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1rPZpTJeREnOPLFLlelpOFaCujchh9byr",
+   "read_unit": "https://docs.google.com/document/d/1IathUQmOHvnyzMSb0gC8bWWxOmWzLc-la0ZAJi1qEUo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1_cNDOLylMlrRFOVp-mjwPtB7QC_xGuUN"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Corporate Tax Planning",
+   "sem": 7,
+   "code": "2413090020",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1q43IrH12GUvZx_yRTVKTU_UaZkPRbwVaZII4xMhVVt0/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1BjjkwyqgrbisDI1HXxwuC1TUbRDTKb_0",
+   "read_unit": "https://docs.google.com/document/d/1neX2qTbIS5WnEqYy2FKbbdzjEnvHRAkgjuaU3Z0zUUc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1rquNQ3vFbk9lEIYQ_HjLsgYT3iSHvTkk"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Technology in HR",
+   "sem": 8,
+   "code": "2413080031",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/14tMVDsuQt-SyPichpwquk8enoX089J7Jh46WkFx0wOY/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1dkVxljZsuOe9_rgSwzvcfDTh4-bOxYO5",
+   "read_unit": "https://docs.google.com/document/d/1DMt4UxrLQ6uQAWPdOCpSLR9-sFrRzuAUeakpY87dmM4/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1e249fEsDwtYXmF3ty_r5-XLXGj3rAEYA"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Business Ethics and Human Values",
+   "sem": 8,
+   "code": "2413080033",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1TPUEHMCjqCGgH_ZSOXVSS6xCYBLGV3ImU-ml2Rd9iMg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1wpyXRMy3UMQ9OGi7wXUUgBnK0FsO2El3",
+   "read_unit": "https://docs.google.com/document/d/1-Ulb1e9ruAJFQYF51YCVqATXO5JJ1UIY8NdaqrRY-5I/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1DnRf1YQWcqY-r1fem34mM56nkSICO-sR"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Distribution and Logistics Management",
+   "sem": 8,
+   "code": "2413080037",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1INuWwMhBq44NdeGAT-AKM7Ia2VjRchjwsvNfs84KO4c/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=17vtMmkdwAeNruTsr5I3CmLvY6anbXvyx",
+   "read_unit": "https://docs.google.com/document/d/1I9p2tbs82MykXVU5gPObfdsu8JVChRxqDfxTXQzwLOs/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1EpllJQUFPLvA98b0u7Tu3pWCydOCFnI0"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Rural Marketing",
+   "sem": 8,
+   "code": "2413080038",
+   "years": "2025-26",
+   "types": [
+    "Honours",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/15p18T5Z3o1q-NCl6cvgJRvL03TjYRGIXYTr_O2bT7Ao/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1YVtsgPqSqaXFljdgy9naZPjpQVGBvmXe",
+   "read_unit": "https://docs.google.com/document/d/1r7r3__wtX9OcEFSMRtrAe_Q3N9_clr90aiKKXkMOquk/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1WpM-xD2c9xDtiDo395erk4WjIV4k2Geg"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Learning and Development in Organisations",
+   "sem": 8,
+   "code": "2413090024",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1EgZhScayt2d0WNq4l_t4mPTO4yqjVPe1-7j2F3s2o2U/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1w_rxhl6jkuH-BKiVxNG_bVCoDarN8Uo3",
+   "read_unit": "https://docs.google.com/document/d/1GS9iQQnRmeTRG-u5pt0tmT2zUzc_0uZ8zsqKixd1Ci0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=14FhhHzrcCUyyL4TmUG3nHZIz3IgWQ7Al"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Investment Banking and Financial Services",
+   "sem": 8,
+   "code": "2413090026",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1A1sFJ36SNDXx3UNFKmWrPXJyEjvhW_Ks7OL9xGnxUWw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1QirQ21w82KeU165BhBcjQ6QeZiFL8jBs",
+   "read_unit": "https://docs.google.com/document/d/1pZ6RVNP8HffIN389EiLj-xg398knvpK9vBO2PoaRm-U/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1lQVgtv_OU7DhKR4bqRAB9kXLEBcen7VP"
+  },
+  {
+   "subject": "commerce",
+   "subject_name": "Commerce",
+   "name": "Brand Management",
+   "sem": 8,
+   "code": "2413090030",
+   "years": "2025-26",
+   "types": [
+    "B.Com Programme",
+    "DSE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1R-d4eVdKsviJubFV2qPC_xnElXsoIErRWNWCCJErUt4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1nyxx-ucJofVGsOaMqIT-xLwJh6rTdtBp",
+   "read_unit": "https://docs.google.com/document/d/180mHOKhvjRj7I_lkCWldZBJA_AeoltZ8PaF4AIm8Kg0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1U2dx11TAiOXNCtkusOkna1IMA_gcvHkx"
   },
   {
    "subject": "commerce",
@@ -4801,6 +5176,21 @@
   {
    "subject": "chemistry",
    "subject_name": "Chemistry",
+   "name": "Chemistry of Food Flavors and Colourants",
+   "sem": null,
+   "code": "2176000002",
+   "years": "2022-23 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1H5W8REX5Nn6RKzMH8N07UaEihfgKUheS6r95EwMNoVw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1u2gVSiqWR1bbZkhd-YEHiItXAS7UtWk-",
+   "read_unit": "https://docs.google.com/document/d/1PABKmXJi6CYNChREuxtcsEx4U__5VTVt5SZ417b1axQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1CM7P3trYIhoY89hB-7yJmAxd91A334xP"
+  },
+  {
+   "subject": "chemistry",
+   "subject_name": "Chemistry",
    "name": "Lab Testing and Quality Assurance",
    "sem": null,
    "code": "2176000003",
@@ -5049,7 +5439,8 @@
    "code": "2052104701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1MfXtG59rHA8KtWkTsv0D3D11PAnv4mI-KXmJM1ID4PQ/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1-bq6euc6vpUnU1ngNMFeGIGhTI20HOCB",
@@ -5064,7 +5455,8 @@
    "code": "2052204701",
    "years": "2025-26",
    "types": [
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1oO0MPxqbk6rKpbj5ZW_mkD-ZVvmG3Zs4PTVVpj4pjtA/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1xghGThvYEo7JxowIpmdjXDU3ge89u0Y-",
@@ -5276,9 +5668,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1fX5Sdikb8n4wI8FOvMcHi5Izc2iJLWinLiVZjXSFhLE/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1P8i0mXB-E7EEgTt4hBm4eVheplqe3Ve1MsSMUzLcI4A/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1vpE-FOaIPWul8DmymnhAoW6W2y2OHWoY",
-   "read_unit": "https://docs.google.com/document/d/1n9hcr_XQV3gJ_UM07EOB13c8w_e2KlHKHlHH1keqMmI/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1MTJvzYCwdgVHfJZI_H8Rwi8Eh0zEFchngYnA99Q2ySA/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1S4fwpvpRfMw0o-9OXpNQdRe6gG0srXWV"
   },
   {
@@ -5487,7 +5879,8 @@
    "years": "2025-26",
    "types": [
     "Honours",
-    "Major (B.A. Programme)"
+    "Major (B.A. Programme)",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1K-v-pSHi_hnDBin48F-VgxIBZmC1FUsjMc4g1M_ewFk/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1qe5IdkIfYQlsTbnlNKIYxALdLVk_9dy1",
@@ -5587,6 +5980,21 @@
   {
    "subject": "english",
    "subject_name": "English",
+   "name": "Digital Communication-I",
+   "sem": null,
+   "code": "2035001002",
+   "years": "2022-23 to 2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Oj4IzuzmXhTELmYJ8pVmhWH56m6YhDvxZYAog2WwaIU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=17Q2_oQ8f46gfEP2iPI0_MLGzeA-Vo2NK",
+   "read_unit": "https://docs.google.com/document/d/1jlwGVoh4XAKf4XVqOBeYTta1CssuRIb0tFT9DrKSBgQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1K3gOnnIWFppI45P9iCP0YeuxB7HJW_SE"
+  },
+  {
+   "subject": "english",
+   "subject_name": "English",
    "name": "English Language Through Literature-I",
    "sem": null,
    "code": "2035001004",
@@ -5680,13 +6088,13 @@
    "name": "Communication in Professional Life",
    "sem": null,
    "code": "UPC 2036000003",
-   "years": "2023-24",
+   "years": "2023-24 to 2025-26",
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1_OygnGPuvbY5sOQvAXQFWDg8HK_GxPSntoHmD4ZOhFI/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/11O6jzMnTHPa6X-RCBmQvumXey8cSfe8gIgIasB8FT2s/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1a5IZx5qidh5HEaTSrB4HMtjiYzUCi4WZ",
-   "read_unit": "https://docs.google.com/document/d/1H2rAsAOzyhnChPOwZEFaJEVgmRItX1NBEMdi3sw4r-Y/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1C1x4fICOzP_SV7iLE06cCHtJT89tHJ80gXv-oLVYdYg/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1B46vtjiUNWm85LcKY33IE3ec9L3ioEsP"
   },
   {
@@ -6084,7 +6492,8 @@
    "code": "2342014701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/10MLONIEQrYDu1lvYzwPL4via4SGj4K93Fwh97VRTSU4/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1xzB0StPImC1ZLdndsAaL4V4dcIezgYyz",
@@ -6267,14 +6676,44 @@
    "name": "Digital Empowerment",
    "sem": null,
    "code": "6967001004",
-   "years": "2022-23",
+   "years": "2022-23 and 2025-26",
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1apxae5U3ewAv3hXikUgiz3_U3kkTVKxCt0SfNqVYf8Q/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1SJn4OIl5uC-IXCZZjHjdB2PmaBfr8AXhBi1EdA1JZnY/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=11-EdCF06YIYLwzI3OmujPKnI1X2qVYwX",
-   "read_unit": "https://docs.google.com/document/d/1wxuDdG_fOs5Flx61ud80ftPlN_Qhr9p1I61bZ9XGhAs/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1z_WLkrzj6y12IzPOmLdmcra5PijL4mZAiWr4XGTJy0I/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1XS2PZE5D8FL9A6RJovKTYs9HVpqdqScE"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Big Data Analytics-I",
+   "sem": null,
+   "code": "2346000013",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ew3xbp2VnniS0qvzqfnZk9ac3r4T174M5ijp7ePi9d8/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=19HXEi7erIZx8uD0YEZW2rivFkUNF0FP7",
+   "read_unit": "https://docs.google.com/document/d/100XugTx7FgYQxsUFVuaHT0yHOg2LAPAnOVRBGvQchoc/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1dMMGrYkdd3plECBRqxfl_rBH49kPxi69"
+  },
+  {
+   "subject": "computer-science",
+   "subject_name": "Computer Science",
+   "name": "Big Data Analytics-II",
+   "sem": null,
+   "code": "2346005001",
+   "years": "2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1weoU6KegIHtD1QrEy-t67bur4-MbeSNk0keNks1LUvI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1PgiVXoKVi4TEjABWvPKNF6fwuj292SgD",
+   "read_unit": "https://docs.google.com/document/d/1KgPHrIgFTO6V1YVH3KnpWGXlAhjJQ2-8n9T3eMDv_UA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1emnlo52Qm56wlOeF3m5GZRbxUtQHcOZn"
   },
   {
    "subject": "electronics",
@@ -6539,7 +6978,8 @@
    "code": "2512014701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1nLZDmXCFt3kpqzNXzNfktKlNRO2W3ChMIB6iR3K9S_8/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1ru8gB-vjO6vpi9Lrn9KRYuZhZHDz0k7V",
@@ -6554,7 +6994,8 @@
    "code": "2513010017",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/13BrvtKJGbcsyg9PipoNQaNsHIIpFf0Nasuq4TY-lVA8/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1rca5NYDG4PCDwnSuBqQjiJz6k7YuModi",
@@ -6569,7 +7010,8 @@
    "code": "2513010018",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1eifzo_Y4GUdEQTyXjErOui29Hwd5KhwBu-w7dpxAExk/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1hf3aZagG4kVK-HAMrU_wupehjD1sF5k9",
@@ -6584,7 +7026,8 @@
    "code": "2513010019",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/13voHmzPsvGRIL66GuzBRSTh-smJvwgeva4NyItPacRo/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1SUxNZbEV1xyiXPO39WmGBNk1_QnABasw",
@@ -6599,7 +7042,8 @@
    "code": "2513010020",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1vgjPfv821CEvZEoGAyEkq5sXzcFLpjwE0tESgzRVbq0/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1NsgUKpOwY0W6Nv0p19AvnpdgS1c2V0v6",
@@ -6614,7 +7058,8 @@
    "code": "2513010021",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1ta9PGr2zG_PqOz9V0P0lwjgjFvqAeIj-8vkQn3dU0Pw/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1neMl1BNXroG-3wdmyh0zxfxmy4-a8Vln",
@@ -6629,7 +7074,8 @@
    "code": "2513010022",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1jv3qdL6cLco8jSLq6_jsznxqEYXHkG034qMKtwAFIi4/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=10RyWaXB-xaM92oMsHzYDcw_S_J3-Ayba",
@@ -6644,7 +7090,8 @@
    "code": "2513010023",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1piV36ofiTeWm7NOJp7ZnrDx3Ls4Vp2-gOCLuA1C1Hn8/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=15dECfAgpFGmqMZn_3widmP6YqaUDEGC5",
@@ -6659,7 +7106,8 @@
    "code": "2222514702",
    "years": "2025-26",
    "types": [
-    "B.Sc. Programme"
+    "B.Sc. Programme",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1ddbIDXmJ_zmEQsdemhkIcFO_5waoMg41NIMXsCDK89g/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1mIKz9DUkYCi5p5D2ejIvrnnw-ZHnmeQs",
@@ -7229,7 +7677,8 @@
    "code": "2922104701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1ciWFpv2S5n6vd870pT6CVXUvk-XCeYJEwU19uijRSjU/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1-vscGZvvfgdoeGyjwKvHXJTSgett_GL5",
@@ -7407,13 +7856,13 @@
    "name": "Working with People",
    "sem": null,
    "code": "UPC 2336000001",
-   "years": "2024-25 to 2025-26",
+   "years": "2023-24 to 2025-26",
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/19xssVwRoTTxBzm3uq6F4h0gSDPzevGR5gTNi_PMlY7E/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/14N6pmn6xT3e5ZsKf58Y9JmHvv2D0AcXCzWGSB8kNmUk/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1iDqwLkMRKspBSjn96UbT9IRDj3B_z1qO",
-   "read_unit": "https://docs.google.com/document/d/1s0J-o-0mxSZykvyjpz1NZ-2hbB-LySDa_btY7a4X3kM/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/19Rd957EZeaxMcMnTLIk6fEPFm4hKTLIeLTnGvGi5H2A/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1op0I8mNXJljsMBuNexF_QVE6jZM_CHLl"
   },
   {
@@ -7430,6 +7879,36 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=1A4hM3QLHzN56-nncO9VpDPWkmK2UoAJl",
    "read_unit": "https://docs.google.com/document/d/1mjnCZvWOd2RVyiMFdJeYxIo-CQYCUdzyFnIEcMNBuCo/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1lZqmwyckvXZRpQkxHKXeZoavg7GZmUSt"
+  },
+  {
+   "subject": "social-work",
+   "subject_name": "Social Work",
+   "name": "Participatory Learning and Action",
+   "sem": null,
+   "code": "UPC 2336000003",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1n8xXqaWxH7rucelJ3RqWvUNBwIl-YY7hOYL5ah-fEOo/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1NPUeSvYu0GttIdB9p9rNjERa4GdJw7gx",
+   "read_unit": "https://docs.google.com/document/d/1COjrnklgN_mEzJY_EOH_EC1PkRfxeMeHxK2UOBlS5jw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1lYKOzdCFGF1HqkE_AaWNDbqC0RdSG4r8"
+  },
+  {
+   "subject": "social-work",
+   "subject_name": "Social Work",
+   "name": "Programme Media",
+   "sem": null,
+   "code": "UPC 2336000004",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Q3jKhsQEd4vAElYiNT8YtznWU0_l80ttWPXFyFpZ0OE/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1W4OWRLcGbafk31KqDBxrJzSnZTvlpy9z",
+   "read_unit": "https://docs.google.com/document/d/18Poso1GrjCoK8zN9-o9xHURykZsBldTg0l6fA1dwJ9c/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=12jdXmjyiK1nwKH7fu8dIfgRB6dybggWL"
   },
   {
    "subject": "journalism",
@@ -7453,14 +7932,14 @@
    "name": "Introduction to Media and Communication",
    "sem": 1,
    "code": "2032181102",
-   "years": "2023-24 to 2025-26",
+   "years": "2022-23 to 2025-26",
    "types": [
     "Honours",
     "Major (B.A. Programme)"
    ],
-   "read_paper": "https://docs.google.com/document/d/1nMQrcOIFfJN80JmWwHHrTCsjKIcrqZMlCY3wyDp90X0/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1ox4xKg45pT4qVjbdOv13PQA0Kw27mFlcB6UH3GKhbH0/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=13tVpYdZ94txBcKO_UiCoeoI9oA-wFdah",
-   "read_unit": "https://docs.google.com/document/d/1iKaPApOqO1t9V7DzhytmP8LxcC37hdIgD3H2pBhAiPw/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1vh2Zpk0_BmAydnGlAmnJ0kO8EEKxQ0QUfJA52hjhpiQ/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1QvbVyO8R38Y_RNGKjuXs_nnrD6BHAVh8"
   },
   {
@@ -7576,7 +8055,8 @@
    "code": "2032184701",
    "years": "2025-26",
    "types": [
-    "Honours"
+    "Honours",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1_wHkE03fqJXkzY8ydwxfsSJ4TG5PDsHZCQB-CSM8Luw/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1SU23TAQUeykDyS1WfhGXNMThQLrQBa4D",
@@ -7595,7 +8075,7 @@
    ],
    "read_paper": "https://docs.google.com/document/d/1yRhvgV1yXxzNy1ytIi66W67991ysSj66cISIWpAsQkU/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1N7ivYjEil3niWfINP2u48wwzpXr9PTax",
-   "read_unit": "https://docs.google.com/document/d/1SYxDmJJzB_-xDd-TAOGeid5duAWhTKzVtufppwBkyWo/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1i-9hjO6G6N2aHgCu9t9r_45CV5jQWGQJqU24eHSJHUU/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1yEdpVVmeW1VEtngNfea5wLnzsBll5_KO"
   },
   {
@@ -7640,9 +8120,9 @@
     "Major (B.A. Programme)",
     "Minor"
    ],
-   "read_paper": "https://docs.google.com/document/d/1-RsFYC4I_FkXTEikcUc8t3HjcitDeNS2XlZVBmtUAkg/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1DV_zXJtcsNtOeZy46_FSuF0D7WtFPM2StcZSjZacayo/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1KAIrznsRHWQWmIOomsB6CcRi4wCqragw",
-   "read_unit": "https://docs.google.com/document/d/13Fi3gUcgC7JOnUFajZxFT4oXMvrhCZiPZ9k8h4kCQXw/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1CtZCtCkqFQ2fJBMpBfYQFVih0PzUzdVTq3TCd23I5Os/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1nACDodYghtQgdlu-xbXTsClI0RgE5HJk"
   },
   {
@@ -7657,9 +8137,9 @@
     "Major (B.A. Programme)",
     "Minor"
    ],
-   "read_paper": "https://docs.google.com/document/d/1luseTops1XZDaZ2ShimxlkNWrhWfwyrP44dhzccPJOA/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1PG-4whD4sowMsrsRGjfyws5ZLZ3cDJfPNoVSb5mMtss/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1rzv__RQdD7W8URrngwro5AgBnVPBLKZ6",
-   "read_unit": "https://docs.google.com/document/d/1fyp1lGlPujvkEQAtakzyVk88RjDvGMR_sLnGW32bW7o/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1xpJv1sKP8uILJq5h3MM_N-dJT-AG2uerWdeAsxVOUTg/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1l9uco45f7PppYtjFPgFf8p_eTgfUoOSw"
   },
   {
@@ -7725,9 +8205,9 @@
     "Major (B.A. Programme)",
     "Minor"
    ],
-   "read_paper": "https://docs.google.com/document/d/1OxygjotLa17BLjhSly7221CoTbQQ6oXoWonu_w3kKww/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1sQTG1Msjl4LK8MMdfQhqjg0LEotG0YEsundAEWNtVEI/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=153JmXTHBAow-lWuqT0evGIvGW33WJaDc",
-   "read_unit": "https://docs.google.com/document/d/1SbY9r3A6d5wbPP9wDvhgme5_Pgdo6rq86MNEcRXOaO8/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1nFmT7ekpxCzQZ_pMDrReG7hd6K9Tof2cZBVOTO0626g/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1Dz1d8JFcr07camxZscfvXEBZcRXSiJgJ"
   },
   {
@@ -7739,7 +8219,8 @@
    "years": "2025-26",
    "types": [
     "Major (B.A. Programme)",
-    "Minor"
+    "Minor",
+    "DSE"
    ],
    "read_paper": "https://docs.google.com/document/d/1fzQe__YLEmfO7j6AP_qyCK6bFUbUtB8fbvvOPZ1lLJc/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1MN-nhD5d3XQaHl4jUxzUpxHaAV6UFpd_",
@@ -7752,13 +8233,13 @@
    "name": "Geography of India",
    "sem": null,
    "code": "UPC 2294001002",
-   "years": "2022-23 to 2024-25",
+   "years": "2022-23 to 2025-26",
    "types": [
     "GE"
    ],
-   "read_paper": "https://docs.google.com/document/d/1oPItZJZ0ys_y8zbcN_BemB8leuz2j1qG0snMB0aUu8Y/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1xqyaOTS1hgnhh64_Q9WmfO1SEmH0sWCEQPCs6ckLRJY/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1nF7LEakODBaLMrf69onw6PJMfD7JYQZJ",
-   "read_unit": "https://docs.google.com/document/d/1DQJotuFoPZKL_fVpaWl5_dK-bZ9oXODgeeEMdDagDDw/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1HffLVDTFM2zdOdonvzmvV7tWzUZ3coxBqZuzi1dxd90/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=13af95yL_weldFjazd5hJdQimrqOPAc5m"
   },
   {
@@ -7782,13 +8263,13 @@
    "name": "Geography of Tourism",
    "sem": null,
    "code": "UPC 2294002004",
-   "years": "2025-26",
+   "years": "2024-25 to 2025-26",
    "types": [
     "GE"
    ],
-   "read_paper": "https://docs.google.com/document/d/1DJbsWZRZd8D7xI4Ib3pjnDRx21F6Azb-AGY9MPfeh6c/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1UPQAGxk-EJEY7tP3RCdFMNulLpUxL74tAVbnqgP4DcE/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1qieDwzwD929Bf1ox9qtAoP2KmCD3DHhg",
-   "read_unit": "https://docs.google.com/document/d/1nk1P_kMR_R7WAolZssR0moMZ1aGlSSjlM6lgTH9UICY/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1nqcyZ4FFCvAvn5DidkAenwF5U3GnXpSkYJRVrtr-vhk/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1EnDsuZhEPfSRlJima4hsG_0_PeNjSUAG"
   },
   {
@@ -7816,9 +8297,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1mAizAX5fM-XHjOuWVLfJDFh8vUGOWfvC5SgB85Sblac/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1-l4bbOmxBT4Wrk0yIz8ODkvxJWANMVE7dXmuYXE9UT0/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=10GKdbY5SJHc3-lvkmu-xNo92nasXHQZs",
-   "read_unit": "https://docs.google.com/document/d/1jt4MDFik7zfI2bfKZqJxibpunnw9kiqlVLSGKg_Jspg/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1S7uXEMy9H90wD8BPKqHC5MuIRBT0JugO_Oatl42T-SA/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1uUg2F8Jb1VgR6qosLsoNEPOJerwlmfN1"
   },
   {
@@ -7846,9 +8327,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1yXErx8YGCfLxPX34PYhaPF6hAUE2djiFHEpHDWA3Ml8/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/19htZ3MtG9T1Ff4cxTO7T_KKwFoZKOY8MVaCS_iIr5MY/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1uCJEiEypLEyT21DYzwHrP_DuJYwthjku",
-   "read_unit": "https://docs.google.com/document/d/1CVRC7YDBgc2t_SlJxtsBZkHdJOyDJdNT5C1nLTNkagI/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1yn9-O5oHjVp3OiL7j_AGEeBTkTgNV4kdHzX56Qz86Cg/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1PHPl8jPMal7awiWD6OTxgDlekt2DN-zm"
   },
   {
@@ -7876,9 +8357,9 @@
    "types": [
     "VAC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1WzeDR5bKAU8cmFmnpxS1lUYgY65Dv4f2rdQm-DXJ0cY/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1y8_pE_RuuaskpA0tKT44rK7ip0FyYAY4is7WFhD_fy8/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1AFYKVZe1j6pX7qMA_fEOHkfLTb37DNmG",
-   "read_unit": "https://docs.google.com/document/d/1RyZ0pTksznB3Dyf4yavhMPqNe3BK86rlmrBJ6fCOwvg/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1EUsEFEswvznpjMGNGtOjcGryfBp_ph0LECdtcEv6rxI/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=19u-XgzCGq7Rihri5m7fSBtbP42kBqn2x"
   },
   {
@@ -7895,6 +8376,81 @@
    "dl_paper": "https://drive.google.com/uc?export=download&id=1qthaWk2YSMm8IGmeydajxoYWDndpiYfq",
    "read_unit": "https://docs.google.com/document/d/1ZuRyEY-4gB3meoKB3tFm9JF-wst4Nth9fLT8fsX09NI/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1MfgSyNrQefuQxjdwCpWyGi1seoLbHM93"
+  },
+  {
+   "subject": "sanskrit",
+   "subject_name": "Sanskrit",
+   "name": "Acting Skills in Sanskrit Dramaturgy",
+   "sem": null,
+   "code": "UPC 2136000003",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/11TSWACnUGfmTg_N0OkSXHkaBxGivt3N3NTHWtm1KACk/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1qM6L4d8pmyeOe5QIFsrmg6uI3eJBYi_6",
+   "read_unit": "https://docs.google.com/document/d/104hVelsIAJcW-qG0_Tngcl52ubYfqGxGYDtwEqG5mQU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1PFmBx0G75Wvzxul42h6xmKTX5niuwSfE"
+  },
+  {
+   "subject": "sanskrit",
+   "subject_name": "Sanskrit",
+   "name": "Script Writing Skills in Sanskrit Dramaturgy",
+   "sem": null,
+   "code": "UPC 2136000004",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1QCcQINsuTeC_qh2h3YuDcgExxUd0qiG1d8koM15-cB8/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=19vPaAnUB4Mw1AyC9lL4sMLzunxHsVwDZ",
+   "read_unit": "https://docs.google.com/document/d/1A-hGjMMQUbM7aK5uIN59J-QfFB7TU3DZYGAET8AjR3Y/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1JpZoct_J7TXpA8Ex5_gJN-ssG0BUNKQe"
+  },
+  {
+   "subject": "sanskrit",
+   "subject_name": "Sanskrit",
+   "name": "Traditional Indian Gastronomy",
+   "sem": null,
+   "code": "UPC 2136000008",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1WBXLqAdbXKiEetD6WDLCa0iZ2-yoaoxRpitOMeQf_aY/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=18RoNL_mvFSGDb8ZfHNwPQapUnDz_lJiI",
+   "read_unit": "https://docs.google.com/document/d/1m_S_2tC2-BbUFmYEgL-miQWTeU1n-6jwcAbCZHverLg/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1ceqiL5rwgjYdC0ziVofTbsDF7onUL9vm"
+  },
+  {
+   "subject": "sanskrit",
+   "subject_name": "Sanskrit",
+   "name": "Practices in Horoscopes-I",
+   "sem": null,
+   "code": "UPC 2136000006",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1VgHAca6E4M3YEvSCTdEJ4Aaqgi_r8Xx3LMvb0HUwiK0/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1D_pL56WwABcC0mtzpgcqU_n4e2kTGDy-",
+   "read_unit": "https://docs.google.com/document/d/14vyYzbSiqHfgBXYP-edH2R14erh1SOtlU70n66WVwHw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1c_UAGRUdI7q2v-4JRuZNWN1vxtKRsbDz"
+  },
+  {
+   "subject": "sanskrit",
+   "subject_name": "Sanskrit",
+   "name": "Fundamentals of Indian Manuscriptology",
+   "sem": null,
+   "code": "UPC 2136000007",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1CdH1U95QMOaCOKubbwRkC38p-AE22Ed_xj8vJYiKV_k/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1lG2cHw_J6qQZ7ZL71Zb6KHTZhbMHXRhV",
+   "read_unit": "https://docs.google.com/document/d/1AYMf0qGAcw7ZJA3Jc3BJQchNAJnzCkHdVsSoTvJhMlY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1BN2_PkReelwjSfS0DSYTfvR_5EHmtWK5"
   },
   {
    "subject": "ncc",
@@ -7962,13 +8518,13 @@
    "name": "अनुवाद कला (Anuvad Kala)",
    "sem": null,
    "code": "UPC 2126000001",
-   "years": "2023-24 to 2024-25",
+   "years": "2023-24 to 2025-26",
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1QvDbrjxruwQIyr9dk47ugekEgqn_GdOvJWBsg-IFJs0/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1uflMBs761c-ZG6KPL3YizkLk-Xh-utoNvvhSbZFVaM4/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1mqE_NsQC2DzKNzJsd4qBgcZrw5SQ0aOw",
-   "read_unit": "https://docs.google.com/document/d/1cRCd9P5_XnWfJayrs3WyrQ6ubO1SskOfpqSg6EMmP08/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1N0rQSC49HDY7AZcOXmhzzsRtJvDvXmyaZ-W9JgZrXCc/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1GZQgPpjpjigth1DjJE83gKkC7LL7w3OH"
   },
   {
@@ -7977,13 +8533,13 @@
    "name": "सृजनात्मक लेखन (Srijanatmak Lekhan)",
    "sem": null,
    "code": "UPC 2126000002",
-   "years": "2024-25",
+   "years": "2023-24 to 2025-26",
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/12NWnOZxF0j-RWbG62DoUD_C__W7XHGiqrml1dVw4ixk/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1HBcdFjWNNquldkJyTV7aDsKsAMG92dU8_31c2Bu2KBA/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1PfJC25SXhv2L6iNq6BlL1WWcw5YGqeND",
-   "read_unit": "https://docs.google.com/document/d/1kgEe-kjnTAkTOiGWx-lo-yEhukrIhjA1OMpE3Ior8Fw/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1m7WL8LQDGGcJLXOTQrCNPgxxfJVrGFtrGwXe5uHSliQ/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1WJVmC9InVtdAA_3WgIRtTSUobO2fE_kq"
   },
   {
@@ -7992,14 +8548,557 @@
    "name": "Spoken Persian: Elementary Level",
    "sem": null,
    "code": "UPC 2096000001",
-   "years": "2025-26",
+   "years": "2023-24 to 2025-26",
    "types": [
     "SEC"
    ],
-   "read_paper": "https://docs.google.com/document/d/1_ktE-RB7_PCTlExV1SIvy9D8eOHsxQWMpj2hDp7-97M/edit?usp=drive_link",
+   "read_paper": "https://docs.google.com/document/d/1UR5QNQy1YidQvm97ohDTeCZZKn869YrJGv_U15CopBA/edit?usp=drive_link",
    "dl_paper": "https://drive.google.com/uc?export=download&id=1jW4IQBqqU534WsmMowzfoozXRmFWWmWk",
-   "read_unit": "https://docs.google.com/document/d/1lyz63qcTerDw8IQ5sQLmVco442wKrZ2uQ5h5ZOXrDdc/edit?usp=drive_link",
+   "read_unit": "https://docs.google.com/document/d/1ota2tu9kSpYaMxnYMdLz_IUTWnylKo0oTOyN47kJpKU/edit?usp=drive_link",
    "dl_unit": "https://drive.google.com/uc?export=download&id=1SawC6O9D9BHJ1D4PaRkIzmO4mGJabq4Y"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Fundamentals of Management",
+   "sem": 1,
+   "code": "2922061101",
+   "years": "2022-23",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ZZpMz5nrXVgnzsBBXtJsFv2mOiVQIerLwylFi8nnYWI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1FTmrSQ0hIHOBwELyRZpZrErOYHsOuOc4",
+   "read_unit": "https://docs.google.com/document/d/19Bwwh-vqb6-Ubi7DefIHO8ycjWhrikHoVA82j6FT2YM/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1SapsLvRuLN7CkQGm3nSYC081WXI_ZtHV"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Statistics for Business Decisions",
+   "sem": 1,
+   "code": "2922061102",
+   "years": "2022-23 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/12uQNJGRqgcak-2924VACRwxDOGmIQzX5_eDLSS8ACr4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1FCrv8-pFLGU6Fk53l4JReqGwsNjfg5Mw",
+   "read_unit": "https://docs.google.com/document/d/1SaS7qyYsdjUHEfqpppLjaGGUdB2m7srEJM9gGr3PNeU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=182hlEo9T_k7jjkJTDphgWo-7Zd9s5gQE"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Financial Accounting and Analysis",
+   "sem": 1,
+   "code": "2922061103",
+   "years": "2022-23, 2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/13nw1v2G5X3jioVl5XhHpgXpNkBcq1r4CAhA-VgRCJBM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=16Ew83Zb9Uyp6djXgjVVFh5OlQ1pkI1YZ",
+   "read_unit": "https://docs.google.com/document/d/1eVlGMO0prrvJe3kQk0tU3DxZosAjleNsppsaqPKZDW0/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1yhXqfMtO1P8uyHFdPlTh1jxHGm9tubpk"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Introduction to Business Analytics",
+   "sem": 3,
+   "code": "2922062301",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1aibE8MCq9BC3KJDHIgMLJo8L4PKEHC45nPFUnBXT63A/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1IOMct52zff8LHlTtXwX8VkGzZ6AM6hNC",
+   "read_unit": "https://docs.google.com/document/d/188oXKd2od2RNEEZdpWk4WMgqW9jhZ1pDT-fPaw2PVtU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1AB7Dn_rqsv-oLD1BKw5JynsfBudwo9Nd"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Macroeconomics",
+   "sem": 3,
+   "code": "2922062302",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1xwkyiO6mWgDeXxv6TeTntTceThZIjrG0f_HIFyvt-5c/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1UNYGH5Lx8tEC7dMuRxaocsLORFovZWeA",
+   "read_unit": "https://docs.google.com/document/d/1NjEPeiOyUaj6WUeprJPO1s6M2NNyJDdp3TbeTaq5LyI/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1a81jqe70zZnpvOf_E0Of76jJ4p7Ofksm"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Organisational Behaviour",
+   "sem": 3,
+   "code": "2922062303",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1iKIlfEbDriXsxlgKsnm3rHBu5CJ3t8cB713bgjxyH48/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1mlqHUcgCybMygOVf3Q-lHKU0olZs5RR4",
+   "read_unit": "https://docs.google.com/document/d/1Cz7u0ny-H7QqEGucD9KoaZQUgCDkFYfbtz8bNSVeKM4/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1GWPCrj6SEEaMVvNtAygMRSvQFb1aaJjE"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Business Ethics and Governance",
+   "sem": 5,
+   "code": "2922063501",
+   "years": "2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1wfy55OwgzbRLI5vLhhG7_nWR7oLYLnMWb-o-RUv_f04/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Vs7RtPwGfPyyLp-PjCQfhjby5RrWJ6a0",
+   "read_unit": "https://docs.google.com/document/d/1_Cz6GL-ntu-JTr80ZK91QNVedJ0vicJa9Kv8STFnVUw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1jsZLZOJvCvzdgNklHA5GqgCmmDfrsXsm"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Legal Aspects of Business",
+   "sem": 5,
+   "code": "2922063502",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1Q8CJ5tmBvWuccuL-FqmQ0uaP44hOZah1qyxyJqYjug4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1jPaxp8FEP68I4pSvKJWH1HBn7dJAjlMX",
+   "read_unit": "https://docs.google.com/document/d/13AMs7joFGH4vk-kRAIZEamcWUYGsPPREfwUaDDVH-hQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=17sYnoZwlBhRehJbr25GitdVDFY-LhIeU"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "New Age Marketing",
+   "sem": 5,
+   "code": "2922063503",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1JyC55GAxY0pNwDqHS1TuPZzooPEgeutmD7_dbbpHI6o/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1bQrZvupufiMSHTOP8HccokeW5bgc7LWy",
+   "read_unit": "https://docs.google.com/document/d/1CUPpUqBCOhOydS96-figgQuWDSvKOs8-JpLwBx4vcqw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1zeaR5dB80VgX2ZEcnQvzbMEHWv4PcltE"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Fundamentals of Organisation Behaviour",
+   "sem": null,
+   "code": "2924001002 / 2924002007",
+   "years": "2022-23, 2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1MJuQrMGqzuW8a2TLRztlNmMy4TASqFGONnIsyKPZFBs/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1zvlKmtVgoXc3xcBokqsYWw3jTC2_VA_Z",
+   "read_unit": "https://docs.google.com/document/d/1mNnOo-pIlDlgLj3OAUb2mtjJ1qA-PsCfHplbrywOpAo/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1MLIIyB8cAttuYGjnyycAbRS9ovJMfCKr"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Finance for Non-Finance Executives",
+   "sem": null,
+   "code": "2924002008",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1_6SgTqmlTwpjAQ4ksXPPRH0obJUoDzhHLR-uEyNSnx4/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1R5DN5lGydfCCS8Hynv-zmugWcBBJRy86",
+   "read_unit": "https://docs.google.com/document/d/1rjT4qaIsKGPJlL73ysoDXrEM9ksDlbQ7i1ZdD3ALpLU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=15VTaMSRj7C4nuvF3uCxfT5CRKKnFpzNG"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Wealth Management",
+   "sem": null,
+   "code": "2924002009",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/16OZ8NnTgm2VAzpSb8X5U72HQGwGntUT4GAHF1ODeUSU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1wV1yNZs50o3aGWlwSNaKSxpqKxrvhCNP",
+   "read_unit": "https://docs.google.com/document/d/1CSRQI2vzuQh309olFMEBvTvl4mfa37HsX5SkSVq-6ZE/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1QtF-mwTczIRV76Hg77rkLZ_qmlAGonBu"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Fundamentals of Marketing Management",
+   "sem": null,
+   "code": "2924002010",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1n11Ub6igA9tyd4r4bhuPq_cgp2hyU_CzM2wNo5_qZso/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1V7YgN9YrQMjfsarRReH4f4Wn2aE06oZX",
+   "read_unit": "https://docs.google.com/document/d/1de2tmSSFd3rCGgWMPZw0urd7c5pmxPGzeGbC94e_kUI/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1RYM81w7TaNfh8K5Gl1F1dVh179qwCjTh"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Dynamics of Start Ups",
+   "sem": null,
+   "code": "2924002011",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1NZp-_7cc1hd-vTLOfv0Y6DVoJCJTIiXILx_7T_hFYCM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Ba5qo8mO-_A1Bq0FQa5i1HmFbWoUPlHs",
+   "read_unit": "https://docs.google.com/document/d/1y_WnIyC1emkcmLJ01KADm7a35LBC7v-_WnRhG7MZtxY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1k2uPJIjannRQsbFXDVCR3xW5Q6gvCvdG"
+  },
+  {
+   "subject": "management-studies-bms",
+   "subject_name": "Management Studies (BMS)",
+   "name": "Management Wisdom from India",
+   "sem": null,
+   "code": "2924001001",
+   "years": "2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1TrJKvmJqlDQTm6lpMDZhwtT4FnIBPcMzxLKj9bTQ1zc/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1NyXRrJDUMz6y4BaLW1ut9ngKeUIC3YUG",
+   "read_unit": "https://docs.google.com/document/d/11EJptjrToVK8T-RAozKL0l-8B7fJ2EG7UYJSqx0cVeQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=14QUfS2jJQMEKZYj-y1DG_ANKJRCAvO3g"
+  },
+  {
+   "subject": "food-technology",
+   "subject_name": "Food Technology",
+   "name": "Chocolate Crafts",
+   "sem": null,
+   "code": "UPC 2206000004",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1agfXKkPqLProkYUUwW-hrahzCxLD6ZW88RkXPFp-zjg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1__YCeJWpEaPeZPzSVHfluA2MNWkCRfEn",
+   "read_unit": "https://docs.google.com/document/d/1jtCdaA5Eu3VV5rpoKdEz9vaVLee6MsbVAgc-SvwYVZs/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1DsHeq29t1dRz9Qmys9W8sSMzFRkhKH6E"
+  },
+  {
+   "subject": "food-technology",
+   "subject_name": "Food Technology",
+   "name": "Culinary Science",
+   "sem": null,
+   "code": "UPC 2206000011",
+   "years": "2022-23 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1t4NTNIGQcd8xKt1JDB-EJZctVjnQo098MEdhgnqPlfM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1m-mDzR9yYCirGHji-qA4mltmv4Qbmc5l",
+   "read_unit": "https://docs.google.com/document/d/1h_bjqJ7tWbXUkOHwsugWSdiPtyhljOzJnntt9LTY3dE/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1qes5_WVVzRukclSc1z8FviYQ4yPkKUse"
+  },
+  {
+   "subject": "food-technology",
+   "subject_name": "Food Technology",
+   "name": "Frozen Dessert Technology",
+   "sem": null,
+   "code": "UPC 2206000006",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1QrrhfjsaefIBwpm_BJvRC_mEqrbQqh8c_OPklN1j2gE/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1bSijHAalSaIyQI8IrhJqvxA6xr5VbIDZ",
+   "read_unit": "https://docs.google.com/document/d/1FVrm9_k12jErC-wP3WwL9Qv9cNTn54EVmLzL6U9ugKM/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1hu6KNbPYjKj_pWO1KaTF3DQa9uqhAnnc"
+  },
+  {
+   "subject": "food-technology",
+   "subject_name": "Food Technology",
+   "name": "Minimal Food Processing",
+   "sem": null,
+   "code": "UPC 2206000014",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/15OWpn0nMZKvBq5IDyxfc5aO4TLpeq1QlCZBAvyEln88/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=13Chpp2d2b1ZurgefiX9f8D5aLJof2BUP",
+   "read_unit": "https://docs.google.com/document/d/1D8i7AdRZxh_0blv2Ewg9lYTdKjqkkJga4piT-qsoFdg/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=15pMinaO1OHSX9vpZG95S2vAf66iPV8Mx"
+  },
+  {
+   "subject": "food-technology",
+   "subject_name": "Food Technology",
+   "name": "Indian Snack Industry",
+   "sem": null,
+   "code": "UPC 2206000016",
+   "years": "2024-25 to 2025-26",
+   "types": [
+    "SEC"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1vQozOoAsR8ydUWvpf5C2binuAVVUnb0sL6k5JmbDIBc/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1OYg8Q_nainAa4VbsMH3VHo5h8cwuIHy_",
+   "read_unit": "https://docs.google.com/document/d/1N_d__on4TiLhY0f3HvK9lPQRb1bP5hUKApuNPi7sp5w/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1yRbwYygBmN3LEOEYPqIznCj_3hUy21te"
+  },
+  {
+   "subject": "music",
+   "subject_name": "Music",
+   "name": "Fundamentals of Indian Music",
+   "sem": 1,
+   "code": "UPC 2442201101",
+   "years": "2023-24, 2025-26",
+   "types": [
+    "Major (B.A. Programme)",
+    "Minor"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1SnyBybV-q-yktfPoQlci26txYAK0oPVBlDWEetN0hWg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1zF0GuFOdhXrE8h2-Liu_r1OzLqM9_uYI",
+   "read_unit": "https://docs.google.com/document/d/1Tqb27CRNNe0JC2L3YMoEtU6EtN7cRTs3IHA-IUJu-pU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1_iSOhe2Kpei2DLBqD24YeUiiGHvBpYOl"
+  },
+  {
+   "subject": "music",
+   "subject_name": "Music",
+   "name": "Biographies of Musicians and Musicologists",
+   "sem": 1,
+   "code": "UPC 2442201102",
+   "years": "2023-24, 2025-26",
+   "types": [
+    "Major (B.A. Programme)"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1JpCBtAjICwJbeYkVnZPi6ChEPrqxCWJ90TLTvkrhLdM/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1ez72yZpMxOktJq7268Z9ivTS4a3JgoEh",
+   "read_unit": "https://docs.google.com/document/d/1EemuNfLUb8plCUIERwQVlUmpNP0NkmbibWx7oT2PIKs/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1GmlTijAt_pe1TnVeaCYA9sa7aAiwkhBH"
+  },
+  {
+   "subject": "music",
+   "subject_name": "Music",
+   "name": "Theory of Indian Music and Contribution of Musicologists",
+   "sem": 3,
+   "code": "UPC 2442202301",
+   "years": "2023-24 to 2025-26",
+   "types": [
+    "Major (B.A. Programme)",
+    "Minor"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1p8SJIFroxn5WjKhKusP6NGGsjCfj10Pkpi_CxgBALuE/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1KIHwcdGahOga9TAnNbiNLJrTpBnkBcvk",
+   "read_unit": "https://docs.google.com/document/d/1kNiEH63JKmpDQyWMBMDVBDaBYSdZnhfPTftiTwysMNY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1rYuN4i8zhfLk5HEYDpQY-byT8E49uOY_"
+  },
+  {
+   "subject": "music",
+   "subject_name": "Music",
+   "name": "Theory of Ancient Indian Music",
+   "sem": 3,
+   "code": "UPC 2442202302",
+   "years": "2024-25, 2025-26",
+   "types": [
+    "Major (B.A. Programme)"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1-_jCGoLdNd9g0HrI4vMxCJxS9IdqIYLhNLhCq1rwQuI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=144zZJyZu8zjUntbVUBsL71zTSyyEDvft",
+   "read_unit": "https://docs.google.com/document/d/1aZ73mZBdJp2hoiVs8gVm0gC6s3JBYNgS_VgjDeA-ZhQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1h8ZP6lyYefM_znDr9ZNDlYdheTGbzLCr"
+  },
+  {
+   "subject": "music",
+   "subject_name": "Music",
+   "name": "Study of Ancient Granthas and Ragas of Indian Music",
+   "sem": 5,
+   "code": "UPC 2442203501",
+   "years": "2024-25, 2025-26",
+   "types": [
+    "Major (B.A. Programme)",
+    "Minor"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1c_mqtSC8IkDclSUblJ9O808_qq65Nx95_u4cYZmPq6w/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=19rVxpsxIW7-Atfgd_rVGAxPuyghoBvGt",
+   "read_unit": "https://docs.google.com/document/d/1Wsvb88HdLe3PSEV7q3rUAPqdvxtj_DkuVsDJBC7JLAU/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1_oP8oNchHvVC4rsKIAC5YltIFeqlaecU"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "History and Foundation of Physical Education",
+   "sem": 1,
+   "code": "2552051101",
+   "years": "2023-24 and 2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1ce4TPD0uuU-H8Ml85qD1GcS5hTyorLxv1pd2iu4UIEI/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1_g-3_mZPgPQqI_oaSSCJcKpMCcqXEszr",
+   "read_unit": "https://docs.google.com/document/d/13mAXHDcoQJbt8H8zVFLPS93BjLxpHdjfWmOpHY_bgsE/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1aLelyT1wPBgat5ATiBDQLi4bcfXnX1np"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Anatomy and Physiology",
+   "sem": 1,
+   "code": "2552051102",
+   "years": "2023-24 and 2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1NGoMU3FYz05xgPN6NBGh9uZ8aUIDlIRoINqzEan-Mkg/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1VOHEYtGe2D5aqt5JnWwSfBrEnsK9m3sl",
+   "read_unit": "https://docs.google.com/document/d/1boDuGqZkp9Yj1mBNvO2T4FGYqRsXLT-NWUKqxKNP1vQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1gcjakg7v_4JaJIB3UjFn7xd8-Tl_gKpd"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Kinesiology",
+   "sem": 3,
+   "code": "2552052301",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1pLVUmdZ3s-DnSmAnDqVxLtzHt9avdQkTtTAySOZIy8U/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=13T8vfoG_UNV8y24FoSZequbM_cs20iY3",
+   "read_unit": "https://docs.google.com/document/d/1wSouTfxfXSLvXZS2i335nZZ3v7l3ULwUjiLZgLk4OVA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1HklbrobIleg9gQwXnTn6iLW_C7TIgRew"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Exercise and Sports Psychology",
+   "sem": 3,
+   "code": "2552052302",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1DSbs2Z1UnXsBql6nmCmX_1UBeFtgICcn6wdTZkNDXoU/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1Jc9EQpX8RmcJfLIWNeiO0E_mm_TFM3_6",
+   "read_unit": "https://docs.google.com/document/d/1lwRXHV5Wk3BceVFc2vzd4IOYZ5w4B2FqJ3Hr2uCUBWk/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1Ppac9qsNM1Kx6oZ6tCHo96XDOa6Tm-XD"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Professional Preparation and Career Avenues in Physical Education and Sports",
+   "sem": 3,
+   "code": "2552052316",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/16r_bFniGnGarHLQ6TYGgyIH_XgiQJtW8T35O-KS8NkQ/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1ZPlEP542GiRkS4QDw4mw3Rf-2qwRWrm4",
+   "read_unit": "https://docs.google.com/document/d/1LI9kxxZLmOI8Lt5OFapyHYlKkYnA7gqO9jnVyKkdSOY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=19bjalvhtBYYmCf9nCrryABl8MWzQuOrd"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Organisation and Administration in Physical Education and Sports",
+   "sem": 5,
+   "code": "2552053501",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1YpJL9qqdr8LIriFlSKrOzClO7h5Azm8kx1DsmKVtbVs/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1gzkzs7apJTxhEvGRz8BvI9U8e8RKcWmr",
+   "read_unit": "https://docs.google.com/document/d/1KbVfStL5yXs2zkpn-cS3vanjKzrWoQyjK0CmBGur3QY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=10QyxTSl15U2n8bmJU3L19gTZVBNooQqX"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Fundamentals of Sports Nutrition",
+   "sem": 5,
+   "code": "2552053502",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1-lZYd1yOAib8296zcU6qWK0bF-cGk_Oy7njURSVnLRw/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1q_-RbJxR7Bx77WEd-7tAxVjV-9vxbv4S",
+   "read_unit": "https://docs.google.com/document/d/1KD7CRSj-qnd4gvdPR47afD0mtEVPYsYGmHHviiUsvgY/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1TdvchUWF2T78J6viTFuf5gCAp_BPpBX_"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Athlete Care and Rehabilitation",
+   "sem": 5,
+   "code": "2552053503",
+   "years": "2024-25",
+   "types": [
+    "Honours"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1JguDt8RbjIAuRbSMnySARiBiGggiqRQ5HyreJ8q-Z2Y/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=18ESl26lntIluKGjrJSPu4gDidiARsydu",
+   "read_unit": "https://docs.google.com/document/d/1q_FTs8fn6qTdhB7pQY4t5DLTOXy35C0_Tn8OyTD9WKw/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=11Yg9Bah1zsE2uDrCt2M1sehDpQOeXy91"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Fitness and Wellness",
+   "sem": null,
+   "code": "2554001001",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1iRJU8tUN9czave2c4dyvuuhAkucBYs7T3A1OLHy_T2c/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1TADv52GCpTwUb7ffsD62sgV0jGLzvwiD",
+   "read_unit": "https://docs.google.com/document/d/1sacM2_gH6QKvcyMqnSG-jKhLrfX3nLaZqpAfiV7z_IA/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1ohOKSDeKfX_2Rpbt8Od3-QYkTi8lBJ9P"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Olympic Education",
+   "sem": null,
+   "code": "2554002001",
+   "years": "2024-25 and 2025-26",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1sQw5lvmaoH6kj58mDivYbS_IzRd74yMqe9XcvZeBj-E/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1cc-pXeSXtUz8XcJuU-GLhyM1mCqiUxNm",
+   "read_unit": "https://docs.google.com/document/d/10vd3LHkr9RFRBBfE5Lsw5qe0wz-_adymyFVwNVqIz94/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=19LTBRw83ePKhLWuxZB1hBaQM1KyjFG0c"
+  },
+  {
+   "subject": "physical-education",
+   "subject_name": "Physical Education",
+   "name": "Gym Management",
+   "sem": null,
+   "code": "2554001002",
+   "years": "2024-25",
+   "types": [
+    "GE"
+   ],
+   "read_paper": "https://docs.google.com/document/d/1KkFnNtY9AhCm8UU4nn6HogRekfixKmVeoxODf3nnLpc/edit?usp=drive_link",
+   "dl_paper": "https://drive.google.com/uc?export=download&id=1TcM3YIeRYR8VKPEqtTOsLtiAFEF8av8-",
+   "read_unit": "https://docs.google.com/document/d/1LhXby2DpuYDSR5lBelcnIp2kOmzF9weX3jYXbzljxJQ/edit?usp=drive_link",
+   "dl_unit": "https://drive.google.com/uc?export=download&id=1LySR_e3xJD_VdprzmOylGNG9psPoO_zR"
   }
  ]
 }
