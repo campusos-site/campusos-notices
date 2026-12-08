@@ -1,8 +1,18 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-08T09:00:43+00:00",
+ "updated": "2026-12-08T10:56:31+00:00",
  "notices": [
+  {
+   "title": "DU Notification Regarding VAC Examination Dated 21st December 2026",
+   "description": "",
+   "posted": "2026-12-08T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/DUNotificationRegardingVACExaminationDated21stDecember2026-dddc27adcda4d5645d5cf50ea91d9709.pdf",
+   "id": "dc65c79ec895",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "The India Biennale 2026",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-11-20T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMIIIPracticalExaminationScheduleforDATABASEMANAGEMENTSYSTEMS-133b72de32e557ee61b4932dacf9a6fd.pdf",
    "id": "ce63cf4a6959",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BAHE SEM I Practical Examination Schedule for OBJECT ORIENTED PROGRAMMING USING PYTHON",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMIPracticalExaminationScheduleforOBJECTORIENTEDPROGRAMMINGUSINGPYTHON-3b4e7b16e815ab3f16ecd38083296597.pdf",
-   "id": "86e8e9e13b4b",
    "tags": [
     "Exams"
    ]
