@@ -1,8 +1,18 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-09T05:26:12+00:00",
+ "updated": "2026-12-09T07:39:43+00:00",
  "notices": [
+  {
+   "title": "List of Short listed candidates : Mathematics Department (Assistant Professor)",
+   "description": "",
+   "posted": "2026-12-09T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/announcements/general",
+   "id": "9287073c780c",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "RA-FI interview result",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "a33d21257b66",
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Attendance Notice",
-   "description": "",
-   "posted": "2026-11-18T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Attendance%20notice.pdf",
-   "id": "748e9714d26a",
-   "tags": [
-    "General"
    ]
   }
  ]
