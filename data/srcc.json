@@ -1,8 +1,38 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-10T15:40:30+00:00",
+ "updated": "2026-12-10T17:28:47+00:00",
  "notices": [
+  {
+   "title": "How to fill the Application Form",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/HOW TO FILL THE APPLICATION FORM.pdf",
+   "id": "827f554e70d9",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Admission Notification 2027",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/Admission Notification 2027.pdf",
+   "id": "4b191daecddf",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "SRCC PGDGBO ENTRANCE EXAM 2027",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
+   "id": "5725dad03c87",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "DU Notification Regarding VAC Examination Dated 21st December 2026",
    "description": "",
@@ -169,36 +199,6 @@
    "posted": "2026-11-20T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMVIIPracticalExaminationScheduleforECommerce-4c51ad65f41e60800bedd413382a5df2.pdf",
    "id": "8c861cd2046f",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination for Object Oriented Programming Using Python BCH Sem-I",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationforObjectOrientedProgrammingUsingPythonBCHSemI-6f875317833b5435125fac907271083e.pdf",
-   "id": "7a4ccda9857b",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BAHE SEM V Practical Examination Schedule for E-Commerce",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMVPracticalExaminationScheduleforECommerce-9c9981fd47ab0e4a4a64095783f9fcf7.pdf",
-   "id": "bee421696d8b",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BAHE SEM III Practical Examination Schedule for DATABASE MANAGEMENT SYSTEMS",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMIIIPracticalExaminationScheduleforDATABASEMANAGEMENTSYSTEMS-133b72de32e557ee61b4932dacf9a6fd.pdf",
-   "id": "ce63cf4a6959",
    "tags": [
     "Exams"
    ]
