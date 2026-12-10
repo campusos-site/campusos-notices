@@ -1,8 +1,68 @@
 {
  "college": "dduc",
  "source": "https://ddu-college.du.ac.in/information/all-notices",
- "updated": "2026-12-10T05:41:55+00:00",
+ "updated": "2026-12-10T07:50:12+00:00",
  "notices": [
+  {
+   "title": "List of detained students of Semester I of Academic Session 2026-27",
+   "description": "",
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_055712.pdf",
+   "id": "2f25612e4d8d",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "List of detained students of Semester III of Academic Session 2026-27",
+   "description": "",
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_055631.pdf",
+   "id": "c6a7c005e2e3",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "List of detained students of Semester V of Academic Session 2026-27",
+   "description": "",
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_055543.pdf",
+   "id": "3896534ac911",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Regrading Jhamb Multi Speciality Hospital \"Direct Payment Facility\" (Under List - \"A\")",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_060332.jpg",
+   "id": "9832a0ee7c63",
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "title": "Notification regarding Dr. Saru Sirohi MBBS Doctor/Clinic to act as Authorised Medical Attendant (Under list AMAs)",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_060706.jpg",
+   "id": "42ccc416b280",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Regrading Ayurvedic Clinic, Mukherjee Nagar \"Direct Payment Facility\" (Under List - \"A\")",
+   "description": "",
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_060523.jpg",
+   "id": "cd9eefe6a300",
+   "tags": [
+    "Fees"
+   ]
+  },
   {
    "title": "List of students of Semester V, who have been detained due to shortage of attendance for semester examination Dec. 2026",
    "description": "",
@@ -84,6 +144,16 @@
    ]
   },
   {
+   "title": "University notification for grant of special chance to complete degree courses",
+   "description": "",
+   "posted": "2026-11-17T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_060011.pdf",
+   "id": "ce94b5e639b6",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Timeline for submission of marks for Research/Entrepreneurship tracks of Semester VII of the 4th Year UG Programmes",
    "description": "",
    "posted": "2026-11-17T00:00:00",
@@ -131,78 +201,6 @@
    "id": "b429467a048f",
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Notice for closure of College on account of Deepawali Festival",
-   "description": "",
-   "posted": "2026-11-06T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261112_043352.pdf",
-   "id": "4f5a727f9973",
-   "tags": [
-    "Events"
-   ]
-  },
-  {
-   "title": "Revised Notice dated 05.11.2026 regarding revocation of suspension and suspension of Students",
-   "description": "",
-   "posted": "2026-11-05T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261112_043759.pdf",
-   "id": "d3637de9c5fe",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Noticed dated 04.11.2026 regarding suspension of Students",
-   "description": "",
-   "posted": "2026-11-04T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261105_094353.pdf",
-   "id": "a8bb451ae69f",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Advertisement for Position of RA and Project Associate in the CARS Project titled “Device Simulation for Advanced GaN HEMT Architecture for Ka Band Applications",
-   "description": "",
-   "posted": "2026-11-04T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261105_062102.jpeg",
-   "id": "3efe7af94ac8",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice dated 23.10.2026 regarding extension of last date for depositing re-registration fee",
-   "description": "",
-   "posted": "2026-11-03T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261105_105403.pdf",
-   "id": "2ab894bf9d9e",
-   "tags": [
-    "Admissions",
-    "Fees"
-   ]
-  },
-  {
-   "title": "Notice dated 02.11.2026 regarding allotment of Enrolment and Examination Roll numbers to the students of first year",
-   "description": "",
-   "posted": "2026-11-02T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261103_070716.pdf",
-   "id": "4889fa29e78a",
-   "tags": [
-    "Exams",
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Notice dated 02.11.2026 regarding meeting with the attendance committee for concession on medical grounds",
-   "description": "",
-   "posted": "2026-11-02T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261103_070517.pdf",
-   "id": "1b0ee042775e",
-   "tags": [
-    "General"
    ]
   }
  ]
