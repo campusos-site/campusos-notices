@@ -1,8 +1,52 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-12-10T11:47:11+00:00",
+ "updated": "2026-12-10T13:40:20+00:00",
  "notices": [
+  {
+   "title": "Revised lists for withholding students from appearing in 3rd DSC and undertaking, odd semester 2026-27",
+   "description": "",
+   "posted": "2026-12-10T19:10",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/55084193179690684872.pdf/College%20News/pdf/All/All",
+   "id": "9b9a3a4e9f71",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notification regarding Improvement Withdrawal, 2026",
+   "description": "",
+   "posted": "2026-12-10T19:10",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/81759279179690623067.pdf/College%20News/pdf/All/All",
+   "id": "0599dd803389",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Internal Assessment & Improvement Notification dated 10th February, 2026",
+   "description": "",
+   "posted": "2026-12-10T19:10",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/3089031317969061474.pdf/College%20News/pdf/All/All",
+   "id": "be9873fbf386",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notification regarding Improvement of Papers dated 1st September, 2025",
+   "description": "",
+   "posted": "2026-12-10T19:10",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/86277895179690585066.pdf/College%20News/pdf/All/All",
+   "id": "32c4b52fade3",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Notification - Guidelines for assessment of research work to UG Students",
    "description": "",
@@ -122,50 +166,6 @@
    "dated": false,
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Notice regarding practical examination for BCom(P) Semester V- Management Accounting, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/33488285179499738048.pdf/College%20News/pdf/All/All",
-   "id": "c87bedd600ac",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice regarding practical examination for BCom(H) Semester V- Management Accounting, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/79748725179499720230.pdf/College%20News/pdf/All/All",
-   "id": "abf8edf309ca",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice regarding practical examination for BCom(H) Semester III- Financial Management, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/99620067179499667410.pdf/College%20News/pdf/All/All",
-   "id": "4491d458d15e",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice regarding practical examination for BCom(P) Semester III- Business Statistics, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/26412482179491256091.pdf/College%20News/pdf/All/All",
-   "id": "910c54ac1946",
-   "dated": false,
-   "tags": [
-    "Exams"
    ]
   }
  ]
