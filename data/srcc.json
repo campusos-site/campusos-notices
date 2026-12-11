@@ -1,8 +1,28 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-11T09:46:29+00:00",
+ "updated": "2026-12-11T11:30:10+00:00",
  "notices": [
+  {
+   "title": "Admission Notice - Boys' Hostel",
+   "description": "",
+   "posted": "2026-12-11T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/Admission Notice_Boys Hostel.pdf",
+   "id": "845bf0405976",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "SRCC PGDGBO ENTRANCE EXAM 2027",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
+   "id": "5725dad03c87",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "How to fill the GBO Entrance Examination 2027 Form",
    "description": "",
@@ -19,16 +39,6 @@
    "posted": "2026-12-10T00:00:00",
    "url": "https://www.srcc.edu/sites/default/files/Admission Notification 2027.pdf",
    "id": "421c3584da3d",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "SRCC PGDGBO ENTRANCE EXAM 2027",
-   "description": "",
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
-   "id": "5725dad03c87",
    "tags": [
     "Exams"
    ]
@@ -189,16 +199,6 @@
    "posted": "2026-11-20T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMVIIPracticalExaminationScheduleforBusinessResearchMethodology-d54c5c7d283c657e01785a21ab365b03.pdf",
    "id": "7ff22df104bf",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BAHE SEM VII Practical Examination Schedule for E-Commerce",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMVIIPracticalExaminationScheduleforECommerce-4c51ad65f41e60800bedd413382a5df2.pdf",
-   "id": "8c861cd2046f",
    "tags": [
     "Exams"
    ]
