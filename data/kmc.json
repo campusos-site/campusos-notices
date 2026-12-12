@@ -1,8 +1,18 @@
 {
  "college": "kmc",
  "source": "https://kmc.du.ac.in/news/notices",
- "updated": "2026-12-12T05:18:13+00:00",
+ "updated": "2026-12-12T07:23:39+00:00",
  "notices": [
+  {
+   "title": "Verification of Internal Assessment and Continuous Assessment Marks",
+   "description": "",
+   "posted": "2026-12-12T00:00:00",
+   "url": "https://kmc.du.ac.in/media/CollegeNews/527948041797054868612236be_0.pdf",
+   "id": "1944d8976878",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Prof. G. C. Maheshwari Annual Memorial Scholarship 2026",
    "description": "",
@@ -89,16 +99,6 @@
    "posted": "2026-11-10T00:00:00",
    "url": "https://kmc.du.ac.in/media/CollegeNews/1186311717942910872529ae1f_0.pdf",
    "id": "115d99a99151",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Submission of Examination Forms - College Deadline: November 10, 2026",
-   "description": "",
-   "posted": "2026-11-02T00:00:00",
-   "url": "https://kmc.du.ac.in/media/CollegeNews/1002462317942870923224d879_0.jpg",
-   "id": "a7b86180bb25",
    "tags": [
     "Exams"
    ]
