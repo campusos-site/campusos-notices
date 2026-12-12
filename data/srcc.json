@@ -1,7 +1,7 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-12T03:23:14+00:00",
+ "updated": "2026-12-12T05:18:13+00:00",
  "notices": [
   {
    "title": "Admission Notice - Boys' Hostel",
@@ -11,16 +11,6 @@
    "id": "845bf0405976",
    "tags": [
     "Admissions"
-   ]
-  },
-  {
-   "title": "SRCC PGDGBO ENTRANCE EXAM 2027",
-   "description": "",
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
-   "id": "5725dad03c87",
-   "tags": [
-    "Exams"
    ]
   },
   {
@@ -39,6 +29,16 @@
    "posted": "2026-12-10T00:00:00",
    "url": "https://www.srcc.edu/sites/default/files/Admission Notification 2027.pdf",
    "id": "421c3584da3d",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "SRCC PGDGBO ENTRANCE EXAM 2027",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
+   "id": "5725dad03c87",
    "tags": [
     "Exams"
    ]
