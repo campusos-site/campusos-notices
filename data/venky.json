@@ -1,8 +1,19 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-12-14T05:46:01+00:00",
+ "updated": "2026-12-14T08:10:18+00:00",
  "notices": [
+  {
+   "title": "Notice - Prof. G. C. Maheshwari Annual Memorial Scholarship 2026",
+   "description": "",
+   "posted": "2026-12-14T13:40",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/36085222179723405179.pdf/College%20News/pdf/All/All",
+   "id": "305b598f84f3",
+   "dated": false,
+   "tags": [
+    "Fees"
+   ]
+  },
   {
    "title": "Revised lists for withholding students from appearing in 3rd DSC and undertaking, odd semester 2026-27",
    "description": "",
@@ -155,17 +166,6 @@
    "dated": false,
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Notification dated 17.11.2026 Grant of Special Chance to Complete Degree Courses",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/94264601179508671531.pdf/College%20News/pdf/All/All",
-   "id": "12efa2df8849",
-   "dated": false,
-   "tags": [
-    "General"
    ]
   }
  ]

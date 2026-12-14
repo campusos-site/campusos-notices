@@ -1,8 +1,28 @@
 {
  "college": "kmc",
  "source": "https://kmc.du.ac.in/news/notices",
- "updated": "2026-12-14T05:44:12+00:00",
+ "updated": "2026-12-14T08:08:35+00:00",
  "notices": [
+  {
+   "title": "Instructions for CAF_Sem 8_Even Sem 2027",
+   "description": "",
+   "posted": "2026-12-14T00:00:00",
+   "url": "https://kmc.du.ac.in/media/CollegeNews/79564777179722817438ad2400_0.pdf",
+   "id": "bdd53ad8e812",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Instructions for CAF_Sem 2_4_6_Even Sem 2027",
+   "description": "",
+   "posted": "2026-12-14T00:00:00",
+   "url": "https://kmc.du.ac.in/media/CollegeNews/89005164179722811662354287_0.pdf",
+   "id": "cf6e51d87117",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Verification of Internal Assessment and Continuous Assessment Marks",
    "description": "",
@@ -79,26 +99,6 @@
    "posted": "2026-11-12T00:00:00",
    "url": "https://kmc.du.ac.in/media/CollegeNews/61566032179447513258b40d6b_0.pdf",
    "id": "92a9994e1683",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Physics Department Practical Examination notice for reappearing students",
-   "description": "",
-   "posted": "2026-11-10T00:00:00",
-   "url": "https://kmc.du.ac.in/media/CollegeNews/194093191794291431562ada0d_0.pdf",
-   "id": "3898ff675922",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Mandatory submission of Examination Forms by November 15,2026",
-   "description": "",
-   "posted": "2026-11-10T00:00:00",
-   "url": "https://kmc.du.ac.in/media/CollegeNews/1186311717942910872529ae1f_0.pdf",
-   "id": "115d99a99151",
    "tags": [
     "Exams"
    ]
