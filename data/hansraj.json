@@ -1,7 +1,7 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-14T08:08:34+00:00",
+ "updated": "2026-12-14T11:52:41+00:00",
  "notices": [
   {
    "title": "Staff Council",
@@ -19,6 +19,16 @@
    "posted": "2026-12-14T00:00:00",
    "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/List of Shortlisted Candidates - 10.12.2026Nw_repaired_compressed_20261214053155.pdf",
    "id": "6fbc372cf9b2",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Screening of Applications -Teaching Post in Enviromental Studies",
+   "description": "",
+   "posted": "2026-12-12T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/DocScanner 14 Dec 2026 1-18?pm_20261214083321.pdf",
+   "id": "c2c23b1093d7",
    "tags": [
     "General"
    ]
@@ -191,16 +201,6 @@
    "id": "d09cac2dc984",
    "tags": [
     "Exams"
-   ]
-  },
-  {
-   "title": "Revised Notice: Screening of Applications for Assistant Professor in Hindi (OBC Category) – Extended till 04.12.2026",
-   "description": "",
-   "posted": "2026-11-27T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Revised Notice - Screening of Applications (Hindi)_20261130043556.pdf",
-   "id": "54c2d4510fd9",
-   "tags": [
-    "General"
    ]
   }
  ]
