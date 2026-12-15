@@ -1,7 +1,7 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-15T03:35:00+00:00",
+ "updated": "2026-12-15T05:36:55+00:00",
  "notices": [
   {
    "title": "Admission Notice - Boys' Hostel",
@@ -11,16 +11,6 @@
    "id": "845bf0405976",
    "tags": [
     "Admissions"
-   ]
-  },
-  {
-   "title": "How to fill the GBO Entrance Examination 2027 Form",
-   "description": "",
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://www.srcc.edu/sites/default/files/HOW TO FILL THE APPLICATION FORM.pdf",
-   "id": "fb7c9a34124d",
-   "tags": [
-    "Exams"
    ]
   },
   {
@@ -39,6 +29,16 @@
    "posted": "2026-12-10T00:00:00",
    "url": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
    "id": "5725dad03c87",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "How to fill the GBO Entrance Examination 2027 Form",
+   "description": "",
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/HOW TO FILL THE APPLICATION FORM.pdf",
+   "id": "fb7c9a34124d",
    "tags": [
     "Exams"
    ]
