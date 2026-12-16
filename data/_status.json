@@ -1,18 +1,18 @@
 {
  "failing": {
-  "ramjas": "could not fetch https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded.",
-  "dcac": "could not fetch https://dcac.du.ac.in/home/notification/notice: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded."
+  "dduc": "only 0 notices read - the college page layout probably changed, keeping old data | then: browser not available: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
+  "drc": "only 0 notices read - the college page layout probably changed, keeping old data | then: browser not available: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
+  "venky": "only 0 notices read - the college page layout probably changed, keeping old data | then: browser not available: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
+  "ramjas": "could not fetch https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice: <urlopen error timed out> | then: browser not available: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
+  "dcac": "could not fetch https://dcac.du.ac.in/home/notification/notice: <urlopen error timed out> | then: browser not available: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he"
  },
  "ok": [
-  "dduc",
-  "drc",
   "gargi",
   "hansraj",
   "kmc",
   "mirandahouse",
   "sggscc",
   "sgtbk",
-  "srcc",
-  "venky"
+  "srcc"
  ]
 }
