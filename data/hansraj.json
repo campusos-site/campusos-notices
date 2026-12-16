@@ -1,7 +1,7 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-16T04:42:20+00:00",
+ "updated": "2026-12-16T06:48:48+00:00",
  "notices": [
   {
    "title": "Staff Council",
@@ -27,8 +27,8 @@
    "title": "Screening of Applications -Teaching Post in Enviromental Studies",
    "description": "",
    "posted": "2026-12-12T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/DocScanner 14 Dec 2026 1-18?pm_20261214083321.pdf",
-   "id": "c2c23b1093d7",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/screening_20261216055030.pdf",
+   "id": "079748baaf1e",
    "tags": [
     "General"
    ]
@@ -51,6 +51,16 @@
    "id": "47012f5f2d6a",
    "tags": [
     "Exams"
+   ]
+  },
+  {
+   "title": "The interview for the post of Administrative Officer",
+   "description": "",
+   "posted": "2026-12-11T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/HRC-Interview - AO - 10.12.2026_20261216062953.pdf",
+   "id": "897944b48cd1",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -191,16 +201,6 @@
    "id": "48f1c7d3c7cb",
    "tags": [
     "Admissions"
-   ]
-  },
-  {
-   "title": "Admit card Notice",
-   "description": "",
-   "posted": "2026-11-28T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Admit Card Notice_20261128040320.pdf",
-   "id": "d09cac2dc984",
-   "tags": [
-    "Exams"
    ]
   }
  ]
