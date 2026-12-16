@@ -1,8 +1,19 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-12-16T12:48:29+00:00",
+ "updated": "2026-12-16T16:34:47+00:00",
  "notices": [
+  {
+   "title": "Notice regarding cancellation of Provisional Admission (2026-2027)",
+   "description": "",
+   "posted": "2026-12-16T22:04",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/73163945179742839070.pdf/College%20News/pdf/All/All",
+   "id": "935ecac9da49",
+   "dated": false,
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Notice - Prof. G. C. Maheshwari Annual Memorial Scholarship 2026",
    "description": "",
@@ -152,17 +163,6 @@
    "posted": "2026-11-22T22:40",
    "url": "https://www.svc.ac.in/kmcouter/collnews/download/77852976179514483140.jpg/College%20News/jpg/All/All",
    "id": "71f23acfb6ca",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice regarding viva-voce and presentation of research work(Dissertation/ project work etc.) for BCom(P) & BCom(H) Semester VII, Nov-Dec 2026",
-   "description": "",
-   "posted": "2026-11-22T22:40",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/35937598179514450076.jpg/College%20News/jpg/All/All",
-   "id": "74a54b918707",
    "dated": false,
    "tags": [
     "Exams"
