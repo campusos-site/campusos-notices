@@ -1,8 +1,138 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-18T10:40:13+00:00",
+ "updated": "2026-12-18T12:44:39+00:00",
  "notices": [
+  {
+   "title": "BCH SEM I TU",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMITU-4287b1779a9c4442ab17bf6a0d67a6ce.pdf",
+   "id": "b0b6a971ed26",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "BCH SEM I IA",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMIIA-76bd0b35b4d252611e8487a6c2e62efd.pdf",
+   "id": "7e9bac98ab5c",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice- IA &TU discrepancy",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticeIAampTUdiscrepancy-c40136972fd152ff228826b8c8156d93.pdf",
+   "id": "669ae2c24b3a",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "BCH SEMESTER V CONTINUOUS ASSESSMENT MARKS NOV-DEC-2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERVCONTINUOUSASSESSMENTMARKSNOVDEC2026-9ffe74ae0750848df3de988bdb7d88d5.pdf",
+   "id": "6ac16b598a0c",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BCH SEMESTER V INTERNAL ASSESSMENT MARKS NOV-DEC- 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERVINTERNALASSESSMENTMARKSNOVDEC2026-c897555bd838f1b0d0744c5710294a5b.pdf",
+   "id": "5aba4d36ecee",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BCH SEMESTER III CONTINUOUS ASSESSMENT MARKSTU NOV-DEC- 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERIIICONTINUOUSASSESSMENTMARKSTUNOVDEC2026-1a600b1969f40798d7ee470d000bcb54.pdf",
+   "id": "1558ed00bc1e",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BCH SEMESTER III INTERNAL ASSESSMENT MARKS NOV-DEC- 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERIIIINTERNALASSESSMENTMARKSNOVDEC2026-d1abfbd7df049497e910d137fe785cf8.pdf",
+   "id": "bd110c2c5d85",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER5 CONTINUOUS ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER5CONTINUOUSASSESSMENTMARKS2026-cbd63766241ba774ce0e817304bf4a53.xlsx",
+   "id": "d5a85af0ce3c",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER5 INTERNAL ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER5INTERNALASSESSMENTMARKS2026-e208f2791db7b57d9ba1097a9be36836.xlsx",
+   "id": "6a889fc548e9",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER3 INTERNAL ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER3INTERNALASSESSMENTMARKS2026-febc7864b0a1e7f6b51c19599f1bdbc1.xlsx",
+   "id": "f6c9f6756918",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER3 CONTINUOUS ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER3CONTINUOUSASSESSMENTMARKS2026-7d502069a1c4fdf4209469b9f0996a8a.xlsx",
+   "id": "98f5c6413d9d",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER1 CONTINUOUS ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER1CONTINUOUSASSESSMENTMARKS2026-8b0656afb7bde728e4c2323d72991da0.xlsx",
+   "id": "4133c54eddf9",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "BAHE SEMESTER1 INTERNAL ASSESSMENT MARKS 2026",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMESTER1INTERNALASSESSMENTMARKS2026-5be39777591c295456158dcb8cbbdd61.xlsx",
+   "id": "c4631c967e37",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Admission Notice - Boys' Hostel",
    "description": "",
@@ -69,136 +199,6 @@
    "posted": "2026-12-01T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticeCollectionofAdmitCardofUGStudentsSemesterIandV-73fa699e2d31b7bf7806a792d8eed2f7.pdf",
    "id": "fcad024eeeef",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Public Advisory - verification of the authenticity and recognition status of educational institutions",
-   "description": "",
-   "posted": "2026-11-27T00:00:00",
-   "url": "https://www.srcc.edu/sites/default/files/Publice Advisory.pdf",
-   "id": "bda51a318bab",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice-Screening of Applications for the post of Assistant Professor in the Department of Commerce",
-   "description": "",
-   "posted": "2026-11-27T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticeScreeningofApplicationsforthepostofAssistantProfessorintheDepartmentofCommerce-dfcb156889de5df23cc175b53a85fa2c.pdf",
-   "id": "1aa1862b8ba8",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination Schedule for Numerical Methods BCH Sem-V",
-   "description": "",
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationScheduleforNumericalMethodsBCHSemV-90ba3ee0e954235fc7d9a01a5e047c14.pdf",
-   "id": "7cc80c03c4a1",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination Schedule for Financial Accounting BCH Sem-I",
-   "description": "",
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationScheduleforFinancialAccountingBCHSemI-15ab2cd3868b5670232078946f8168ce.pdf",
-   "id": "b2104dd83470",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BAHE SEM I Practical Examination Schedule for Accounting for Everyone 2026",
-   "description": "",
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BAHESEMIPracticalExaminationScheduleforAccountingforEveryone2026-30596703e63d9856074035852afd0297.pdf",
-   "id": "0990f5fafa5f",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Practical Examination Schedule for B.Com H, IIIrd Year Semester V Management Accounting, Paper No. 2412083503 on 25th & 26th November, 2026.",
-   "description": "",
-   "posted": "2026-11-23T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/PracticalExaminationScheduleforBComHIIIrdYearSemesterVManagementAccountingPaperNo2412083503on25thamp26thNovember2026-7ab86f8da843c1461fc68d7eac5d1ebd.pdf",
-   "id": "08e96f6097fa",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Practical Examination Schedule for B.Com H, IIIrd Year Semester V Income Tax Law & Practices, Paper No. 2412083501 on 30th November & 01st December, 2026.",
-   "description": "",
-   "posted": "2026-11-23T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/PracticalExaminationScheduleforBComHIIIrdYearSemesterVIncomeTaxLawampPracticesPaperNo2412083501on30thNovemberamp01stDecember2026-f2750abd51e60bc5628ecd3bad45e9e1.pdf",
-   "id": "6f5b3375a089",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Practical Examinations Schedule for B.Com Hons IInd Year, Semester -III, Financial Management on 2nd & 3rd December,2026",
-   "description": "",
-   "posted": "2026-11-23T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/PracticalExaminationsScheduleforBComHonsIIndYearSemesterIIIFinancialManagementon2ndamp3rdDecember2026-822f14ecc8952daecbb0b1edbe380dc5.pdf",
-   "id": "257a78bb4dec",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Sem VIII - Preference Form(Academic Session 2026-2027)",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://forms.gle/NqFoUdZkNknmUy72A",
-   "id": "6840e9a0d2c6",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination Schedule for BRM M.COM SEM 1",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationScheduleforBRMMCOMSEM1-074062bb63f57fd330bf52b4ab54ae20.pdf",
-   "id": "06a00543e8eb",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination Schedule for Operating System BCH Sem-V",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationScheduleforOperatingSystemBCHSemV-f6ef8dd56784651273add8dad84a8a3c.pdf",
-   "id": "6081cb583cb4",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice-Practical Examination Schedule for DBMS BCH Sem-III",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/NoticePracticalExaminationScheduleforDBMSBCHSemIII-53e435e05b25675fc607b2eaf1a18c7a.pdf",
-   "id": "e48c0f3cad2c",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BCH SEM VII Practical Examination Schedule for Business Research Methodology.",
-   "description": "",
-   "posted": "2026-11-20T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMVIIPracticalExaminationScheduleforBusinessResearchMethodology-d54c5c7d283c657e01785a21ab365b03.pdf",
-   "id": "7ff22df104bf",
    "tags": [
     "Exams"
    ]
