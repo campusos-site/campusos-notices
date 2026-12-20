@@ -1,8 +1,18 @@
 {
  "college": "kmc",
  "source": "https://kmc.du.ac.in/news/notices",
- "updated": "2026-12-20T08:38:49+00:00",
+ "updated": "2026-12-20T10:28:59+00:00",
  "notices": [
+  {
+   "title": "Notice of Extension of CAF_SEM 2-4-6-8 Even Semester 2027",
+   "description": "",
+   "posted": "2026-12-20T00:00:00",
+   "url": "https://kmc.du.ac.in/media/CollegeNews/825641951797760379659f349b_0.pdf",
+   "id": "2365247c3222",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Verification of IA/TU/PR marks on the Samarth Portal",
    "description": "",
@@ -89,16 +99,6 @@
    "posted": "2026-11-13T00:00:00",
    "url": "https://kmc.du.ac.in/media/CollegeNews/103707351794564789860288c6_0.pdf",
    "id": "62a6b2f83519",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Important Instructions regarding Admit Card Verification and stamping for Nov.-Dec. 2026 Examinations",
-   "description": "",
-   "posted": "2026-11-12T00:00:00",
-   "url": "https://kmc.du.ac.in/media/CollegeNews/61566032179447513258b40d6b_0.pdf",
-   "id": "92a9994e1683",
    "tags": [
     "Exams"
    ]
