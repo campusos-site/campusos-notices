@@ -1,7 +1,7 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2026-12-23T20:51:17+00:00",
+ "updated": "2026-12-23T22:42:53+00:00",
  "notices": [
   {
    "title": "Seating Plan 24-12-2026 Evening",
@@ -203,5 +203,6 @@
     "Admissions"
    ]
   }
- ]
+ ],
+ "seen": {}
 }
