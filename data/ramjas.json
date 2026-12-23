@@ -1,12 +1,12 @@
 {
  "college": "ramjas",
  "source": "https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice",
- "updated": "2026-12-23T21:28:23+00:00",
+ "updated": "2026-12-23T21:30:47+00:00",
  "notices": [
   {
    "title": "Seating Plan for 23.12.2026 Morning– Examination DECEMBER 2026",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/23.12.2026 Morning.pdf",
    "id": "7e311736012d",
    "dated": false,
@@ -18,7 +18,7 @@
   {
    "title": "Invitation for program titled Kahani Bharat Ki – The Stories of India",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Kahani Bharat Ki Gujarat Chapter 1.png",
    "id": "e88a6e5cc7c2",
    "dated": false,
@@ -29,7 +29,7 @@
   {
    "title": "Advertisements for the Post of Research Assistant and Field Investigator",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/ADVERTISEMENT FOR ICSSR PROJECT.pdf",
    "id": "5f8e6535a4d9",
    "dated": false,
@@ -40,7 +40,7 @@
   {
    "title": "Scheduling of Semester-I(Essential Repeat) for Semester-VII Students-reg",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Scheduling of Semester-I(Essential Repeat) for Semester-VII Students-reg.jpeg",
    "id": "1902775183cb",
    "dated": false,
@@ -51,7 +51,7 @@
   {
    "title": "The last date for payment of the Annual Fee has been extended to 01.12.2026.",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/The last date for payment of the Annual Fee has been extended to 01.12.2026..pdf",
    "id": "4faca7545c64",
    "dated": false,
@@ -60,9 +60,31 @@
    ]
   },
   {
+   "title": "Suspension of One-Year Part-Time Certificate, Diploma and Advanced Diploma Courses at SFIL on 4th December 2026 Due to UG Theory Examinations",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notice_Suspension_of_Classes_in_December_2026.jpg",
+   "id": "e50d7f509291",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Examination Schedule for DSE and GE Papers Sem. 7 and DSC Papers of B.A. (Prog.) Sem. I Sem. III and Sem. V for Examination Nov./Dec- 2026-27",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ramjas.du.ac.in/college/web/Examination_Schedule_2026-27.html",
+   "id": "7ecd74a63c44",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
    "title": "Verification of Admit Cards for UG Semester I/III/V&VII and PG Semester I & III:–2026-27",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Verification of Admit Cards for UG Semester IIIIV&VII and PG Semester I & III–2026-27.pdf",
    "id": "acbf0ac3ce98",
    "dated": false,
@@ -73,7 +95,7 @@
   {
    "title": "Last Date for filling up of Examination Form is extended upto Without late fee 19.11.2026 with late fee 25.11.2026",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notification Last date ug_pg extended upto 19.11.2026.pdf",
    "id": "e334bb5a5032",
    "dated": false,
@@ -83,9 +105,42 @@
    ]
   },
   {
+   "title": "Practical Examinations Date sheet Nov–Dec-2026",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Date_sheet_2026_27.pdf",
+   "id": "1a54b7fa48f0",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "University of Delhi Scholarships for the Academic Year 2026-27-reg",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://www.du.ac.in/index.php?page=opportunities-scholarships",
+   "id": "37aed94f64b2",
+   "dated": false,
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "title": "Ramjas College Students aid Fund 2026-27",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notice_students_aid_fund.jpeg",
+   "id": "36a16919b0d0",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Ladli Foundation 2026-27",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Ladli Foundation 2026-27.pdf",
    "id": "7a72b7e18079",
    "dated": false,
@@ -94,9 +149,20 @@
    ]
   },
   {
+   "title": "Reminder Notice for National Scholarship Portal 2.0 2026-27",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/1_2_3_merged.pdf",
+   "id": "48dae498c17f",
+   "dated": false,
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
    "title": "The last Date for submission of the IA/TU/CA has been extended to 02.11.2026.",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Re-Open for IA TuT CA.pdf",
    "id": "4ba0891a7fda",
    "dated": false,
@@ -107,7 +173,7 @@
   {
    "title": "The last date for payment of the Annual Fee has been extended to 05.11.2026.",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notice Re-Open for Annual Fee 2026-27.pdf",
    "id": "a536e233343a",
    "dated": false,
@@ -118,7 +184,7 @@
   {
    "title": "Important Notice for PMSSS Only",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Important Notice for PMSS Only.pdf",
    "id": "54d38e04ebfd",
    "dated": false,
@@ -129,7 +195,7 @@
   {
    "title": "Notice for National Scholarship Portal 2.0 2026-27",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notice for National Scholarship Portal 2.0 2026-27.pdf",
    "id": "83931d51e6f5",
    "dated": false,
@@ -140,7 +206,7 @@
   {
    "title": "Collection of Demand Draft (DD) 2026",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Collection of Demand Draft (DD).pdf",
    "id": "fc13016aa7f1",
    "dated": false,
@@ -151,80 +217,95 @@
   {
    "title": "AI Meets Mathematics: From Mathematical Problems to Intelligent Solutions",
    "description": "",
-   "posted": "2026-12-24T02:58",
+   "posted": "2026-12-24T03:00",
    "url": "https://ramjas.du.ac.in/adminramjas/web/notices/AI Meets Mathematics From Mathematical Problems to Intelligent Solutions.jpg",
    "id": "6ae9a63f54dc",
    "dated": false,
    "tags": [
     "General"
    ]
-  },
-  {
-   "title": "Selection of your students in Yuva Sangam Phase VII - Initiative of Government of India",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://www.kpsingh.online",
-   "id": "a646256891f3",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Def-Space Artificial Intelligence Internship 2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Def-space_Artificial_Intelligence_Internship_2026.pdf",
-   "id": "952609ffcbb6",
-   "dated": false,
-   "tags": [
-    "Placements"
-   ]
-  },
-  {
-   "title": "Invitation for the Internship Programme at PRIDE, Lok Sabha Secretariat",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Lok Sabha Internship Scheme Guidelines.pdf",
-   "id": "86dec41c11b5",
-   "dated": false,
-   "tags": [
-    "Placements"
-   ]
-  },
-  {
-   "title": "Last Date for filling up of Examination Form is extended upto Without late fee 15.11.2026 with late fee 22.11.2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/late_fee.pdf",
-   "id": "4e593174d170",
-   "dated": false,
-   "tags": [
-    "Exams",
-    "Fees"
-   ]
-  },
-  {
-   "title": "Advertisement for the Post of Research Assistant 2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Advertisement for the Post of Research Assistant 2026.pdf",
-   "id": "986e963d0ae9",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Winter Internship and Training Program 2026-27",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://isl.internship.indiaspaceweek.org/",
-   "id": "0cdfac9b45e2",
-   "dated": false,
-   "tags": [
-    "Placements"
-   ]
   }
- ]
+ ],
+ "seen": {
+  "7e311736012d": "2026-12-24T03:00",
+  "e88a6e5cc7c2": "2026-12-24T03:00",
+  "5f8e6535a4d9": "2026-12-24T03:00",
+  "1902775183cb": "2026-12-24T03:00",
+  "4faca7545c64": "2026-12-24T03:00",
+  "e50d7f509291": "2026-12-24T03:00",
+  "7ecd74a63c44": "2026-12-24T03:00",
+  "acbf0ac3ce98": "2026-12-24T03:00",
+  "e334bb5a5032": "2026-12-24T03:00",
+  "1a54b7fa48f0": "2026-12-24T03:00",
+  "37aed94f64b2": "2026-12-24T03:00",
+  "36a16919b0d0": "2026-12-24T03:00",
+  "7a72b7e18079": "2026-12-24T03:00",
+  "48dae498c17f": "2026-12-24T03:00",
+  "4ba0891a7fda": "2026-12-24T03:00",
+  "a536e233343a": "2026-12-24T03:00",
+  "54d38e04ebfd": "2026-12-24T03:00",
+  "83931d51e6f5": "2026-12-24T03:00",
+  "fc13016aa7f1": "2026-12-24T03:00",
+  "6ae9a63f54dc": "2026-12-24T03:00",
+  "a646256891f3": "2026-12-24T03:00",
+  "952609ffcbb6": "2026-12-24T03:00",
+  "86dec41c11b5": "2026-12-24T03:00",
+  "4e593174d170": "2026-12-24T03:00",
+  "986e963d0ae9": "2026-12-24T03:00",
+  "0cdfac9b45e2": "2026-12-24T03:00",
+  "2281003a08ec": "2026-12-24T03:00",
+  "9f738f9acd30": "2026-12-24T03:00",
+  "f656d9c61589": "2026-12-24T03:00",
+  "65f508b550b9": "2026-12-24T03:00",
+  "9497641af63b": "2026-12-24T03:00",
+  "4c02a265d6cd": "2026-12-24T03:00",
+  "49ea454afb2a": "2026-12-24T03:00",
+  "b3f3e6372a27": "2026-12-24T03:00",
+  "10695629a45c": "2026-12-24T03:00",
+  "0010b3027577": "2026-12-24T03:00",
+  "fd96ea5c3e47": "2026-12-24T03:00",
+  "9d1173c640c4": "2026-12-24T03:00",
+  "13356487ef5c": "2026-12-24T03:00",
+  "c051ac8cffb9": "2026-12-24T03:00",
+  "4a8835a86142": "2026-12-24T03:00",
+  "7b3ca84bbf80": "2026-12-24T03:00",
+  "2ada10bb798d": "2026-12-24T03:00",
+  "379ce75d7cdf": "2026-12-24T03:00",
+  "49915d5c0fd7": "2026-12-24T03:00",
+  "4c8d19642d60": "2026-12-24T03:00",
+  "002979e874f7": "2026-12-24T03:00",
+  "a6491f67037f": "2026-12-24T03:00",
+  "b77e7634d369": "2026-12-24T03:00",
+  "e8fe395164d0": "2026-12-24T03:00",
+  "7071b3f53a9b": "2026-12-24T03:00",
+  "d53a10b03f02": "2026-12-24T03:00",
+  "514ffd7b24ed": "2026-12-24T03:00",
+  "a5c5fd43e6de": "2026-12-24T03:00",
+  "edde9a90a952": "2026-12-24T03:00",
+  "b3f3a167b22e": "2026-12-24T03:00",
+  "316edccf0d81": "2026-12-24T03:00",
+  "2b518b0df77a": "2026-12-24T03:00",
+  "000e5392c2c7": "2026-12-24T03:00",
+  "79e5e31d4719": "2026-12-24T03:00",
+  "0a595c9ad9b2": "2026-12-24T03:00",
+  "339bb32909d7": "2026-12-24T03:00",
+  "e704744f5fdd": "2026-12-24T03:00",
+  "1bee385aa257": "2026-12-24T03:00",
+  "3e760ec1b40a": "2026-12-24T03:00",
+  "317a0e3aec87": "2026-12-24T03:00",
+  "7c99b792e131": "2026-12-24T03:00",
+  "a02bb6048c1b": "2026-12-24T03:00",
+  "c4633b89dacf": "2026-12-24T03:00",
+  "87eb46539a06": "2026-12-24T03:00",
+  "13bc0438c0d3": "2026-12-24T03:00",
+  "9a0c1589e0c7": "2026-12-24T03:00",
+  "9d62fbedc5d5": "2026-12-24T03:00",
+  "ccd19c5affca": "2026-12-24T03:00",
+  "261b8031a7df": "2026-12-24T03:00",
+  "f9a10687eb8f": "2026-12-24T03:00",
+  "b08b587f16f2": "2026-12-24T03:00",
+  "6f588082d942": "2026-12-24T03:00",
+  "f56d8ac6c117": "2026-12-24T03:00",
+  "201671728ac0": "2026-12-24T03:00"
+ }
 }

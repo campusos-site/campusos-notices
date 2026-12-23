@@ -1,228 +1,309 @@
 {
  "college": "ssn",
  "source": "https://ss.du.ac.in/announcements.php",
- "updated": "2026-12-23T21:28:23+00:00",
+ "updated": "2026-12-23T21:30:47+00:00",
  "notices": [
   {
-   "title": "Registration Open for Football Academy",
+   "title": "Walk-in Interview for Appointment of Guest Faculty in the Department of Zoology",
    "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791960117_Football1.jpeg",
-   "id": "0ddae67d8ced",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1798020239_ZoologyGuest26.jpeg",
+   "id": "3c1744289141",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Sealed Quotations are invited for award of contract for providing Housekeeping Persons",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/pdf/quotations/Quotation111226.pdf",
+   "id": "d127e6369ac5",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Last date for submission of Sealed Quotations are invited for procurement of students desks has been extended.",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1796879475_Quotation051226.jpeg",
+   "id": "28a4320dfc63",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Sealed Quotations are invited for repair and maintenance work",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1795668728_Maintenance.jpeg",
+   "id": "fe236d9847e8",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Sealed Quotations are invited for Students Desk",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1795668711_Desk.jpeg",
+   "id": "465b33170f28",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notification date 20.11.2026: Admit Card Attestation Process for 2nd, 3rd and 4th Year",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1795159126_admitcard2026.jpg",
+   "id": "1e18e7323cd2",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notification date 18.11.2026: First Year Admit Card Attestation Process",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794999484_Admit_Card.jpeg",
+   "id": "212512a1a52d",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Holiday Notice on Account of Chhath Puja",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794743157_Chhath_Puja.jpeg.jpg",
+   "id": "281d4f730bdc",
+   "dated": false,
+   "tags": [
+    "Holidays"
+   ]
+  },
+  {
+   "title": "PRACTICAL DATESHEET FOR I, III, V & VII SEMESTER (NEP) NOVEMBER-DECEMBER 2026",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794574673_UPDATED_AND_FINAL_PRACTICAL_DATESHEET_(NEP)_NOV_DEC_2026.pdf",
+   "id": "0313869aa635",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "PAPER CHOICE GOOGLE FORM LINK FOR II SEM FOR SESSION JAN-JULY 2027",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794551171_II_SEM_GE-SEC-VAC-AEC_PAPER_CHOICE_-Notice-for-II-Sem_SESSION_2027.pdf",
+   "id": "b1d079af17a5",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "PAPER CHOICE GOOGLE FORM LINK FOR IV SEM FOR SESSION JAN-JULY 2027",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794551118_IV_SEM_GE-SEC-VAC-AEC_PAPER_CHOICE_FOR_SESSION_JAN-JUNE_2027.pdf",
+   "id": "c5e194b6ac2d",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "PAPER CHOICE GOOGLE FORM LINK FOR VI SEM FOR SESSION JAN-JULY 2027",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794551013_VI_SEM_GE-DSE-SEC_PAPER_CHOICE_FOR_SESSION_JAN-JUNE_2027.pdf",
+   "id": "61431fa5eaa5",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Examination Notice: Last Date of Exam Form",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794550761_exam.jpeg",
+   "id": "9fb0cfcb3fac",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notification date 06.11.2026: Enrollment Numbers of newly admitted students 2026-27",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794550646_I_SEM_STUDENT_ENROLLMENT_NUMBERS_ADMISSION_2026.pdf",
+   "id": "dee3840c787a",
    "dated": false,
    "tags": [
     "Admissions"
    ]
   },
   {
-   "title": "Notification date 13.10.2026: Enrollment Numbers of CUET based newly admitted students 2026-27",
+   "title": "Notification date 02.11.2026: Extension of the Last date for submission of Fee Concession Applications (2026-27)",
    "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791881341_I_SEM_STUDENT_ENROLLMENT_NUMBER_DATA__CUET_BASED_ADMISSION_2026.pdf",
-   "id": "21200c50d485",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1794550450_Fee_Concession_Extension.jpeg",
+   "id": "e95c2b4deed4",
    "dated": false,
    "tags": [
-    "Admissions"
+    "Fees"
    ]
   },
   {
-   "title": "Graba and Dandiya Evening on 13 October 2026",
+   "title": "BHARAT BHOUDHIKS 2.0 NATIONAL EXAMINATION-2026 (IKS)",
    "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791823404_WhatsApp_Image_2026-10-12_at_7.12.17_PM.jpeg",
-   "id": "df561e77ffe4",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1792577910_2026_IKS_Exam.pdf",
+   "id": "61f94b5f59de",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notification date 16.10.2026: Final Reminder of Annual Fee submission for 2nd, 3rd, 4th Year and MA Final Year Students",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1792149203_Fee_Notice_2026.pdf",
+   "id": "fdb33e22826d",
+   "dated": false,
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "title": "Notification date 16.10.2026: Class Schedule of Skill Certificate Programme in Laboratory Technology",
+   "description": "",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1792146374_Class_schedule26.jpeg",
+   "id": "74b7fb762a18",
    "dated": false,
    "tags": [
     "General"
    ]
   },
   {
-   "title": "Essay Writing Competition For First Year Students Only",
+   "title": "Mosquito Breeding Free Campus Campaign",
    "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791823248_WhatsApp_Image_2026-10-12_at_7.06.12_PM.jpeg",
-   "id": "0bbf59ffdff3",
-   "dated": false,
-   "tags": [
-    "Events"
-   ]
-  },
-  {
-   "title": "V SEM STUDENT DATA ,JULY-DEC 2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791795384_V_SEM_STUDENT_DATA_(UPDATED_10_OCT_2026)_JULY-DEC_2026.pdf",
-   "id": "fbeb57d66d88",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1792048876_Mosquito.jpeg",
+   "id": "b112ad86cf24",
    "dated": false,
    "tags": [
     "General"
    ]
   },
   {
-   "title": "Registration and Admission Open for Foot Ball Academy only for SSNC Students",
+   "title": "Notification date 15.10.2026 : Notice for Fee Concession",
    "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791394891_Standy_26_09_2026_compressed.pdf",
-   "id": "5183e5806cdf",
+   "posted": "2026-12-24T03:00",
+   "url": "https://ss.du.ac.in/uploads/pdf/1792042130_Fee_Concession_26.pdf",
+   "id": "b9cde786e14d",
    "dated": false,
    "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Notification date 05.10.2026: Last date for sale of unusable/obsolete Library Books has been extended upto 30.10.2026.",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791208012_books1.jpeg",
-   "id": "917208ef7b64",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Skill Certificate Programme in Labrotary Technology (SCPLT)",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790940701_SCPLT_SSN_COLLEGE.pdf",
-   "id": "05581f87c258",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice for Re-registration form for improvement in I, III, V and VIII semester for Nov-Dec Examination 2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1791356051_Notice_for_Re-registration_form_for_improvement_in_I,_III,_V_and_VIII_semester_for_Nov-Dec_Examination_2026.pdf",
-   "id": "0abea4f342ad",
-   "dated": false,
-   "tags": [
-    "Exams",
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Class Test Notice for I,III, V and VII Semester Students for Academic Session 2026-27",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790843227_Class_Test_Notice_for_Odd_Semester_Nov_Dec_2026_.pdf",
-   "id": "df003c23e0be",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 23.09.2026: Screening of applications for the post of Assistant Professor in The Department of Geography",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790247832_Geography26.jpeg",
-   "id": "1dca5a5db366",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 23.09.2026: Screening of applications for the post of Assistant Professor in The Department of Hindi",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790247812_Hindi26.jpeg",
-   "id": "900ac02a75e9",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 23.09.2026: Screening of applications for the post of Assistant Professor in The Department of Chemistry",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790247791_Chemistry.jpeg",
-   "id": "6e0488357ac8",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 23.09.2026: Screening of applications for the post of Assistant Professor in The Department of Botany",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790247768_Botany.jpeg",
-   "id": "20d0ab617f18",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "वंदे मातरम् सामूहिक गायन: रजिस्ट्रेशन",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://forms.gle/wANcKQX4iqBmJ5pG6",
-   "id": "16858c8244a9",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "वंदे मातरम् सामूहिक गायन",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790097826_vande_mataram.jpeg",
-   "id": "170006e4de6b",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 22.09.2026: Screening of applications for the post of Assistant Professor in The Department of Mathematics",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790059595_Mathematics26.jpeg",
-   "id": "903db920cde8",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 22.09.2026: Screening of applications for the post of Assistant Professor in The Department of English",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790059575_English26.jpeg",
-   "id": "4d39258617f5",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 22.09.2026: Screening of applications for the post of Assistant Professor in The Department of Commerce",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1790059524_Commerce26.jpeg",
-   "id": "d29d02d27dc4",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "NOTICE: Students Union Election – 18 September 2026",
-   "description": "",
-   "posted": "2026-12-24T02:58",
-   "url": "https://ss.du.ac.in/uploads/pdf/1789629093_Election_2026-27.jpeg",
-   "id": "46e2769f67c3",
-   "dated": false,
-   "tags": [
-    "General"
+    "Fees"
    ]
   }
- ]
+ ],
+ "seen": {
+  "3c1744289141": "2026-12-24T03:00",
+  "d127e6369ac5": "2026-12-24T03:00",
+  "28a4320dfc63": "2026-12-24T03:00",
+  "fe236d9847e8": "2026-12-24T03:00",
+  "465b33170f28": "2026-12-24T03:00",
+  "1e18e7323cd2": "2026-12-24T03:00",
+  "212512a1a52d": "2026-12-24T03:00",
+  "281d4f730bdc": "2026-12-24T03:00",
+  "0313869aa635": "2026-12-24T03:00",
+  "b1d079af17a5": "2026-12-24T03:00",
+  "c5e194b6ac2d": "2026-12-24T03:00",
+  "61431fa5eaa5": "2026-12-24T03:00",
+  "9fb0cfcb3fac": "2026-12-24T03:00",
+  "dee3840c787a": "2026-12-24T03:00",
+  "e95c2b4deed4": "2026-12-24T03:00",
+  "61f94b5f59de": "2026-12-24T03:00",
+  "fdb33e22826d": "2026-12-24T03:00",
+  "74b7fb762a18": "2026-12-24T03:00",
+  "b112ad86cf24": "2026-12-24T03:00",
+  "b9cde786e14d": "2026-12-24T03:00",
+  "0ddae67d8ced": "2026-12-24T03:00",
+  "21200c50d485": "2026-12-24T03:00",
+  "df561e77ffe4": "2026-12-24T03:00",
+  "0bbf59ffdff3": "2026-12-24T03:00",
+  "fbeb57d66d88": "2026-12-24T03:00",
+  "5183e5806cdf": "2026-12-24T03:00",
+  "917208ef7b64": "2026-12-24T03:00",
+  "05581f87c258": "2026-12-24T03:00",
+  "0abea4f342ad": "2026-12-24T03:00",
+  "df003c23e0be": "2026-12-24T03:00",
+  "1dca5a5db366": "2026-12-24T03:00",
+  "900ac02a75e9": "2026-12-24T03:00",
+  "6e0488357ac8": "2026-12-24T03:00",
+  "20d0ab617f18": "2026-12-24T03:00",
+  "16858c8244a9": "2026-12-24T03:00",
+  "170006e4de6b": "2026-12-24T03:00",
+  "903db920cde8": "2026-12-24T03:00",
+  "4d39258617f5": "2026-12-24T03:00",
+  "d29d02d27dc4": "2026-12-24T03:00",
+  "46e2769f67c3": "2026-12-24T03:00",
+  "60f3fa7a1573": "2026-12-24T03:00",
+  "023b9d6ecde0": "2026-12-24T03:00",
+  "9b5c5bcc5603": "2026-12-24T03:00",
+  "cacc4c27dd04": "2026-12-24T03:00",
+  "4e1df2278fe6": "2026-12-24T03:00",
+  "6b648bdadf86": "2026-12-24T03:00",
+  "1b28d1c2ab09": "2026-12-24T03:00",
+  "ae29d1327ce6": "2026-12-24T03:00",
+  "5994af963be2": "2026-12-24T03:00",
+  "5969372d6299": "2026-12-24T03:00",
+  "3da15d9a34ae": "2026-12-24T03:00",
+  "2c86f750c2f8": "2026-12-24T03:00",
+  "e0ccfca87b12": "2026-12-24T03:00",
+  "3298fa7c7b26": "2026-12-24T03:00",
+  "b0dc7978ca4c": "2026-12-24T03:00",
+  "315a8cdd610a": "2026-12-24T03:00",
+  "86d3d27cbe10": "2026-12-24T03:00",
+  "b4ffaabd21ed": "2026-12-24T03:00",
+  "43aa8a7045dc": "2026-12-24T03:00",
+  "665035b81e9a": "2026-12-24T03:00",
+  "06570cfa1c1f": "2026-12-24T03:00",
+  "31131a0387ce": "2026-12-24T03:00",
+  "180b639e5f1f": "2026-12-24T03:00",
+  "0f67c3065ffd": "2026-12-24T03:00",
+  "1ea1cb8e742f": "2026-12-24T03:00",
+  "384b18818fba": "2026-12-24T03:00",
+  "1bb4f3c6d163": "2026-12-24T03:00",
+  "a17cda4c2bc2": "2026-12-24T03:00",
+  "fe0dd4c44afc": "2026-12-24T03:00",
+  "7ce3ff0ed23b": "2026-12-24T03:00",
+  "63a86bf7006e": "2026-12-24T03:00",
+  "271d468f78f8": "2026-12-24T03:00",
+  "30baeeac23f1": "2026-12-24T03:00",
+  "46385a84cde4": "2026-12-24T03:00",
+  "4b10594ea4e2": "2026-12-24T03:00",
+  "b6b61d13c39c": "2026-12-24T03:00",
+  "53d31e6c13a8": "2026-12-24T03:00",
+  "09d34ca9c150": "2026-12-24T03:00",
+  "dbcecb251bb4": "2026-12-24T03:00",
+  "0ba4963f8af7": "2026-12-24T03:00"
+ }
 }
