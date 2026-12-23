@@ -1,0 +1,1184 @@
+{
+ "college": "janki-devi",
+ "source": "https://jdm.du.ac.in/",
+ "updated": "2026-12-23T20:55:39+00:00",
+ "notices": [
+  {
+   "id": "a09cc93c25dc",
+   "source": "announcements",
+   "title": "Public Advisory",
+   "rank": 1,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Public-Advisory-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 479259,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Public-Advisory-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "2eaed6c24e5b",
+   "source": "upcoming_events",
+   "title": "International Conference in Philosophy",
+   "rank": 1,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/International-Seminar-of-Philosophy-Department.jpeg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 390157,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    },
+    {
+     "url": "https://jdm.du.ac.in/events/Concept-Note-for-Conference.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 204910,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/International-Seminar-of-Philosophy-Department.jpeg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "c3501b139566",
+   "source": "announcements",
+   "title": "Notice for attendance and issue of admit cards for end Semester Examinations",
+   "rank": 2,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-Attendance-and-Admit-Cards-Dec-Jan-2026-27.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 544123,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-Attendance-and-Admit-Cards-Dec-Jan-2026-27.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "id": "48074654b200",
+   "source": "upcoming_events",
+   "title": "Donate a Thali - 30th October, 2026 to 6th November 2026",
+   "rank": 2,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Donate-a-Thali-30th-October-2026-to-6th-November-2026.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 1210215,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-30",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Donate-a-Thali-30th-October-2026-to-6th-November-2026.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "b002c00914f8",
+   "source": "announcements",
+   "title": "Notice for Holiday on 24.11.2025",
+   "rank": 3,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-Notice-for-Holiday-on-24-11-2026.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 263553,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2025-11-24",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-Notice-for-Holiday-on-24-11-2026.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Holidays"
+   ]
+  },
+  {
+   "id": "d83355b96145",
+   "source": "upcoming_events",
+   "title": "Memorial Lecture Poster",
+   "rank": 3,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Memorial-Lecture_Poster.jpeg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 300378,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    },
+    {
+     "url": "https://jdm.du.ac.in/events/Press-Release-Memorial-Lecture-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 100311,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Memorial-Lecture_Poster.jpeg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "2c456292861e",
+   "source": "announcements",
+   "title": "Notice for Holiday on 20.10.2026",
+   "rank": 4,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-for-Holiday-on-20-10-2026.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 245862,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-20",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-for-Holiday-on-20-10-2026.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Holidays"
+   ]
+  },
+  {
+   "id": "d3c1dcccaec1",
+   "source": "upcoming_events",
+   "title": "A Seminar on Financial Well-Being",
+   "rank": 4,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/A-Seminar-on-Financial-Well-Being.jpeg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 286319,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/A-Seminar-on-Financial-Well-Being.jpeg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "af4c10c31aaf",
+   "source": "announcements",
+   "title": "Notice for IA and CA marks of M.Com Sem 1 and 3 of End Semester Exam Dec 2026",
+   "rank": 5,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/IA-and-CA-marks-of-M-Com-Sem-I-and-III.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 2228167,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/IA-and-CA-marks-of-M-Com-Sem-I-and-III.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "id": "1adb26b5b12a",
+   "source": "upcoming_events",
+   "title": "Poster Making Competition on Tobacco Awareness - 28th October, 2026",
+   "rank": 5,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Poster-Making-Competition-on-Tobacco-Awareness.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 734681,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-28",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Poster-Making-Competition-on-Tobacco-Awareness.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "e0fec63be1bc",
+   "source": "announcements",
+   "title": "Partial Modification in Passing Criteria of NEP-UGCF 2025-26 Batch",
+   "rank": 6,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/NEP-Passing-Criteria-2025-Batch.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 227925,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/NEP-Passing-Criteria-2025-Batch.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "3569450d48b3",
+   "source": "upcoming_events",
+   "title": "ALUMNA TALK",
+   "rank": 6,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/ALUMNA-TALK.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 417871,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/ALUMNA-TALK.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "d8b196216780",
+   "source": "announcements",
+   "title": "Notice regarding the Students Union",
+   "rank": 7,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-Students-Union-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 143051,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-Students-Union-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "c55c1904ce33",
+   "source": "upcoming_events",
+   "title": "Chetna -Inter college poster making competition",
+   "rank": 7,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Chetna-Inter-college-poster-making-competition.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 297520,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Chetna-Inter-college-poster-making-competition.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "1d690f4a61d1",
+   "source": "announcements",
+   "title": "Notice for Holiday on 02 Oct 2026",
+   "rank": 8,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-for-holiday-on-02-Oct-2026.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 366904,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-02",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-for-holiday-on-02-Oct-2026.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Holidays"
+   ]
+  },
+  {
+   "id": "de0816fdf3a7",
+   "source": "upcoming_events",
+   "title": "CIKS-CPR Training",
+   "rank": 8,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/CIKS-CPR-Training.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 364859,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/CIKS-CPR-Training.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "ae8620e601ca",
+   "source": "announcements",
+   "title": "Revised List of Extended Students Union",
+   "rank": 9,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/REVISED-List-of-Extended-Union-Members-2026-27.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 2547849,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/REVISED-List-of-Extended-Union-Members-2026-27.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "ba23b4580e3c",
+   "source": "upcoming_events",
+   "title": "CIKS Lecture-Ancient wisdom and Modern Cardiology",
+   "rank": 9,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/CIKS-Lecture-Ancient-wisdom-and-Modern-Cardiology.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 367615,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/CIKS-Lecture-Ancient-wisdom-and-Modern-Cardiology.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "e29be13414d4",
+   "source": "announcements",
+   "title": "Notice for Extension of Last Date for Payment of Annual Fee",
+   "rank": 10,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-for-extension-of-last-date-for-payment-of-fees.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 202212,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-for-extension-of-last-date-for-payment-of-fees.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "id": "db172d4321f6",
+   "source": "upcoming_events",
+   "title": "Career In Business",
+   "rank": 10,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Career-In-Business.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 245558,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Career-In-Business.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "fea73cd9538b",
+   "source": "announcements",
+   "title": "Notice Inviting Tender for Electrical Safety and Repair Works at Janki Devi Memorial College, New Delhi",
+   "rank": 11,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/JDMC-Tender-Document-Electrical-Safety-Works-18-09-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 388617,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/JDMC-Tender-Document-Electrical-Safety-Works-18-09-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "b265ee5d656e",
+   "source": "upcoming_events",
+   "title": "CIKS-Add on course on Art of Living",
+   "rank": 11,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/CIKS-Add-on-course-on-Art-of-Living.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 303615,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/CIKS-Add-on-course-on-Art-of-Living.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "8a2c42ed5b7d",
+   "source": "announcements",
+   "title": "Result of Interviews for recruitment of Guest Faculty in Music",
+   "rank": 12,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Result-Guest-Faculty-in-Music16-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 537734,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Result-Guest-Faculty-in-Music16-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Results",
+    "Placements"
+   ]
+  },
+  {
+   "id": "388a978b1dec",
+   "source": "upcoming_events",
+   "title": "International Conference organised by Heritage- The History Association, Gandhi Study Circle and Heritage Club; 8-9 October, 2026 at India Habitat Centre, New Delhi.",
+   "rank": 12,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/merged-all-posters.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 84943669,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-09",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/merged-all-posters.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "2808a55dd58c",
+   "source": "announcements",
+   "title": "Notice regarding list of Extended Union Committees",
+   "rank": 13,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-Extended-Union-Committees.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 2617071,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-Extended-Union-Committees.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "760b9829cdec",
+   "source": "upcoming_events",
+   "title": "Career Guidance Workshop on 7th October, 2026",
+   "rank": 13,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Career-Guidance-Workshop-2026.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 633167,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-07",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Career-Guidance-Workshop-2026.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "80313fcbb40d",
+   "source": "announcements",
+   "title": "Notice for submission of undertaking against Anti Ragging",
+   "rank": 14,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-Anti-Ragging-Undertaking.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 474833,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-Anti-Ragging-Undertaking.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "4ea7f4f11233",
+   "source": "upcoming_events",
+   "title": "Paradoxes in Religion on 6th October, 2026",
+   "rank": 14,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Paradoxes-in-Religion-2026.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 411085,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-10-06",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Paradoxes-in-Religion-2026.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "7c83f212cf2a",
+   "source": "announcements",
+   "title": "Short Notice Inviting Tender for Electrical Work for Installation of Lift",
+   "rank": 15,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/NIT-Lift-Electrical-Work.PDF",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 4472087,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/NIT-Lift-Electrical-Work.PDF",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "340cdc99663e",
+   "source": "upcoming_events",
+   "title": "Joy of Giving Week - 2nd October to 8th October, 2026",
+   "rank": 15,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Joy-of-Giving-Week-2nd-October.png",
+     "link_status": "404",
+     "content_type": null,
+     "size": null,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "404",
+   "parsed_title_date": "2026-10-08",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "02944f1b33c2",
+   "source": "announcements",
+   "title": "Corrigendum regarding Walk in Interview for Guest Faculty in Music",
+   "rank": 16,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Corrigendum-Guest-Faculty-in-Music.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 232231,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Corrigendum-Guest-Faculty-in-Music.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "48b9623580aa",
+   "source": "upcoming_events",
+   "title": "Freshers Exhibition",
+   "rank": 16,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Freshers-Exhibition.jpeg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 163689,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Freshers-Exhibition.jpeg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "6b734cb321fe",
+   "source": "announcements",
+   "title": "Notice for Holiday on Friday 11 Sep 2026",
+   "rank": 17,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-for-holiday-on-11-Sep-2026.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 325531,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": "2026-09-11",
+   "parsed_title_date_confidence": "low",
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-for-holiday-on-11-Sep-2026.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Holidays"
+   ]
+  },
+  {
+   "id": "aee5b758e50d",
+   "source": "upcoming_events",
+   "title": "EnTalk",
+   "rank": 17,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/EnTalk.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 470558,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/EnTalk.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "d891761b37a1",
+   "source": "announcements",
+   "title": "Notice Inviting Tender for Waterproofing Work at JDMC",
+   "rank": 18,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/NIT-for-Water-Proofing-of-Tutorial-Rooms.PDF",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 2194158,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/NIT-for-Water-Proofing-of-Tutorial-Rooms.PDF",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "57206b0bdac0",
+   "source": "upcoming_events",
+   "title": "Library Fest 2026",
+   "rank": 18,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Library-Fest-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 735005,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Library-Fest-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "ae950c3ac870",
+   "source": "announcements",
+   "title": "Extension of last date for submission of Quotation for Tenting Services",
+   "rank": 19,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/EXTENTION-OF-LAST-DATE-for-NIQ-Tenting-Services.PDF",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 830958,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/EXTENTION-OF-LAST-DATE-for-NIQ-Tenting-Services.PDF",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "b3ec729f3e57",
+   "source": "upcoming_events",
+   "title": "Meditation Sessio",
+   "rank": 19,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Meditation-Sessio.jpg",
+     "link_status": "ok",
+     "content_type": "image/jpeg",
+     "size": 250130,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Meditation-Sessio.jpg",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "8b4a58c6fb9e",
+   "source": "announcements",
+   "title": "Walk in Interview Notice for appointment of Guest Faculty in Music",
+   "rank": 20,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/notice/Notice-for-Guest-faculty-Music-2026.pdf",
+     "link_status": "ok",
+     "content_type": "application/pdf",
+     "size": 256962,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/notice/Notice-for-Guest-faculty-Music-2026.pdf",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "id": "51fe32bbf4bc",
+   "source": "upcoming_events",
+   "title": "Book Hunt Competition",
+   "rank": 20,
+   "first_seen_at": "2026-12-24T02:25",
+   "last_seen_at": "2026-12-24",
+   "backfill": true,
+   "attachments": [
+    {
+     "url": "https://jdm.du.ac.in/events/Book-Hunt-Competition.png",
+     "link_status": "ok",
+     "content_type": "image/png",
+     "size": 961765,
+     "sha256": null,
+     "checked_on": "2026-12-24"
+    }
+   ],
+   "link_status": "ok",
+   "parsed_title_date": null,
+   "parsed_title_date_confidence": null,
+   "description": "",
+   "url": "https://jdm.du.ac.in/events/Book-Hunt-Competition.png",
+   "posted": "2026-12-24T02:25",
+   "dated": false,
+   "tags": [
+    "Events"
+   ]
+  }
+ ]
+}
