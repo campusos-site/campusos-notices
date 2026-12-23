@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote, urljoin, urlsplit
 
-from colleges import Node, clean, parse_html
+from colleges import SKIP, Node, _Builder, clean
 from run import tag
 
 HOME = "https://jdm.du.ac.in/"
@@ -29,7 +29,7 @@ TIMEOUT, TRIES, WORKERS = 20, 3, 4
 CHECK_BUDGET = 12 * 60       # seconds; links not reached are checked on the next run
 RECHECK_DAYS = {"ok": 14, "404": 1, "other": 1}
 MAX_HASH_BYTES = 10 * 1024 * 1024
-GENERIC = re.compile(r"^(click here|click|here|view|download|read more|link|pdf)?[\s.:>»-]*$", re.I)
+GENERIC = re.compile(r"^((click here|click|here|view|download|read more|link|pdf)?[\s.:>»-]*|https?://\S+)$", re.I)
 VIEW_ALL = re.compile(r"^(view|see|read) (all|more)\b", re.I)
 
 
@@ -58,10 +58,38 @@ def open_url(url, method="GET", headers=None, sleep=time.sleep):
 
 
 # ───────────────────────── reading the two panels ─────────────────────────
+class LinkSafeBuilder(_Builder):
+    """The college often forgets </a> before the "Click here" link. Like a browser, a new <a> closes the open one."""
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            for i in range(len(self.stack) - 1, 0, -1):
+                if self.stack[i].tag == "a":
+                    del self.stack[i:]
+                    break
+        super().handle_starttag(tag, attrs)
+
+
+def parse_html(page):
+    b = LinkSafeBuilder()
+    b.feed(page)
+    b.close()
+    return b.root
+
+
+def label(node):
+    """Text of an element without its links, so <h3>Announcements <a>View All</a></h3> reads "announcements"."""
+    def texts(n):
+        for k in n.kids:
+            if isinstance(k, str):
+                yield k
+            elif k.tag != "a" and k.tag not in SKIP:
+                yield from texts(k)
+    return norm(" ".join(texts(node))).strip(" :»>-")
+
+
 def heading_nodes(root, wanted):
-    return [n for n in root.walk() if n.tag not in ("script", "style", "title")
-            and norm(n.text()).strip(" :»>-") == wanted
-            and not any(isinstance(k, Node) and norm(k.text()) == norm(n.text()) for k in n.kids)]   # innermost only
+    return [n for n in root.walk() if n.tag not in ("script", "style", "title", "a") and label(n) == wanted
+            and not any(isinstance(k, Node) and label(k) == wanted for k in n.kids)]        # innermost only
 
 
 def usable(a):
@@ -144,7 +172,7 @@ def merge(items):
             merged += 1
         else:
             out[key] = {"title": clean(it["title"]), "urls": [], "rank": rank}
-        out[key]["urls"] += [u for u in it["urls"] if u not in out[key]["urls"]]
+        out[key]["urls"] = list(dict.fromkeys(out[key]["urls"] + it["urls"]))
     return list(out.values()), merged
 
 
