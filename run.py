@@ -69,7 +69,7 @@ def build(cid, page, adapter, prev):
         try: open(f"data/_debug_{cid}.html", "w", encoding="utf8").write(page[:300000])   # so we can see what the robot saw
         except Exception: pass
         raise RuntimeError(f"only {len(rows)} notices read - the college page layout probably changed, keeping old data")
-    old_dateless = {n["id"]: n["posted"] for n in prev.get("notices", []) if n.get("dated") is False}
+    old_dateless = prev.get("seen", {})
     now = datetime.now(IST).replace(tzinfo=None).isoformat(timespec="minutes")
     seen, out = set(), []
     for r in rows:
@@ -83,7 +83,8 @@ def build(cid, page, adapter, prev):
         out.append(r)
     out.sort(key=lambda r: r["posted"], reverse=True)    # stable: same-day notices keep the website's own order
     return {"college": cid, "source": adapter.URL, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "notices": out[:KEEP]}
+            "notices": out[:KEEP],
+            "seen": {r["id"]: r["posted"] for r in out if r.get("dated") is False}}
 
 def load_json(path, default):
     try: return json.load(open(path, encoding="utf8"))
