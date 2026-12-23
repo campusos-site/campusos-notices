@@ -1,0 +1,31 @@
+name: Refresh JDMC notices
+on:
+  schedule: [{cron: "37 */6 * * *"}]     # every 6 hours, away from the other robot's minute
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: "Only print the report, commit nothing", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: notices-push, cancel-in-progress: false}
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 jdmc.py --debug-page "$RUNNER_TEMP/jdmc.html" ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Keep the page the robot saw (only when it failed)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: {name: jdmc-page, path: "${{ runner.temp }}/jdmc.html", if-no-files-found: ignore}
+      - name: Commit changes
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "campusos-bot"; git config user.email "bot@users.noreply.github.com"
+          [ -f data/jdmc.json ] || exit 0
+          git add data/jdmc.json data/jdmc_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "notices: refresh jdmc"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
