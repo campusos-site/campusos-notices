@@ -1,4 +1,5 @@
 """python3 run.py                       fetch every college in colleges.py, write data/<id>.json
+   python3 run.py ramjas dcac                 only these colleges (data/_status.json is left alone)
    python3 run.py --from-file dduc page.html     offline test with a saved page
 Safe by design: if a college's page can't be read (or looks broken) its old JSON is kept, the other colleges still update,
 and the problem is listed as a warning in the run log and in data/_status.json."""
@@ -95,7 +96,10 @@ if __name__ == "__main__":
     if args[:1] == ["--from-file"]:
         jobs[args[1]] = open(args[2], encoding="utf8", errors="ignore").read()
     else:
-        jobs = {cid: None for cid in COLLEGES}
+        unknown = [a for a in args if a not in COLLEGES]
+        if unknown: sys.exit(f"unknown college id: {', '.join(unknown)}")
+        jobs = {cid: None for cid in (args or COLLEGES)}
+    partial = bool(args)                        # a partial or offline run must not overwrite the all-college status
     failing, ok = {}, []
     pages, errors = dict(jobs), {}
     todo = [cid for cid, pg in jobs.items() if pg is None]
@@ -136,6 +140,6 @@ if __name__ == "__main__":
             except BaseException as e:
                 failing[cid] = f"{first} | then: {e}"[:300]; print(f"{cid}: FAILED - {failing[cid]}"); print(f"::warning::{cid} notices not updated: {failing[cid][:200]}")
     status = {"failing": failing, "ok": sorted(ok)}
-    if load_json("data/_status.json", None) != status:             # only rewritten when something changes
+    if not partial and load_json("data/_status.json", None) != status:             # only rewritten when something changes
         json.dump(status, open("data/_status.json", "w", encoding="utf8"), indent=1)
     sys.exit(1 if (failing and not ok) else 0)

@@ -248,5 +248,108 @@ class DCAC:
         return out
 
 # id (folder name on the website) -> adapter
+# ───────────────────────── Hindu ─────────────────────────
+class Hindu:
+    URL = "https://www.hinducollege.ac.in/news-all.aspx"
+    @staticmethod
+    def parse(page):
+        out = []
+        for li in parse_html(page).find_all("li", cls="news-item"):
+            a = li.find("a", pred=lambda n: n.href())
+            d = li.find("p")
+            m = d and re.search(r"(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(\d{4})", d.text())
+            if not (a and a.text() and m): continue
+            title = re.sub(r"(?i)^notice for interview for the appointment of assistant professor/?s? on guest basis in (the )?", "Guest faculty interview: ", a.text())
+            out.append({"title": title, "description": "", "posted": iso(m.group(3), m.group(2), m.group(1)), "url": absu(Hindu.URL, a.href())})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+# ───────────────────────── Kalindi ─────────────────────────
+class Kalindi:
+    URL = "https://www.kalindicollege.in/notice/"
+    @staticmethod
+    def parse(page):
+        out, seen = [], set()
+        root = parse_html(page)
+        for tab in ("general", "students"):                       # the Staff tab is left out
+            for box in root.find_all("div", pred=lambda n: n.attrs.get("id") == tab):
+                for tr in box.find_all("tr"):
+                    td = [k for k in tr.walk() if k.tag == "td"]
+                    if len(td) < 4: continue
+                    a = td[3].find("a", pred=lambda n: n.href())
+                    m = re.search(r"(\d{1,2})\s+([A-Za-z]{3,9}),?\s*(\d{4})", td[2].text())
+                    if not (a and m and mon(m.group(2))): continue
+                    key = (td[1].text(), a.href())
+                    if key in seen: continue
+                    seen.add(key)
+                    out.append({"title": td[1].text(), "description": "", "posted": iso(m.group(3), mon(m.group(2)), m.group(1)), "url": absu(Kalindi.URL, a.href())})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+# ───────────────────────── PGDAV and Maitreyi (same website template) ─────────────────────────
+def date_table(cid, url):
+    class Reader:
+        URL = url
+        @staticmethod
+        def parse(page):
+            out = []
+            for tr in parse_html(page).find_all("tr"):
+                td = [k for k in tr.walk() if k.tag == "td"]
+                a = tr.find("a", cls="table-pdf-link")
+                if len(td) < 3 or not a or not a.href(): continue
+                stamp, when = td[0].text(), None
+                m = re.search(r"([A-Za-z]{3,9})\s+(\d{2})\s+(\d{1,2})$", stamp)          # PGDAV: "Dec 26 10"
+                n = re.search(r"^(\d{1,2})\s+([A-Za-z]{3,9}),?\s*(\d{2})$", stamp)       # Maitreyi: "12 Nov, 26"
+                if m and mon(m.group(1)): when = iso(2000 + int(m.group(2)), mon(m.group(1)), m.group(3))
+                elif n and mon(n.group(2)): when = iso(2000 + int(n.group(3)), mon(n.group(2)), n.group(1))
+                if not when: continue
+                title = clean(" ".join(t for t in td[1].kids if isinstance(t, str))) or td[1].text()
+                out.append({"title": title, "description": "", "posted": when, "url": absu(url, a.href())})
+            return out[:80]
+    return Reader
+
+PGDAV = date_table("pgdav", "https://www.pgdavcollege.in/announcements/general")
+Maitreyi = date_table("maitreyi", "https://www.maitreyi.ac.in/notice/students")
+
+# ───────────────────────── Rajdhani ─────────────────────────
+class Rajdhani:
+    URL = "https://www.rajdhanicollege.ac.in/Base/noticelist"
+    @staticmethod
+    def parse(page):
+        out = []
+        root = parse_html(page)
+        for tid in ("dtTabGeneral", "dtTabStudents"):                 # Staff and DU tabs are left out
+            for table in root.find_all("table", pred=lambda n: n.attrs.get("id") == tid):
+                for tr in table.find_all("tr"):
+                    a = tr.find("a", pred=lambda n: n.href())
+                    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)\s+([A-Za-z]{3,9}),?\s*(\d{4})", tr.text())
+                    if not (a and a.text() and m and mon(m.group(2))): continue
+                    out.append({"title": a.text(), "description": "", "posted": iso(m.group(3), mon(m.group(2)), m.group(1)), "url": absu(Rajdhani.URL, a.href())})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+# ───────────────────────── Satyawati (no dates on the site) ─────────────────────────
+class Satyawati:
+    URL = "https://satyawati.du.ac.in/notices.php"
+    @staticmethod
+    def parse(page):
+        out = []
+        for li in parse_html(page).find_all("li", cls="list-group-item"):
+            a = li.find("a", pred=lambda n: n.href())
+            if a and a.text(): out.append({"title": a.text(), "description": "", "posted": None, "url": absu(Satyawati.URL, a.href())})
+        return out[:80]
+
+# ───────────────────────── Swami Shraddhanand (no dates on the site) ─────────────────────────
+class SSN:
+    URL = "https://ss.du.ac.in/announcements.php"
+    @staticmethod
+    def parse(page):
+        out, root = [], parse_html(page)
+        for box in root.find_all("div", pred=lambda n: any(isinstance(k, Node) and k.tag == "h4" and k.text() == "Announcements" for k in n.kids)):
+            for li in box.find_all("li"):
+                a = li.find("a", pred=lambda n: n.href())
+                if a and a.text(): out.append({"title": a.text(), "description": "", "posted": None, "url": absu(SSN.URL, a.href())})
+            break
+        return out[:80]
+
 COLLEGES = {"sggscc": SGGSCC, "dduc": DDUC, "srcc": SRCC, "drc": DRC, "gargi": Gargi, "sgtbk": SGTBK, "hansraj": Hansraj,
-            "mirandahouse": Miranda, "kmc": KMC, "venky": Venky, "ramjas": Ramjas, "dcac": DCAC}
+            "mirandahouse": Miranda, "kmc": KMC, "venky": Venky, "ramjas": Ramjas, "dcac": DCAC,
+            "hindu": Hindu, "kalindi": Kalindi,
+            "pgdav": PGDAV, "maitreyi": Maitreyi, "rajdhani": Rajdhani, "satyawati": Satyawati, "ssn": SSN}
