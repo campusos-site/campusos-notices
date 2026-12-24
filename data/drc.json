@@ -1,7 +1,7 @@
 {
  "college": "drc",
  "source": "https://www.dr.du.ac.in/notifications-for-student",
- "updated": "2026-12-23T20:51:17+00:00",
+ "updated": "2026-12-24T05:24:28+00:00",
  "notices": [
   {
    "title": "GE Sem -V permitted list",
@@ -103,5 +103,6 @@
     "General"
    ]
   }
- ]
+ ],
+ "seen": {}
 }
