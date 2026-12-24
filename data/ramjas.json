@@ -1,14 +1,14 @@
 {
  "college": "ramjas",
  "source": "https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice",
- "updated": "2026-12-23T21:31:38+00:00",
+ "updated": "2026-12-24T15:38:46+00:00",
  "notices": [
   {
-   "title": "Seating Plan for 23.12.2026 Morning– Examination DECEMBER 2026",
+   "title": "Seating Plan for 24.12.2026 Morning– Examination DECEMBER 2026",
    "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/23.12.2026 Morning.pdf",
-   "id": "7e311736012d",
+   "posted": "2026-12-24T21:08",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/24.12.2026 Morning .pdf",
+   "id": "5f53f38f07c6",
    "dated": false,
    "tags": [
     "Exams",
@@ -227,7 +227,7 @@
   }
  ],
  "seen": {
-  "7e311736012d": "2026-12-24T03:00",
+  "5f53f38f07c6": "2026-12-24T21:08",
   "e88a6e5cc7c2": "2026-12-24T03:00",
   "5f8e6535a4d9": "2026-12-24T03:00",
   "1902775183cb": "2026-12-24T03:00",

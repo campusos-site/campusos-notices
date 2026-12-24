@@ -1,7 +1,7 @@
 {
  "college": "hindu",
  "source": "https://www.hinducollege.ac.in/news-all.aspx",
- "updated": "2026-12-23T23:49:38+00:00",
+ "updated": "2026-12-24T15:38:46+00:00",
  "notices": [
   {
    "title": "Guest faculty interview: Department of Political Science",
@@ -114,6 +114,16 @@
    ]
   },
   {
+   "title": "Guest faculty interview: Department of Political Science",
+   "description": "",
+   "posted": "2026-12-22T00:00:00",
+   "url": "https://www.hinducollege.ac.in/UploadedImages/3038ca6e-ca35-4aa1-bfba-5b3679528e46.pdf",
+   "id": "5266c77324b4",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Prof. G.C. Maheshwari Annual Scholarship 2026-27",
    "description": "",
    "posted": "2026-11-17T00:00:00",
@@ -193,16 +203,6 @@
    "id": "7881ef8d2385",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Notice Raj Bhargava Foundation Scholarship 2026-27 Time-Slots for Interaction with Screening Committee",
-   "description": "",
-   "posted": "2026-10-21T00:00:00",
-   "url": "https://www.hinducollege.ac.in/UploadedImages/5be6637d-76c8-4291-aa1f-56afd5ff709f.pdf",
-   "id": "3243a2ee93b7",
-   "tags": [
-    "Fees"
    ]
   }
  ],

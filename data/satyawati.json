@@ -1,28 +1,72 @@
 {
  "college": "satyawati",
  "source": "https://satyawati.du.ac.in/notices.php",
- "updated": "2026-12-23T23:49:38+00:00",
+ "updated": "2026-12-24T15:38:46+00:00",
  "notices": [
   {
-   "title": "Seating arrangement morning 24.12.2026.",
+   "title": "Notice regarding TIC of Political Science Department.",
    "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/MORNING 24.12.2026.pdf",
-   "id": "b01b575fe17a",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/TIC of Political Science Department.pdf",
+   "id": "46f05cac8662",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice regarding optional form of SEC, GE and DSE for semester-6.",
+   "description": "",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/Notice for semester 6.pdf",
+   "id": "452e24107d9f",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Seating arrangement morning 26.12.2026.",
+   "description": "",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/MORNING 26.12.2026.pdf",
+   "id": "21de8a5247eb",
    "dated": false,
    "tags": [
     "Admissions"
    ]
   },
   {
-   "title": "Seating arrangement evening 24.12.2026.",
+   "title": "Seating arrangement evening 26.12.2026.",
    "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/24.12.2026 EVE REGULAR.pdf",
-   "id": "3eab594f47a2",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/26 evening.pdf",
+   "id": "ef215f780015",
    "dated": false,
    "tags": [
     "Admissions"
+   ]
+  },
+  {
+   "title": "Notice regarding date sheet of clash exam November-December-2026.",
+   "description": "",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/notice and datesheet_of_clash_exam_nd26.pdf",
+   "id": "0e2716bc3060",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notice regarding Azim Premji Scholarship Programme 2026–27.",
+   "description": "",
+   "posted": "2026-12-24T21:08",
+   "url": "https://satyawati.du.ac.in/Notices/DOC-20261213-WA0011.pdf",
+   "id": "cd820087421b",
+   "dated": false,
+   "tags": [
+    "Fees"
    ]
   },
   {
@@ -178,55 +222,15 @@
    "tags": [
     "General"
    ]
-  },
-  {
-   "title": "Notice Regarding Grant of Special Chance 730.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/Notification Grant of Special Chance 730.pdf",
-   "id": "19f6c0bb1862",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice Regarding Practical Schedule of EVS Department 2026.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/EVS.pdf",
-   "id": "df61b1c4e6b9",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Notice Regarding Chhat Puja.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/New Doc 11-14-2026 14.18.pdf",
-   "id": "9cf2bbb6eaa0",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice Regarding B.A. (Prog) Semester-VII Students.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/NOTICE B.A. P 7th Sem.pdf",
-   "id": "5dc888eb091b",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
   }
  ],
  "seen": {
-  "b01b575fe17a": "2026-12-24T03:00",
-  "3eab594f47a2": "2026-12-24T03:00",
+  "46f05cac8662": "2026-12-24T21:08",
+  "452e24107d9f": "2026-12-24T21:08",
+  "21de8a5247eb": "2026-12-24T21:08",
+  "ef215f780015": "2026-12-24T21:08",
+  "0e2716bc3060": "2026-12-24T21:08",
+  "cd820087421b": "2026-12-24T21:08",
   "f40343f33685": "2026-12-24T03:00",
   "e57e9c9fd203": "2026-12-24T03:00",
   "38c6c62dfe13": "2026-12-24T03:00",
@@ -299,10 +303,6 @@
   "724c6e512dfa": "2026-12-24T03:00",
   "ba36de98e143": "2026-12-24T03:00",
   "f6e43d91f4a3": "2026-12-24T03:00",
-  "a2be3f504bb5": "2026-12-24T03:00",
-  "d323f3ba176b": "2026-12-24T03:00",
-  "cc439370c116": "2026-12-24T03:00",
-  "932d63b5a7b1": "2026-12-24T03:00",
-  "35a0b5adcbea": "2026-12-24T03:00"
+  "a2be3f504bb5": "2026-12-24T03:00"
  }
 }
