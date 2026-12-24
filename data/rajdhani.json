@@ -1,8 +1,28 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2026-12-24T05:24:28+00:00",
+ "updated": "2026-12-24T13:30:18+00:00",
  "notices": [
+  {
+   "title": "Seating Plan 26-12-2026 Evening",
+   "description": "",
+   "posted": "2026-12-24T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/26-12-2026-evening_1_6b2cfca848f7b_17981103762989.pdf",
+   "id": "8b81682acd75",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Seating Plan 26-12-2026 Morning",
+   "description": "",
+   "posted": "2026-12-24T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/26-12-2026-morning_1_6b2cbd8cad220_17980942207092.pdf",
+   "id": "6287789efbc7",
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Seating Plan 24-12-2026 Evening",
    "description": "",
@@ -181,26 +201,6 @@
    "id": "3bd181e8028b",
    "tags": [
     "Placements"
-   ]
-  },
-  {
-   "title": "Seating Plan 16-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-15T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/16-12-2026-evening_1_6b20c83cbba39_17973105247686.pdf",
-   "id": "35be2c775ab9",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 16-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-15T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/16-12-2026-morning_1_6b20c801d9ea0_17973104658926.pdf",
-   "id": "a4429874cc66",
-   "tags": [
-    "Admissions"
    ]
   }
  ],
