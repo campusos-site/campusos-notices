@@ -1,8 +1,28 @@
 {
  "college": "hansraj",
  "source": "https://www.hansrajcollege.ac.in/announcements/general",
- "updated": "2026-12-25T05:44:36+00:00",
+ "updated": "2026-12-25T13:19:36+00:00",
  "notices": [
+  {
+   "title": "Notice: Assistant Professor Environmental Studies",
+   "description": "",
+   "posted": "2026-12-24T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/environ_20261225065609.pdf",
+   "id": "0246069a7c2d",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Result: Assistant Professor Hindi Department",
+   "description": "",
+   "posted": "2026-12-24T00:00:00",
+   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Result Notification - Hindi_repaired_20261225065135.pdf",
+   "id": "dc7b0acd85f2",
+   "tags": [
+    "Results"
+   ]
+  },
   {
    "title": "Income Tax Declaration for FY 2026-27 Remainder-1",
    "description": "",
@@ -181,26 +201,6 @@
    "id": "0afd7bdaf20e",
    "tags": [
     "Results"
-   ]
-  },
-  {
-   "title": "List of Shortlisted Candidates",
-   "description": "",
-   "posted": "2026-12-03T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/List of Shortlisted Candidates - 12.11.2026_repaired_compressed_20261203095141.pdf",
-   "id": "236f92c6f7ff",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice Regarding Examination",
-   "description": "",
-   "posted": "2026-12-03T00:00:00",
-   "url": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/Notice_repaired_compressed_20261203095042.pdf",
-   "id": "4d1c4d6d9b5f",
-   "tags": [
-    "Exams"
    ]
   }
  ],
