@@ -1,8 +1,28 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2026-12-26T05:05:14+00:00",
+ "updated": "2026-12-26T12:40:06+00:00",
  "notices": [
+  {
+   "title": "Seating Plan 28-12-2026 Evening",
+   "description": "",
+   "posted": "2026-12-26T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/28-12-2026-e_1_6b2f95e0042b1_17982806720171.pdf",
+   "id": "c95de4de6bda",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Seating Plan 28-12-2026 Morning",
+   "description": "",
+   "posted": "2026-12-26T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/28-12-2026-m_1_6b2f9595c4e62_17982805978065.pdf",
+   "id": "23dc9d7b7d3e",
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Seating Plan 26-12-2026 Evening",
    "description": "",
@@ -181,26 +201,6 @@
    "id": "cd01639b0810",
    "tags": [
     "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 17-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-16T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/17-12-2026-morning_1_6b221df6c7fed_17973980068192.pdf",
-   "id": "d68b3d6769bd",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Bharat Space Education Research Centre Internship",
-   "description": "",
-   "posted": "2026-12-16T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/college-website_1_6b22111c95d2b_17973947166137.pdf",
-   "id": "3bd181e8028b",
-   "tags": [
-    "Placements"
    ]
   }
  ],

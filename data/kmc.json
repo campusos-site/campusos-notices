@@ -1,8 +1,18 @@
 {
  "college": "kmc",
  "source": "https://kmc.du.ac.in/news/notices",
- "updated": "2026-12-26T05:05:14+00:00",
+ "updated": "2026-12-26T12:40:06+00:00",
  "notices": [
+  {
+   "title": "Notice of Extension of CAF SEM 2-4-6-8 Even Semester 2027 - Final",
+   "description": "",
+   "posted": "2026-12-26T00:00:00",
+   "url": "https://kmc.du.ac.in/media/CollegeNews/59129035179826229243f2f10e_0.pdf",
+   "id": "d488ff8a03be",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Notice of Extension of CAF_SEM 2-4-6-8 Even Semester 2027",
    "description": "",
@@ -89,16 +99,6 @@
    "posted": "2026-11-13T00:00:00",
    "url": "https://kmc.du.ac.in/media/CollegeNews/5555283117945649225951e33c_0.jpg",
    "id": "4f82e0d5f8b3",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "PRACTICAL EXAMINATION-NOV.-DEC. 2026 DEPARTMENT OF STATISTICS",
-   "description": "",
-   "posted": "2026-11-13T00:00:00",
-   "url": "https://kmc.du.ac.in/media/CollegeNews/103707351794564789860288c6_0.pdf",
-   "id": "62a6b2f83519",
    "tags": [
     "Exams"
    ]
