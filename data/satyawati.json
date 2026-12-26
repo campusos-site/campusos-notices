@@ -1,8 +1,30 @@
 {
  "college": "satyawati",
  "source": "https://satyawati.du.ac.in/notices.php",
- "updated": "2026-12-26T05:15:31+00:00",
+ "updated": "2026-12-26T16:47:10+00:00",
  "notices": [
+  {
+   "title": "Seating arrangement morning 28.12.2026.",
+   "description": "",
+   "posted": "2026-12-26T22:17",
+   "url": "https://satyawati.du.ac.in/Notices/MORNING 28.12.2026.pdf",
+   "id": "b25ac02bf016",
+   "dated": false,
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Seating arrangement evening 28.12.2026.",
+   "description": "",
+   "posted": "2026-12-26T22:17",
+   "url": "https://satyawati.du.ac.in/Notices/28 EVENING.pdf",
+   "id": "83a9a95ff33a",
+   "dated": false,
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Notice regarding TIC of Political Science Department.",
    "description": "",
@@ -23,28 +45,6 @@
    "dated": false,
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Seating arrangement morning 26.12.2026.",
-   "description": "",
-   "posted": "2026-12-24T21:08",
-   "url": "https://satyawati.du.ac.in/Notices/MORNING 26.12.2026.pdf",
-   "id": "21de8a5247eb",
-   "dated": false,
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating arrangement evening 26.12.2026.",
-   "description": "",
-   "posted": "2026-12-24T21:08",
-   "url": "https://satyawati.du.ac.in/Notices/26 evening.pdf",
-   "id": "ef215f780015",
-   "dated": false,
-   "tags": [
-    "Admissions"
    ]
   },
   {
@@ -225,10 +225,10 @@
   }
  ],
  "seen": {
+  "b25ac02bf016": "2026-12-26T22:17",
+  "83a9a95ff33a": "2026-12-26T22:17",
   "46f05cac8662": "2026-12-24T21:08",
   "452e24107d9f": "2026-12-24T21:08",
-  "21de8a5247eb": "2026-12-24T21:08",
-  "ef215f780015": "2026-12-24T21:08",
   "0e2716bc3060": "2026-12-24T21:08",
   "cd820087421b": "2026-12-24T21:08",
   "f40343f33685": "2026-12-24T03:00",
