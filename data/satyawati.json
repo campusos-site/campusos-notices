@@ -1,8 +1,19 @@
 {
  "college": "satyawati",
  "source": "https://satyawati.du.ac.in/notices.php",
- "updated": "2026-12-27T00:20:24+00:00",
+ "updated": "2026-12-28T22:55:59+00:00",
  "notices": [
+  {
+   "title": "Notice regarding IA and CA marks 2026.",
+   "description": "",
+   "posted": "2026-12-29T04:25",
+   "url": "https://satyawati.du.ac.in/Notices/IA Notice.pdf",
+   "id": "3b57b71f6094",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Seating arrangement morning 28.12.2026.",
    "description": "",
@@ -211,20 +222,10 @@
    "tags": [
     "Exams"
    ]
-  },
-  {
-   "title": "Notice Regarding Last date ug_pg extended upto 19.11.2026.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/Notification Last date ug_pg extended upto 19.11.2026.pdf",
-   "id": "8e9e8e1fb72d",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
   }
  ],
  "seen": {
+  "3b57b71f6094": "2026-12-29T04:25",
   "b25ac02bf016": "2026-12-26T22:17",
   "83a9a95ff33a": "2026-12-26T22:17",
   "46f05cac8662": "2026-12-24T21:08",
@@ -302,7 +303,6 @@
   "67522d99aec0": "2026-12-24T03:00",
   "724c6e512dfa": "2026-12-24T03:00",
   "ba36de98e143": "2026-12-24T03:00",
-  "f6e43d91f4a3": "2026-12-24T03:00",
-  "a2be3f504bb5": "2026-12-24T03:00"
+  "f6e43d91f4a3": "2026-12-24T03:00"
  }
 }
