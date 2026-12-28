@@ -1,7 +1,7 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2026-12-28T05:21:26+00:00",
+ "updated": "2026-12-28T15:53:33+00:00",
  "notices": [
   {
    "title": "Seating Plan 28-12-2026 Evening",
@@ -9,96 +9,6 @@
    "posted": "2026-12-26T00:00:00",
    "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/28-12-2026-e_1_6b2f95e0042b1_17982806720171.pdf",
    "id": "c95de4de6bda",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 28-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-26T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/28-12-2026-m_1_6b2f9595c4e62_17982805978065.pdf",
-   "id": "23dc9d7b7d3e",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 26-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-24T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/26-12-2026-evening_1_6b2cfca848f7b_17981103762989.pdf",
-   "id": "8b81682acd75",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 26-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-24T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/26-12-2026-morning_1_6b2cbd8cad220_17980942207092.pdf",
-   "id": "6287789efbc7",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 24-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-23T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/24-12-2026-e_1_6b2b5da658b02_17980041343633.pdf",
-   "id": "2115827e4920",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 24-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-23T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/24-12-2026-m_1_6b2b5903c2690_17980029477963.pdf",
-   "id": "e25c3ecff919",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 23-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-22T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/23-12-2026-evening_1_6b2b47fd3b5ca_17979985892432.pdf",
-   "id": "f994b80ebdf5",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 23-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-22T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/23-12-2026-morning_1_6b2b4566943ce_17979979266072.pdf",
-   "id": "39c2c56c6ee9",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 22-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-21T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/22-12-2026-morning_1_6b28e1edcf5cf_17978413898494.pdf",
-   "id": "b8145e6991b6",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 22-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-21T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/22-12-2026-evening_1_6b28e171da610_17978412658945.pdf",
-   "id": "0cf0fe602570",
    "tags": [
     "Admissions"
    ]
@@ -114,93 +24,183 @@
    ]
   },
   {
-   "title": "Seating Plan 21-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-19T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/21-12-2026-evening_1_6b266ce4c90a0_17976803568235.pdf",
-   "id": "7a25044515ec",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 21-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-19T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/21-12-2026-morning_1_6b263061396ea_17976648652353.pdf",
-   "id": "9fc76b9c4f8c",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 19-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-18T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/19-12-2026-evening-seating-plan_1_6b24c0631b7ad_17975706591126.pdf",
-   "id": "df618f56a946",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 19-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-18T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/19-12-2026-morning-seating-plan_1_6b24b36af1cbd_17975673389904.pdf",
-   "id": "65c44d28645e",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "7th SEM GE Paper to be held on 26-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/26-12-2026-e-ge_1_6b23d123a1e8d_17975094116632.pdf",
-   "id": "8905c335c8c2",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "7th SEM GE Paper to be held on 19-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/19-12-2026-m-ge_1_6b23d0e5aedef_17975093497163.pdf",
-   "id": "197832a76488",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Seating Plan 18-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/18-12-2026-evening_1_6b23a0040da31_17974968360559.pdf",
-   "id": "ef77163fcd03",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 18-12-2026 Morning",
-   "description": "",
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/18-12-2026-morning_1_6b23a960da35b_17974992328938.pdf",
-   "id": "25f5b2c9fd51",
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating Plan 17-12-2026 Evening",
+   "title": "Bharat Space Education Research Centre Internship",
    "description": "",
    "posted": "2026-12-16T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/17-12-2026-evening_1_6b221e4cba294_17973980927625.pdf",
-   "id": "cd01639b0810",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/college-website_1_6b22111c95d2b_17973947166137.pdf",
+   "id": "3bd181e8028b",
+   "tags": [
+    "Placements"
+   ]
+  },
+  {
+   "title": "Enactus Rajdhani College- Wild Card entry Registration",
+   "description": "",
+   "posted": "2026-12-09T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/photo-2026-12-09-11-05-25_1_6b18f224c48de_17967969648051.jpg",
+   "id": "8c84723a9a98",
    "tags": [
     "Admissions"
+   ]
+  },
+  {
+   "title": "Notice regarding distribution of Admit Card",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notice_1_6b0eb6575b34e_17961262953736.pdf",
+   "id": "1abe9c8929b3",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Scheduling of Sem 1 ER for Sem 7th Students",
+   "description": "",
+   "posted": "2026-11-28T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notice-16_1_6b0afb1f29d4e_17958817591714.pdf",
+   "id": "cd6bff0e3e18",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "IA, TU/CA and Practical Marks upload Schedule Nov- Dec 2026",
+   "description": "",
+   "posted": "2026-11-27T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/ia-tu-pr-letter-19-11-2026_1_6b09670ec9897_17957783188255.pdf",
+   "id": "51dc51d0a644",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Scholarship 25-Nov-2026",
+   "description": "",
+   "posted": "2026-11-25T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/scholarship-25-nov-2026-12-41-17_1_6b06b72732bc7_17956022152078.pdf",
+   "id": "2502df588437",
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "title": "Grant of Special chance to complete Degree course",
+   "description": "",
+   "posted": "2026-11-25T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notification_1_6b06722b085b0_17955845550342.pdf",
+   "id": "ee0d12785ff9",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Commerce Department 7th Sem DSE exam dates",
+   "description": "",
+   "posted": "2026-11-25T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/commerce-department-7-sem_1_6b0671e9cec68_1795584489847.pdf",
+   "id": "785206e38f70",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Enrollment numbers of students",
+   "description": "",
+   "posted": "2026-11-20T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/46-students-enrollments_1_6b003b5aaf028_17951773067169.pdf",
+   "id": "931928ad5ed7",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "NOTICE REGARDING LIFE CERTIFICATE",
+   "description": "",
+   "posted": "2026-11-05T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notice-regarding-life-certificate_1_6aec5ee1b2809_17938756817312.pdf",
+   "id": "0356b270c664",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Google form Link for Notice Regarding re-registration of ER student for November -December 2026",
+   "description": "",
+   "posted": "2026-11-05T00:00:00",
+   "url": "https://forms.gle/q5qea6KCBsDKwFnL7",
+   "id": "3376acd3dfb7",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Notice Regarding re-registration of ER student for November -December 2026 05-Nov-2026",
+   "description": "",
+   "posted": "2026-11-05T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notice-regarding-re-registration-of-er-student-for-november-december-2026-05-nov-2026-15-22-38_1_6aec547b9a8a4_1793873019633.pdf",
+   "id": "ef7de00d30fc",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Notice for First-Year Students",
+   "description": "",
+   "posted": "2026-11-04T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/document-125_1_6aeaa9c265297_17937637784144.pdf",
+   "id": "2a8705bb89c9",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "ENROLLMENT NO. OF STUDENTS FOR THE ACCADEMIC SESSION 206-27.",
+   "description": "",
+   "posted": "2026-11-03T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/enrollment-no_1_6ae969510aa77_17936817450437.pdf",
+   "id": "5082c92f0148",
+   "tags": [
+    "Admissions"
+   ]
+  },
+  {
+   "title": "Proposal for Career Awareness Session on “Company Secretary (CS) – A Career with Endless Opportunities” by the Institute of Company Secretaries of India (ICSI)",
+   "description": "",
+   "posted": "2026-10-29T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/whatsapp-image-2026-10-29-at-4_1_6ae332e18c037_17932745935735.jpeg",
+   "id": "bcf4eb061a34",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice Regarding Mandatory Online Anti-Ragging Affidavit for First-Year UG Students Admitted in 2026",
+   "description": "",
+   "posted": "2026-10-29T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notice_1_6ae33206c0d8e_17932743747899.pdf",
+   "id": "57027b393e4e",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Advertisement for the post of Administrative Officer",
+   "description": "",
+   "posted": "2026-10-24T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/advertisement-of-ao-2026-for-website_1_6adc55f94e3d4_17928248253205.pdf",
+   "id": "a16b69adb634",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "III year V Semester GE, SEC & VAC Students Final List",
+   "description": "",
+   "posted": "2026-10-23T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/iii-year-v-semester-ge-sec-vac-students-final-list_1_6adad9692624e_17927274011562.pdf",
+   "id": "c3c062a0bb7c",
+   "tags": [
+    "General"
    ]
   }
  ],
