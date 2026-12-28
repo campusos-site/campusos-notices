@@ -1,8 +1,18 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-27T23:34:43+00:00",
+ "updated": "2026-12-28T05:21:26+00:00",
  "notices": [
+  {
+   "title": "Bulletin of Information (Postgraduate) 2027-28",
+   "description": "",
+   "posted": "2026-12-28T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/23122026_2Yr-PG-BoI_compressed.pdf",
+   "id": "9d7144b66f00",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "FINAL REVISED BAHE SEMESTER-5 TU MARKS 2026",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-12-18T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERVINTERNALASSESSMENTMARKSNOVDEC2026-c897555bd838f1b0d0744c5710294a5b.pdf",
    "id": "5aba4d36ecee",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "BCH SEMESTER III CONTINUOUS ASSESSMENT MARKSTU NOV-DEC- 2026",
-   "description": "",
-   "posted": "2026-12-18T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMESTERIIICONTINUOUSASSESSMENTMARKSTUNOVDEC2026-1a600b1969f40798d7ee470d000bcb54.pdf",
-   "id": "1558ed00bc1e",
    "tags": [
     "Exams"
    ]
