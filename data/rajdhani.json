@@ -1,18 +1,8 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2026-12-28T15:53:33+00:00",
+ "updated": "2026-12-29T00:32:24+00:00",
  "notices": [
-  {
-   "title": "Seating Plan 28-12-2026 Evening",
-   "description": "",
-   "posted": "2026-12-26T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/28-12-2026-e_1_6b2f95e0042b1_17982806720171.pdf",
-   "id": "c95de4de6bda",
-   "tags": [
-    "Admissions"
-   ]
-  },
   {
    "title": "NOTICE Regarding IA & TU December 2026",
    "description": "",
@@ -199,6 +189,16 @@
    "posted": "2026-10-23T00:00:00",
    "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/iii-year-v-semester-ge-sec-vac-students-final-list_1_6adad9692624e_17927274011562.pdf",
    "id": "c3c062a0bb7c",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "II year III Semester GE, SEC & VAC Students Final List",
+   "description": "",
+   "posted": "2026-10-23T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/ii-year-iii-semester-ge-sec-vac-students-final-list_1_6adad8f408635_17927272840344.pdf",
+   "id": "d32b9d01366d",
    "tags": [
     "General"
    ]
