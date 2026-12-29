@@ -1,8 +1,41 @@
 {
  "college": "satyawati",
  "source": "https://satyawati.du.ac.in/notices.php",
- "updated": "2026-12-29T00:57:12+00:00",
+ "updated": "2026-12-29T16:47:11+00:00",
  "notices": [
+  {
+   "title": "Notice for semester 8.",
+   "description": "",
+   "posted": "2026-12-29T22:17",
+   "url": "https://satyawati.du.ac.in/Notices/Notice for semester 8.pdf",
+   "id": "03d3b1e42052",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice Regarding Students' Aid Fund 2026-27 Extension.",
+   "description": "",
+   "posted": "2026-12-29T22:17",
+   "url": "https://satyawati.du.ac.in/Notices/Scanned Document 3.pdf",
+   "id": "5f88bcfbdd9c",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice regarding Practical marks 2026.",
+   "description": "",
+   "posted": "2026-12-29T22:17",
+   "url": "https://satyawati.du.ac.in/Notices/Practical Notice 2026.pdf",
+   "id": "e6ad1ed35688",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Notice regarding IA and CA marks 2026.",
    "description": "",
@@ -12,28 +45,6 @@
    "dated": false,
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Seating arrangement morning 28.12.2026.",
-   "description": "",
-   "posted": "2026-12-26T22:17",
-   "url": "https://satyawati.du.ac.in/Notices/MORNING 28.12.2026.pdf",
-   "id": "b25ac02bf016",
-   "dated": false,
-   "tags": [
-    "Admissions"
-   ]
-  },
-  {
-   "title": "Seating arrangement evening 28.12.2026.",
-   "description": "",
-   "posted": "2026-12-26T22:17",
-   "url": "https://satyawati.du.ac.in/Notices/28 EVENING.pdf",
-   "id": "83a9a95ff33a",
-   "dated": false,
-   "tags": [
-    "Admissions"
    ]
   },
   {
@@ -211,23 +222,13 @@
    "tags": [
     "Exams"
    ]
-  },
-  {
-   "title": "Notice Regarding Department of physical education practical exam 2026-27.",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://satyawati.du.ac.in/Notices/Department of physical education practical 2026-27.pdf",
-   "id": "817f0a1a687c",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
   }
  ],
  "seen": {
+  "03d3b1e42052": "2026-12-29T22:17",
+  "5f88bcfbdd9c": "2026-12-29T22:17",
+  "e6ad1ed35688": "2026-12-29T22:17",
   "3b57b71f6094": "2026-12-29T04:25",
-  "b25ac02bf016": "2026-12-26T22:17",
-  "83a9a95ff33a": "2026-12-26T22:17",
   "46f05cac8662": "2026-12-24T21:08",
   "452e24107d9f": "2026-12-24T21:08",
   "0e2716bc3060": "2026-12-24T21:08",
@@ -302,7 +303,6 @@
   "22f6ff622c32": "2026-12-24T03:00",
   "67522d99aec0": "2026-12-24T03:00",
   "724c6e512dfa": "2026-12-24T03:00",
-  "ba36de98e143": "2026-12-24T03:00",
-  "f6e43d91f4a3": "2026-12-24T03:00"
+  "ba36de98e143": "2026-12-24T03:00"
  }
 }
