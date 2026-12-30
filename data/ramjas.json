@@ -1,8 +1,19 @@
 {
  "college": "ramjas",
  "source": "https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice",
- "updated": "2026-12-30T02:51:17+00:00",
+ "updated": "2026-12-30T08:47:09+00:00",
  "notices": [
+  {
+   "title": "Bulletin of Information (Postgraduate) 2027-28",
+   "description": "",
+   "posted": "2026-12-30T14:17",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/23122026_2Yr-PG-BoI_compressed.pdf",
+   "id": "81251e8d3e09",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Seating Plan for 28.12.2026 Morning– Examination DECEMBER 2026",
    "description": "",
@@ -213,20 +224,10 @@
    "tags": [
     "General"
    ]
-  },
-  {
-   "title": "AI Meets Mathematics: From Mathematical Problems to Intelligent Solutions",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/AI Meets Mathematics From Mathematical Problems to Intelligent Solutions.jpg",
-   "id": "6ae9a63f54dc",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
   }
  ],
  "seen": {
+  "81251e8d3e09": "2026-12-30T14:17",
   "ffd5341497f3": "2026-12-29T04:25",
   "e88a6e5cc7c2": "2026-12-24T03:00",
   "5f8e6535a4d9": "2026-12-24T03:00",
@@ -305,7 +306,6 @@
   "f9a10687eb8f": "2026-12-24T03:00",
   "b08b587f16f2": "2026-12-24T03:00",
   "6f588082d942": "2026-12-24T03:00",
-  "f56d8ac6c117": "2026-12-24T03:00",
-  "201671728ac0": "2026-12-24T03:00"
+  "f56d8ac6c117": "2026-12-24T03:00"
  }
 }
