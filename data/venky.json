@@ -1,8 +1,19 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-12-29T23:21:25+00:00",
+ "updated": "2026-12-30T05:36:12+00:00",
  "notices": [
+  {
+   "title": "Bulletin of Information for admission to One- year PG Programmes 2027-28",
+   "description": "",
+   "posted": "2026-12-30T11:06",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/73784849179860720352.pdf/College%20News/pdf/All/All",
+   "id": "9adae03a2ebd",
+   "dated": false,
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Notice Regarding the Selection of GE, and DSE Options (Academic Session 2026-27 Semester VIII)",
    "description": "",
@@ -156,20 +167,10 @@
    "tags": [
     "General"
    ]
-  },
-  {
-   "title": "Notice and Format for Discrepancy Correction of Internal Assessment/ Continuous Assessment/ Practical Upload on DU-SAMARTH portal, 2026-27",
-   "description": "",
-   "posted": "2026-12-24T04:16",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/92478444179750855465.pdf/College%20News/pdf/All/All",
-   "id": "f4143e89247b",
-   "dated": false,
-   "tags": [
-    "Exams"
-   ]
   }
  ],
  "seen": {
+  "9adae03a2ebd": "2026-12-30T11:06",
   "1e33e5a2567d": "2026-12-29T06:06",
   "1956c671bc47": "2026-12-29T06:06",
   "8d89c706ca21": "2026-12-29T06:06",
@@ -183,7 +184,6 @@
   "561fa8bae199": "2026-12-29T06:06",
   "c462ea93a594": "2026-12-29T06:06",
   "7e4b3587c586": "2026-12-29T06:06",
-  "58f5b5710a2e": "2026-12-24T04:16",
-  "f4143e89247b": "2026-12-24T04:16"
+  "58f5b5710a2e": "2026-12-24T04:16"
  }
 }
