@@ -1,8 +1,18 @@
 {
  "college": "srcc",
  "source": "https://www.srcc.edu/announcements",
- "updated": "2026-12-30T05:32:02+00:00",
+ "updated": "2026-12-30T12:52:39+00:00",
  "notices": [
+  {
+   "title": "BCom(H) - Section List - Semester 6",
+   "description": "",
+   "posted": "2026-12-30T00:00:00",
+   "url": "https://www.srcc.edu/sites/default/files/Final Student list sem 6 (28Dec 2026).xlsx",
+   "id": "8f815c5cc438",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "BCom(H) - Semester 2 - Section List",
    "description": "",
@@ -189,16 +199,6 @@
    "posted": "2026-12-18T00:00:00",
    "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMITU-4287b1779a9c4442ab17bf6a0d67a6ce.pdf",
    "id": "b0b6a971ed26",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "BCH SEM I IA",
-   "description": "",
-   "posted": "2026-12-18T00:00:00",
-   "url": "https://online.srcc.edu/smartprof/file_uploads/notices/Attachment/BCHSEMIIA-76bd0b35b4d252611e8487a6c2e62efd.pdf",
-   "id": "7e9bac98ab5c",
    "tags": [
     "General"
    ]

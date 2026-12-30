@@ -1,8 +1,28 @@
 {
  "college": "ststephens",
  "source": "https://www.ststephens.edu/general-notifications",
- "updated": "2026-12-30T05:32:02+00:00",
+ "updated": "2026-12-30T12:52:39+00:00",
  "notices": [
+  {
+   "title": "ADVERTISEMENT FOR THE POSTS OF GUEST FACULTY IN MATHEMATICS",
+   "description": "",
+   "posted": "2026-12-30T00:00:00",
+   "url": "https://www.ststephens.edu/general-notifications/advertisement-for-the-posts-of-guest-faculty-in-mathematics",
+   "id": "321a5e6f77d1",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "ADVERTISEMENT FOR THE POSTS OF GUEST FACULTY IN SANSKRIT",
+   "description": "",
+   "posted": "2026-12-30T00:00:00",
+   "url": "https://www.ststephens.edu/general-notifications/advertisement-for-the-posts-of-guest-faculty-in-sanskrit",
+   "id": "7664e7fd754a",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "ADVERTISEMENT FOR THE POSTS OF GUEST FACULTY IN PHILOSOPHY",
    "description": "",
@@ -179,26 +199,6 @@
    "posted": "2026-09-22T00:00:00",
    "url": "https://www.ststephens.edu/uploads/general-notifications/1790076244_a0466f098e01fb8cad80.pdf",
    "id": "2ac096555937",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice Inviting Quotation",
-   "description": "",
-   "posted": "2026-09-22T00:00:00",
-   "url": "https://www.ststephens.edu/uploads/general-notifications/1790071819_4c3a9b8447c9dc77b49b.pdf",
-   "id": "ecd47fbd68d1",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Advertisement for the Post of Librarian",
-   "description": "",
-   "posted": "2026-09-14T00:00:00",
-   "url": "https://www.ststephens.edu/uploads/general-notifications/1789384106_a4251a11cc3c525f2ad5.pdf",
-   "id": "82ed3a292789",
    "tags": [
     "General"
    ]

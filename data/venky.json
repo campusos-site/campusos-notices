@@ -1,8 +1,19 @@
 {
  "college": "venky",
  "source": "https://www.svc.ac.in/notices/students",
- "updated": "2026-12-30T05:36:12+00:00",
+ "updated": "2026-12-30T12:56:06+00:00",
  "notices": [
+  {
+   "title": "Applications are invited from eligible students of Sri Venkateswara College for admission to Sri Balaji Boys’ Hostel and Sri Padmavathi Girls’ Hostel against the vacant seats, AY 2026-27",
+   "description": "",
+   "posted": "2026-12-30T18:26",
+   "url": "https://www.svc.ac.in/kmcouter/collnews/download/37215878179861821818.pdf/College%20News/pdf/All/All",
+   "id": "e9969d2ec783",
+   "dated": false,
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Bulletin of Information for admission to One- year PG Programmes 2027-28",
    "description": "",
@@ -156,20 +167,10 @@
    "tags": [
     "General"
    ]
-  },
-  {
-   "title": "Notice regarding Upload of the Dissertation_ Academic Project_Entrepreneurship Marks on DU-SAMARTH Portal for Semester 7, 2026-27",
-   "description": "",
-   "posted": "2026-12-24T04:16",
-   "url": "https://www.svc.ac.in/kmcouter/collnews/download/99643968179802174327.pdf/College%20News/pdf/All/All",
-   "id": "58f5b5710a2e",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
   }
  ],
  "seen": {
+  "e9969d2ec783": "2026-12-30T18:26",
   "9adae03a2ebd": "2026-12-30T11:06",
   "1e33e5a2567d": "2026-12-29T06:06",
   "1956c671bc47": "2026-12-29T06:06",
@@ -183,7 +184,6 @@
   "463909b18e22": "2026-12-29T06:06",
   "561fa8bae199": "2026-12-29T06:06",
   "c462ea93a594": "2026-12-29T06:06",
-  "7e4b3587c586": "2026-12-29T06:06",
-  "58f5b5710a2e": "2026-12-24T04:16"
+  "7e4b3587c586": "2026-12-29T06:06"
  }
 }
