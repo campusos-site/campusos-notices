@@ -1,8 +1,78 @@
 {
  "college": "dduc",
  "source": "https://ddu-college.du.ac.in/information/all-notices",
- "updated": "2026-12-31T02:24:46+00:00",
+ "updated": "2026-12-31T12:04:09+00:00",
  "notices": [
+  {
+   "title": "Tentative List of student who have secured highest marks during the semester Examinations of the Academic Session 2025-26",
+   "description": "",
+   "posted": "2026-12-31T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_103540.pdf",
+   "id": "8725cb9e07dd",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "NOtice regarding display of Internal Assessment, Continuous Assessment & Practical Marks of odd semesters of Academic Session 2026-27",
+   "description": "",
+   "posted": "2026-12-22T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_103143.pdf",
+   "id": "c24d477dd918",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "University letter regarding extension of last date for applying scholarship available on DU website",
+   "description": "",
+   "posted": "2026-12-18T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_103008.pdf",
+   "id": "4cdc6167f86a",
+   "tags": [
+    "Fees"
+   ]
+  },
+  {
+   "title": "Updated list of Third year students who have been detained from appearing examinations held in December 2026/January 2027",
+   "description": "",
+   "posted": "2026-12-15T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_102651.pdf",
+   "id": "25fe62b48e6d",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Updated list of Second year students who have been detained from appearing examinations held in December 2026/January 2027",
+   "description": "",
+   "posted": "2026-12-15T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_102620.pdf",
+   "id": "6af4b6ea2c74",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Updated list of first year students who have been detained from appearing examinations held in December 2026/January 2027",
+   "description": "",
+   "posted": "2026-12-15T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_102544.pdf",
+   "id": "bc3798d1c150",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notice for students who have submitted undertaking for obtaining Admit Card",
+   "description": "",
+   "posted": "2026-12-15T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261231_102318.pdf",
+   "id": "d86acefd2f2b",
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "List of detained students of Semester I of Academic Session 2026-27",
    "description": "",
@@ -131,76 +201,6 @@
    "id": "fe9273de7f4b",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Display of Attendance for the odd semesters of Academic Session 2026-27",
-   "description": "",
-   "posted": "2026-11-19T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261121_042934.pdf",
-   "id": "86f28408cb2b",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "University notification for grant of special chance to complete degree courses",
-   "description": "",
-   "posted": "2026-11-17T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261210_060011.pdf",
-   "id": "ce94b5e639b6",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Timeline for submission of marks for Research/Entrepreneurship tracks of Semester VII of the 4th Year UG Programmes",
-   "description": "",
-   "posted": "2026-11-17T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261118_063029.pdf",
-   "id": "85dc9e2fcaeb",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice dated 12.11.2026 regarding second phase of Physical verification of documents",
-   "description": "",
-   "posted": "2026-11-13T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261117_065523.pdf",
-   "id": "1360657d4b2b",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notice dated 13.11.2026 regarding submission of application for concession in attendance",
-   "description": "",
-   "posted": "2026-11-13T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261117_063817.pdf",
-   "id": "abc30ec35976",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "University Notification dated 12.11.2026 regarding Fee refund",
-   "description": "",
-   "posted": "2026-11-12T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261117_064446.jpg",
-   "id": "cfca07e75173",
-   "tags": [
-    "Fees"
-   ]
-  },
-  {
-   "title": "Notice dated 12.11.2026 regarding submission of online examination form",
-   "description": "",
-   "posted": "2026-11-12T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261113_052744.pdf",
-   "id": "b429467a048f",
-   "tags": [
-    "Exams"
    ]
   }
  ],
