@@ -1,8 +1,19 @@
 {
  "college": "ramjas",
  "source": "https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice",
- "updated": "2026-12-31T10:47:09+00:00",
+ "updated": "2026-12-31T12:47:11+00:00",
  "notices": [
+  {
+   "title": "AEC-LANGUAGE IN CLUSTER COLLEGES SECOND SEM RAMJAS COLLEGE STUDENTS- 2026-27",
+   "description": "",
+   "posted": "2026-12-31T18:17",
+   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Notice for Sem II students Science.pdf",
+   "id": "f5a3f4ec3a95",
+   "dated": false,
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Bulletin of Information (Postgraduate) 2027-28",
    "description": "",
@@ -213,20 +224,10 @@
    "tags": [
     "Fees"
    ]
-  },
-  {
-   "title": "Collection of Demand Draft (DD) 2026",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ramjas.du.ac.in/adminramjas/web/notices/Collection of Demand Draft (DD).pdf",
-   "id": "fc13016aa7f1",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
   }
  ],
  "seen": {
+  "f5a3f4ec3a95": "2026-12-31T18:17",
   "81251e8d3e09": "2026-12-30T14:17",
   "ffd5341497f3": "2026-12-29T04:25",
   "e88a6e5cc7c2": "2026-12-24T03:00",
@@ -305,7 +306,6 @@
   "261b8031a7df": "2026-12-24T03:00",
   "f9a10687eb8f": "2026-12-24T03:00",
   "b08b587f16f2": "2026-12-24T03:00",
-  "6f588082d942": "2026-12-24T03:00",
-  "f56d8ac6c117": "2026-12-24T03:00"
+  "6f588082d942": "2026-12-24T03:00"
  }
 }
