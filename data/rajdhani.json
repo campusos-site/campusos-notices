@@ -1,8 +1,38 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2027-01-01T09:29:23+00:00",
+ "updated": "2027-01-01T18:00:05+00:00",
  "notices": [
+  {
+   "title": "Corrigendum of Notice regarding filling of GE SEC VAC option through SmartProf App of Rajdhani College for the Even Semesters (only for 1st Year Students)",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/corrigendum-of-notice-regarding-filling-of-ge-sec-vac-option-through-smartprof-app-of-rajdhani-college-for-the-even-semesters-only-for-1st-year-students_1_6b37a52f5fb25_1798808879392.pdf",
+   "id": "9f9d3af716ed",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice regarding filling of GE SEC VAC option through SmartProf App of Rajdhani College for the Even Semesters",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/document-150_1_6b3796242adf1_17988050281756.pdf",
+   "id": "139804d14c52",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notification : Admission for MBA in Finance and Business Economics (Academic Session 2027-2028)",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/admission-notification-1-1_1_6b377b6a493e4_17987981863.jpg",
+   "id": "9e4b7b37557c",
+   "tags": [
+    "Admissions"
+   ]
+  },
   {
    "title": "Bharat Space Education Research Centre Internship",
    "description": "",
@@ -171,36 +201,6 @@
    "id": "8d2750e742fc",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Liaison Officer, SC and ST of the College",
-   "description": "",
-   "posted": "2025-02-19T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/liaison-officer-sc-and-st-of-the-college_1_67b591732c78a_17399524991822.pdf",
-   "id": "bfc09f410af6",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Liaison Officer, OBC of the College",
-   "description": "",
-   "posted": "2025-02-19T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/liaison-officer-obc-of-the-college_1_67b59127cb3df_17399524238325.pdf",
-   "id": "5e1a6fcac730",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Uni. Notification regarding Marksheet",
-   "description": "",
-   "posted": "2024-06-13T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/notification-for-marksheet_1_666ad35c2631c_17182769561565.pdf",
-   "id": "3b486a145829",
-   "tags": [
-    "Results"
    ]
   }
  ],

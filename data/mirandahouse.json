@@ -1,8 +1,18 @@
 {
  "college": "mirandahouse",
  "source": "https://www.mirandahouse.ac.in/notice.php?type=GENERAL",
- "updated": "2027-01-01T09:29:22+00:00",
+ "updated": "2027-01-01T18:00:05+00:00",
  "notices": [
+  {
+   "title": "Suraj Bahadur Verma and Radha Verma Memorial Award",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://www.mirandahouse.ac.in/uploads/focus/Suraj Bahadur Verma and Radha Verma Memorial Award_1084_20270101152100.pdf",
+   "id": "198c1b1dff0d",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Vidya Hardwari Lal Memorial Scholarship",
    "description": "",
@@ -191,16 +201,6 @@
    "id": "8dfe6fd6a34d",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Orientation Session on Rashtriya e-Pustakalaya",
-   "description": "",
-   "posted": "2026-10-11T00:00:00",
-   "url": "https://www.mirandahouse.ac.in/files/focus/MH-2608-2026-10-11-10-34-41-AM.pdf",
-   "id": "6c6973211598",
-   "tags": [
-    "Events"
    ]
   }
  ],

@@ -1,8 +1,28 @@
 {
  "college": "dduc",
  "source": "https://ddu-college.du.ac.in/information/all-notices",
- "updated": "2027-01-01T09:33:35+00:00",
+ "updated": "2027-01-01T18:03:46+00:00",
  "notices": [
+  {
+   "title": "Schedule of Interviews for Guest Faculty in Chemistry and Computer Science",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20270101_110431.pdf",
+   "id": "a9f7f6b29832",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Application Form for Guest Faculty 2027",
+   "description": "",
+   "posted": "2027-01-01T00:00:00",
+   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20270101_110351.pdf",
+   "id": "1e3cf6251193",
+   "tags": [
+    "General"
+   ]
+  },
   {
    "title": "Tentative List of student who have secured highest marks during the semester Examinations of the Academic Session 2025-26",
    "description": "",
@@ -179,26 +199,6 @@
    "posted": "2026-11-26T00:00:00",
    "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261126_060300.pdf",
    "id": "098911761eda",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Distribution of Admit Cards to students having attended more than 2/3 of the classes held",
-   "description": "",
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261126_054923.pdf",
-   "id": "ec054dfcfaf0",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
-   "title": "Guidelines for students admitted under foreign students category",
-   "description": "",
-   "posted": "2026-11-23T00:00:00",
-   "url": "https://ddu-college.du.ac.in/website-data/notices/notice_20261127_082236.pdf",
-   "id": "fe9273de7f4b",
    "tags": [
     "General"
    ]
