@@ -1,7 +1,7 @@
 {
  "college": "cvs",
  "source": "https://cvs.du.ac.in/",
- "updated": "2026-12-31T19:50:34+00:00",
+ "updated": "2027-01-01T01:21:48+00:00",
  "notices": [
   {
    "title": "Notice Regarding SBC, and GE or DSE Options for Semester VIII Students",
@@ -34,21 +34,21 @@
    ]
   },
   {
-   "title": "Winter Vacations Library Notice",
-   "description": "",
-   "posted": "2026-12-22T00:00:00",
-   "url": "https://cvs.du.ac.in/notice/details/winter-vacations-library-notice",
-   "id": "790fb2a552b9",
-   "tags": [
-    "Holidays"
-   ]
-  },
-  {
    "title": "Notice Regarding SEC, GE and DSE Options for Semester VI Students",
    "description": "",
    "posted": "2026-12-22T00:00:00",
    "url": "https://cvs.du.ac.in/notice/details/notice-regarding-sec-ge-and-dse-options-for-semester-vi-students",
    "id": "e0a43b829cbc",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Notice Regarding SEC, VAC, and GE or DSE Options for Semester IV Students",
+   "description": "",
+   "posted": "2026-12-22T00:00:00",
+   "url": "https://cvs.du.ac.in/notice/details/notice-regarding-sec-vac-and-ge-or-dse-options-for-semester-iv-students",
+   "id": "b89c4cbd1289",
    "tags": [
     "General"
    ]
@@ -64,13 +64,13 @@
    ]
   },
   {
-   "title": "Notice Regarding SEC, VAC, and GE or DSE Options for Semester IV Students",
+   "title": "Winter Vacations Library Notice",
    "description": "",
    "posted": "2026-12-22T00:00:00",
-   "url": "https://cvs.du.ac.in/notice/details/notice-regarding-sec-vac-and-ge-or-dse-options-for-semester-iv-students",
-   "id": "b89c4cbd1289",
+   "url": "https://cvs.du.ac.in/notice/details/winter-vacations-library-notice",
+   "id": "790fb2a552b9",
    "tags": [
-    "General"
+    "Holidays"
    ]
   },
   {
@@ -164,16 +164,6 @@
    ]
   },
   {
-   "title": "Notice for Ex-Students and Students with ER Regarding Practical Examination of “Statistics for Insurance” (NEP) Semester I",
-   "description": "",
-   "posted": "2026-12-01T00:00:00",
-   "url": "https://cvs.du.ac.in/notice/details/notice-for-ex-students-and-students-with-er-regarding-practical-examination-of-statistics-for-insurance-nep-semester-i",
-   "id": "04a437c0230e",
-   "tags": [
-    "Exams"
-   ]
-  },
-  {
    "title": "Notice for Ex-Students and Students with ER Regarding Practical Examination of “Computer Concepts and Software Packages” Semester-III (LOCF)",
    "description": "",
    "posted": "2026-12-01T00:00:00",
@@ -189,6 +179,16 @@
    "posted": "2026-12-01T00:00:00",
    "url": "https://cvs.du.ac.in/notice/details/regarding-dissertation-presentation-and-viva-bsc-h-computer-science-semester-vii",
    "id": "700fd31f83b5",
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Notice for Ex-Students and Students with ER Regarding Practical Examination of “Statistics for Insurance” (NEP) Semester I",
+   "description": "",
+   "posted": "2026-12-01T00:00:00",
+   "url": "https://cvs.du.ac.in/notice/details/notice-for-ex-students-and-students-with-er-regarding-practical-examination-of-statistics-for-insurance-nep-semester-i",
+   "id": "04a437c0230e",
    "tags": [
     "Exams"
    ]
