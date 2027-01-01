@@ -10,6 +10,7 @@ from colleges import COLLEGES
 
 KEEP = 20                                   # <<< how many newest notices are kept per college (change this number if you want more or fewer)
 MIN_ROWS = 5                                # fewer than this = the page layout probably changed
+MIN_ROWS_BY = {"srcc": 1, "maitreyi": 3}    # SRCC announcements page legitimately shows 1 current item (checked 2 Jan 2027)
 LEGACY_ID_BY_URL = {"sggscc"}               # ids made from the link only (keeps old ids stable); others use link + title
 UA = "CampusOS-notices/1.0 (student notices reader; +https://github.com/campusos-site/campusos-notices)"
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -23,6 +24,13 @@ def tag(title):
 
 FETCH_TIMEOUT = int(os.environ.get("FETCH_TIMEOUT", "30"))   # seconds to wait for a college website before giving up
 
+def fetch_any(urls):
+    last = None
+    for u in urls:
+        try: return fetch(u)
+        except BaseException as e: last = e
+    raise last
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
     last = None
@@ -30,7 +38,10 @@ def fetch(url):
         for ctx in (None, ssl._create_unverified_context()):      # some college sites have an incomplete certificate chain
             try:
                 with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT, context=ctx) as r:
-                    raw = r.read()
+                    try: raw = r.read()
+                    except Exception as e:      # several DU servers close early (IncompleteRead); partial page usually holds the notices
+                        raw = getattr(e, "partial", b"") or b""
+                        if len(raw) < 5000: raise
                     return raw.decode(r.headers.get_content_charset() or "utf-8", "ignore")
             except urllib.error.URLError as e:
                 last = e
@@ -51,13 +62,14 @@ def render_pages(urls):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for cid, url in urls.items():
+          for try_url in (url if isinstance(url, list) else [url]):
             try:
                 pg = browser.new_page()
-                pg.goto(url, wait_until="domcontentloaded", timeout=BROWSER_TIMEOUT * 1000)
+                pg.goto(try_url, wait_until="domcontentloaded", timeout=BROWSER_TIMEOUT * 1000)
                 try: pg.wait_for_load_state("networkidle", timeout=20000)
                 except Exception: pass
                 pg.wait_for_timeout(1500)
-                out[cid] = pg.content(); pg.close()
+                out[cid] = pg.content(); pg.close(); break
             except Exception as e:
                 out[cid] = RuntimeError("browser could not open the page: " + str(e).split("\n")[0][:150])
         browser.close()
@@ -65,7 +77,7 @@ def render_pages(urls):
 
 def build(cid, page, adapter, prev):
     rows = adapter.parse(page)
-    if len(rows) < MIN_ROWS:
+    if len(rows) < MIN_ROWS_BY.get(cid, MIN_ROWS):
         try: open(f"data/_debug_{cid}.html", "w", encoding="utf8").write(page[:300000])   # so we can see what the robot saw
         except Exception: pass
         raise RuntimeError(f"only {len(rows)} notices read - the college page layout probably changed, keeping old data")
@@ -106,7 +118,7 @@ if __name__ == "__main__":
     todo = [cid for cid, pg in jobs.items() if pg is None]
     if todo:                                                           # different websites, so fetching together is polite
         with ThreadPoolExecutor(max_workers=6) as ex:
-            futs = {cid: ex.submit(fetch, COLLEGES[cid].URL) for cid in todo}
+            futs = {cid: ex.submit(fetch_any, getattr(COLLEGES[cid], 'URLS', [COLLEGES[cid].URL])) for cid in todo}
             for cid, f in futs.items():
                 try: pages[cid] = f.result()
                 except BaseException as e: errors[cid] = e
@@ -131,7 +143,7 @@ if __name__ == "__main__":
             else: failing[cid] = str(e)[:300]; print(f"{cid}: FAILED - {e}")
     if second_chance:
         print("opening in a browser:", ", ".join(second_chance))
-        try: rendered = render_pages({cid: COLLEGES[cid].URL for cid in second_chance})
+        try: rendered = render_pages({cid: getattr(COLLEGES[cid], 'URLS', [COLLEGES[cid].URL]) for cid in second_chance})
         except BaseException as e: rendered = {cid: RuntimeError(f"browser not available: {str(e)[:120]}") for cid in second_chance}
         for cid, first in second_chance.items():
             try:

@@ -409,8 +409,12 @@ class KamalaNehru:
 # S.No. cell, takes the title from the next cell (or its link), and returns rows
 # in S.No. order, which is latest first on the site.
 class MaharajaAgrasen:
-    URL = "http://www.mac.du.ac.in/notice-general.aspx"
-    BASE = "https://mac.du.ac.in/notice-general.aspx"
+    URL = "https://mac.du.ac.in/notice-student.aspx"
+    URLS = ["https://mac.du.ac.in/notice-student.aspx",
+            "https://www.mac.du.ac.in/notice-student.aspx",
+            "http://www.mac.du.ac.in/notice-student.aspx",
+            "http://mac.du.ac.in/notice-student.aspx"]
+    BASE = "https://mac.du.ac.in/notice-student.aspx"
     @staticmethod
     def parse(page):
         rows, seen = [], set()
@@ -435,8 +439,91 @@ class MaharajaAgrasen:
         rows.sort(key=lambda r: r[0])          # S.No. 1 is the newest notice
         return [r for _, r in rows][:80]
 
-COLLEGES = {"sggscc": SGGSCC, "dduc": DDUC, "srcc": SRCC, "drc": DRC, "gargi": Gargi, "sgtbk": SGTBK, "hansraj": Hansraj,
+# ───────────────────────── Vivekananda (Students notices table: Date | Title | Link) ─────────────────────────
+class Vivekananda:
+    URL = "https://www.vivekanandacollege.edu.in/announcements/students"
+    @staticmethod
+    def parse(page):
+        out, seen = [], set()
+        # split rows first: a stray extra </div> in the date cell breaks tree parsing
+        for frag in re.findall(r"<tr.*?</tr>", page, re.S | re.I):
+            tr = parse_html(frag)
+            cells = [c for c in tr.find_all() if c.tag in ("td", "th")]
+            if len(cells) < 2: continue
+            m = re.search(r"(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})", cells[0].text())
+            title = cells[1].text().strip(" \u201c\u201d\"")
+            a = tr.find("a", pred=lambda n: n.href() and not n.href().startswith(("#", "javascript")))
+            if not (m and mon(m.group(2)) and title): continue
+            url = absu(Vivekananda.URL, a.href()) if a else Vivekananda.URL
+            if url in seen: continue
+            seen.add(url)
+            out.append({"title": title, "description": "",
+                        "posted": iso(m.group(3), mon(m.group(2)), m.group(1)), "url": url})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+class Aditi:
+    URL = "https://aditi.du.ac.in/notice-for-student/"
+    @staticmethod
+    def parse(page):
+        out, seen = [], set()
+        for frag in re.findall(r"<tr.*?</tr>", page, re.S | re.I):
+            tr = parse_html(frag)
+            cells = [c for c in tr.find_all() if c.tag in ("td", "th")]
+            if len(cells) < 2: continue
+            m = re.search(r"(\d{1,2})-(\d{1,2})-(\d{4})", cells[-1].text())
+            a = tr.find("a", pred=lambda n: n.href() and "aditi.du.ac.in" in n.href())
+            title = a.text() if a else cells[1].text()
+            if not (m and a and title) or a.href() in seen: continue
+            seen.add(a.href())
+            out.append({"title": title, "description": "",
+                        "posted": iso(m.group(3), m.group(2), m.group(1)), "url": absu(Aditi.URL, a.href())})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+# ───────────────────────── Sri Aurobindo (Morning) (Student Notices cards: Mon DD / YY, title link) ─────────────────────────
+class SriAurobindo:
+    URL = "https://www.aurobindo.du.ac.in/notices"
+    @staticmethod
+    def parse(page):
+        i = page.find("Student Notices -->")
+        seg = page[i:] if i >= 0 else page
+        out, seen = [], set()
+        for mon_s, day, yy, url, title in re.findall(
+                r'card-date-col">\s*<span>([A-Za-z]{3}) (\d{1,2})</span>(\d{2})\s*</div>\s*'
+                r'<div class="card-detail-col">\s*<p>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', seg, re.S):
+            title = clean(re.sub(r"<[^>]+>", " ", title))
+            if not (mon(mon_s) and title) or url in seen: continue
+            seen.add(url)
+            out.append({"title": title, "description": "",
+                        "posted": iso(fullyear(yy), mon(mon_s), day),
+                        "url": absu(SriAurobindo.URL, url)})
+        return sorted(out, key=lambda r: r["posted"] or "", reverse=True)[:80]
+
+# ───────────────────────── Lady Irwin (JS-rendered /notices; robot browser fallback renders, then this reads) ─────────────────────────
+class LadyIrwin:
+    URL = "https://ladyirwin.edu.in/notices"
+    @staticmethod
+    def parse(page):
+        out, seen = [], set()
+        for li in parse_html(page).find_all("li", cls="news-item"):
+            a = li.find("a", pred=lambda n: n.href() and not n.href().startswith(("#", "javascript")))
+            t = li.find(cls="newstitle")
+            title = clean(re.sub(r"(?i)\bnew\b\s*$", "", (t.text() if t else (a.text() if a else ""))))
+            d = li.find(cls="newsdate")
+            when = None
+            if d:
+                m = re.search(r"(\d{1,2})[-/ ]([A-Za-z]{3,9}|\d{1,2})[-/ ](\d{2,4})", d.text())
+                if m:
+                    mm = mon(m.group(2)) if m.group(2).isalpha() else int(m.group(2))
+                    if mm: when = iso(fullyear(m.group(3)), mm, m.group(1))
+            if not title or title.lower() in seen: continue
+            seen.add(title.lower())
+            out.append({"title": title, "description": "", "posted": when,
+                        "url": absu(LadyIrwin.URL, a.href()) if a else LadyIrwin.URL})
+        return out[:80]
+
+COLLEGES = {"sggscc": SGGSCC, "dduc": DDUC, "srcc": SRCC, "drc": DRC, "gargi": Gargi, "sgtbk": SGTBK, "hansraj": Hansraj, "ladyirwin": LadyIrwin,
             "mirandahouse": Miranda, "kmc": KMC, "venky": Venky, "ramjas": Ramjas, "dcac": DCAC,
             "hindu": Hindu, "kalindi": Kalindi,
             "pgdav": PGDAV, "cvs": CVS, "maitreyi": Maitreyi, "rajdhani": Rajdhani, "satyawati": Satyawati, "ssn": SSN,
-            "ststephens": StStephens, "kamalanehru": KamalaNehru, "maharajaagrasen": MaharajaAgrasen}
+            "ststephens": StStephens, "kamalanehru": KamalaNehru, "maharajaagrasen": MaharajaAgrasen,
+            "vivekananda": Vivekananda, "aditi": Aditi, "sriaurobindo": SriAurobindo}
