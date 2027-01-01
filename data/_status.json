@@ -1,15 +1,16 @@
 {
  "failing": {
-  "srcc": "only 1 notices read - the college page layout probably changed, keeping old data | then: only 0 notices read - the college page layout probably changed, keeping old data",
+  "drc": "only 0 notices read - the college page layout probably changed, keeping old data | then: only 0 notices read - the college page layout probably changed, keeping old data",
+  "ladyirwin": "only 0 notices read - the college page layout probably changed, keeping old data | then: only 0 notices read - the college page layout probably changed, keeping old data",
   "ramjas": "could not fetch https://ramjas.du.ac.in/college/web/index.php?r=students-zone/students-notice: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded.",
   "dcac": "could not fetch https://dcac.du.ac.in/home/notification/notice: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded.",
   "hindu": "could not fetch https://www.hinducollege.ac.in/news-all.aspx: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded.",
   "cvs": "only 0 notices read - the college page layout probably changed, keeping old data | then: only 0 notices read - the college page layout probably changed, keeping old data",
-  "maharajaagrasen": "could not fetch http://www.mac.du.ac.in/notice-general.aspx: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded."
+  "maharajaagrasen": "could not fetch http://mac.du.ac.in/notice-student.aspx: <urlopen error timed out> | then: browser could not open the page: Page.goto: Timeout 45000ms exceeded."
  },
  "ok": [
+  "aditi",
   "dduc",
-  "drc",
   "gargi",
   "hansraj",
   "kalindi",
@@ -22,8 +23,11 @@
   "satyawati",
   "sggscc",
   "sgtbk",
+  "srcc",
+  "sriaurobindo",
   "ssn",
   "ststephens",
-  "venky"
+  "venky",
+  "vivekananda"
  ]
 }

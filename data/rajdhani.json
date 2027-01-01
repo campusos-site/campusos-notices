@@ -1,7 +1,7 @@
 {
  "college": "rajdhani",
  "source": "https://www.rajdhanicollege.ac.in/Base/noticelist",
- "updated": "2027-01-01T18:00:05+00:00",
+ "updated": "2027-01-01T18:57:34+00:00",
  "notices": [
   {
    "title": "Corrigendum of Notice regarding filling of GE SEC VAC option through SmartProf App of Rajdhani College for the Even Semesters (only for 1st Year Students)",
@@ -41,16 +41,6 @@
    "id": "3bd181e8028b",
    "tags": [
     "Placements"
-   ]
-  },
-  {
-   "title": "Enactus Rajdhani College- Wild Card entry Registration",
-   "description": "",
-   "posted": "2026-12-09T00:00:00",
-   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/photo-2026-12-09-11-05-25_1_6b18f224c48de_17967969648051.jpg",
-   "id": "8c84723a9a98",
-   "tags": [
-    "Admissions"
    ]
   },
   {
@@ -199,6 +189,16 @@
    "posted": "2025-08-08T00:00:00",
    "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/pdf-for-website-all-masters-course-roll-no_1_6895a3bd39ebe_17546372452373.pdf",
    "id": "8d2750e742fc",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Liaison Officer, SC and ST of the College",
+   "description": "",
+   "posted": "2025-02-19T00:00:00",
+   "url": "https://www.rajdhanicollege.ac.in/upload_files/notice_circular/liaison-officer-sc-and-st-of-the-college_1_67b591732c78a_17399524991822.pdf",
+   "id": "bfc09f410af6",
    "tags": [
     "General"
    ]
