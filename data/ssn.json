@@ -1,8 +1,52 @@
 {
  "college": "ssn",
  "source": "https://ss.du.ac.in/announcements.php",
- "updated": "2027-01-01T01:18:01+00:00",
+ "updated": "2027-01-01T09:29:23+00:00",
  "notices": [
+  {
+   "title": "Internal Assessment and Tutorial Ist Semester Dec - 2026",
+   "description": "",
+   "posted": "2027-01-01T14:59",
+   "url": "https://ss.du.ac.in/uploads/pdf/1798777742_1st_Sem_Final_I.A._2026_PDF.pdf",
+   "id": "b4083e1fd0cc",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Internal Assessment and Tutorial IIIrd Semester Dec - 2026",
+   "description": "",
+   "posted": "2027-01-01T14:59",
+   "url": "https://ss.du.ac.in/uploads/pdf/1798776137_3rd_Sem_Final_I.A._2026_PDF.pdf",
+   "id": "7d0daf694933",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Internal Assessment and Tutorial Vth Semester Dec - 2026",
+   "description": "",
+   "posted": "2027-01-01T14:59",
+   "url": "https://ss.du.ac.in/uploads/pdf/1798776082_5th_Sem_Final_I.A._2026_PDF.pdf",
+   "id": "25c6281cf607",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
+  {
+   "title": "Internal Assessment and Tutorial VIIth Semester Dec - 2026",
+   "description": "",
+   "posted": "2027-01-01T14:59",
+   "url": "https://ss.du.ac.in/uploads/pdf/1798776009_VII_Sem_Blank_IA_&_TUT_PDF.pdf",
+   "id": "37a38bb5151b",
+   "dated": false,
+   "tags": [
+    "Exams"
+   ]
+  },
   {
    "title": "Walk-in Interview for Appointment of Guest Faculty in the Department of Zoology",
    "description": "",
@@ -178,53 +222,13 @@
    "tags": [
     "Exams"
    ]
-  },
-  {
-   "title": "Notification date 16.10.2026: Final Reminder of Annual Fee submission for 2nd, 3rd, 4th Year and MA Final Year Students",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ss.du.ac.in/uploads/pdf/1792149203_Fee_Notice_2026.pdf",
-   "id": "fdb33e22826d",
-   "dated": false,
-   "tags": [
-    "Fees"
-   ]
-  },
-  {
-   "title": "Notification date 16.10.2026: Class Schedule of Skill Certificate Programme in Laboratory Technology",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ss.du.ac.in/uploads/pdf/1792146374_Class_schedule26.jpeg",
-   "id": "74b7fb762a18",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Mosquito Breeding Free Campus Campaign",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ss.du.ac.in/uploads/pdf/1792048876_Mosquito.jpeg",
-   "id": "b112ad86cf24",
-   "dated": false,
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Notification date 15.10.2026 : Notice for Fee Concession",
-   "description": "",
-   "posted": "2026-12-24T03:00",
-   "url": "https://ss.du.ac.in/uploads/pdf/1792042130_Fee_Concession_26.pdf",
-   "id": "b9cde786e14d",
-   "dated": false,
-   "tags": [
-    "Fees"
-   ]
   }
  ],
  "seen": {
+  "b4083e1fd0cc": "2027-01-01T14:59",
+  "7d0daf694933": "2027-01-01T14:59",
+  "25c6281cf607": "2027-01-01T14:59",
+  "37a38bb5151b": "2027-01-01T14:59",
   "3c1744289141": "2026-12-24T03:00",
   "d127e6369ac5": "2026-12-24T03:00",
   "28a4320dfc63": "2026-12-24T03:00",
@@ -300,10 +304,6 @@
   "30baeeac23f1": "2026-12-24T03:00",
   "46385a84cde4": "2026-12-24T03:00",
   "4b10594ea4e2": "2026-12-24T03:00",
-  "b6b61d13c39c": "2026-12-24T03:00",
-  "53d31e6c13a8": "2026-12-24T03:00",
-  "09d34ca9c150": "2026-12-24T03:00",
-  "dbcecb251bb4": "2026-12-24T03:00",
-  "0ba4963f8af7": "2026-12-24T03:00"
+  "b6b61d13c39c": "2026-12-24T03:00"
  }
 }
