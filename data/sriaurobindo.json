@@ -1,18 +1,8 @@
 {
  "college": "sriaurobindo",
  "source": "https://www.aurobindo.du.ac.in/notices",
- "updated": "2027-01-02T13:19:41+00:00",
+ "updated": "2027-01-02T19:20:30+00:00",
  "notices": [
-  {
-   "title": "ERP Portal Elective Subject registration hard deadline (Today 13th December 2026)",
-   "description": "",
-   "posted": "2026-12-13T00:00:00",
-   "url": "https://saksham.sac.sitslive.com/CMS/Files/WebsiteNotices/Notice_1bebf6f3-4616-4b50-a4bf-6ef833122c54.pdf",
-   "id": "221bf3f60458",
-   "tags": [
-    "Admissions"
-   ]
-  },
   {
    "title": "ERP Subject registration last chance for opting Electives papers",
    "description": "",
@@ -199,6 +189,16 @@
    "posted": "2026-11-18T00:00:00",
    "url": "https://saksham.sac.sitslive.com/CMS/Files/WebsiteNotices/Notice_e928098e-7579-4784-8559-c0d1c5d93bca.pdf",
    "id": "347e24a9fb0a",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Business Statistics, Bcom, Sem-III Nov-Dec’27",
+   "description": "",
+   "posted": "2026-11-18T00:00:00",
+   "url": "https://saksham.sac.sitslive.com/CMS/Files/WebsiteNotices/Notice_1993563e-523d-4f22-9093-3ab10733e152.pdf",
+   "id": "decafc598ade",
    "tags": [
     "General"
    ]
